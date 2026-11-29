@@ -39,3 +39,20 @@ PBF,kept,,4.0,0.5187,False,2026-11-14
 LPG,kept,,5.3,0.5565,False,2026-11-14
 MU,sold,"Its primary driver (credit spreads) would be a fourth alongside ALL, ADM and VCTR, which cannot be swapped; it is replaced by EOG, whose +5.7 edge exceeds MU's 1.3 + 4 margin. Tech can sit at 0%.",1.3,0.5359,False,2026-11-14
 SEI,sold,"Negative edge (-1.3), extreme volatility and an oil-price driver that would exceed the three-name limit; it is replaced by DRH, whose +4.4 edge clears the -1.3 + 4 margin.",-1.3,0.4578,False,2026-11-14
+ALL,kept,,-2.0,0.4559,False,2026-11-28
+VCTR,sold,"Swapped for HALO: VCTR edge is -1.3 with a 6.0 swap margin, and HALO's +4.7 meets that threshold; this also keeps the credit-spread driver at three names.",-1.3,0.4746,False,2026-11-28
+DLTR,kept,,1.0,0.4796,False,2026-11-28
+RS,kept,,2.7,0.4891,False,2026-11-28
+ADM,kept,,4.7,0.5104,False,2026-11-28
+DXCM,kept,,3.0,0.4923,False,2026-11-28
+APA,kept,,5.7,0.5598,False,2026-11-28
+PBF,kept,,2.3,0.502,False,2026-11-28
+LPG,kept,,2.7,0.5298,False,2026-11-28
+DRH,sold,"Swapped for SNDK: DRH edge is only +0.3 with a 4.0 margin, and SNDK's +5.3 clears it; this replaces the reviewer's proposed top-up of a near coin-flip name.",0.3,0.4976,False,2026-11-28
+DAR,kept,,2.7,0.5187,False,2026-11-28
+STBA,kept,,3.0,0.5146,False,2026-11-28
+PGNY,kept,,-0.0,0.4774,False,2026-11-28
+REGN,kept,,1.7,0.4871,False,2026-11-28
+XOM,sold,removed by rule enforcement,2.3,0.5023,False,2026-11-28
+CHRD,sold,removed by rule enforcement,4.3,0.5404,False,2026-11-28
+OXY,sold,removed by rule enforcement,3.3,0.5266,False,2026-11-28

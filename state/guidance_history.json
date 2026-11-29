@@ -3,6 +3,10 @@
   {
    "date": "2026-08-26",
    "guidance": "raised"
+  },
+  {
+   "date": "2026-11-24",
+   "guidance": "lowered"
   }
  ],
  "ADAM": [
@@ -131,6 +135,10 @@
   {
    "date": "2026-08-19",
    "guidance": "raised"
+  },
+  {
+   "date": "2026-11-18",
+   "guidance": "raised"
   }
  ],
  "CAKE": [
@@ -177,6 +185,10 @@
   {
    "date": "2026-08-03",
    "guidance": "raised"
+  },
+  {
+   "date": "2026-11-04",
+   "guidance": "raised"
   }
  ],
  "SN": [
@@ -220,6 +232,10 @@
  "HALO": [
   {
    "date": "2026-08-06",
+   "guidance": "raised"
+  },
+  {
+   "date": "2026-11-05",
    "guidance": "raised"
   }
  ],
@@ -271,6 +287,10 @@
   {
    "date": "2026-08-27",
    "guidance": "raised"
+  },
+  {
+   "date": "2026-11-24",
+   "guidance": "raised"
   }
  ],
  "WRLD": [
@@ -305,6 +325,10 @@
   {
    "date": "2026-07-29",
    "guidance": "raised"
+  },
+  {
+   "date": "2026-11-04",
+   "guidance": "maintained"
   }
  ],
  "FOX": [
@@ -401,6 +425,10 @@
   {
    "date": "2026-07-30",
    "guidance": "raised"
+  },
+  {
+   "date": "2026-11-05",
+   "guidance": "raised"
   }
  ],
  "NVST": [
@@ -423,11 +451,19 @@
   {
    "date": "2026-08-21",
    "guidance": "raised"
+  },
+  {
+   "date": "2026-11-20",
+   "guidance": "raised"
   }
  ],
  "NWN": [
   {
    "date": "2026-08-05",
+   "guidance": "raised"
+  },
+  {
+   "date": "2026-11-05",
    "guidance": "raised"
   }
  ],
@@ -474,6 +510,10 @@
  "NJR": [
   {
    "date": "2026-08-03",
+   "guidance": "maintained"
+  },
+  {
+   "date": "2026-11-18",
    "guidance": "maintained"
   }
  ],
@@ -599,6 +639,42 @@
   {
    "date": "2026-10-30",
    "guidance": "maintained"
+  }
+ ],
+ "POWL": [
+  {
+   "date": "2026-11-16",
+   "guidance": "lowered"
+  }
+ ],
+ "SWK": [
+  {
+   "date": "2026-11-04",
+   "guidance": "raised"
+  }
+ ],
+ "BBWI": [
+  {
+   "date": "2026-11-19",
+   "guidance": "raised"
+  }
+ ],
+ "ENR": [
+  {
+   "date": "2026-11-17",
+   "guidance": "lowered"
+  }
+ ],
+ "EVRG": [
+  {
+   "date": "2026-11-05",
+   "guidance": "raised"
+  }
+ ],
+ "OGE": [
+  {
+   "date": "2026-10-28",
+   "guidance": "raised"
   }
  ]
 }

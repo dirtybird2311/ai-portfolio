@@ -41,3 +41,10 @@ date,category,count,stocks
 2026-11-14,judge_disagreements,2,83
 2026-11-14,missing_exit_condition,0,83
 2026-11-14,model_fallbacks,498,83
+2026-11-28,invalid_citations,0,82
+2026-11-28,judge_replies_unusable,17,82
+2026-11-28,uncited_adjustments,0,82
+2026-11-28,panel_failed,0,82
+2026-11-28,judge_disagreements,0,82
+2026-11-28,missing_exit_condition,0,82
+2026-11-28,model_fallbacks,373,82
