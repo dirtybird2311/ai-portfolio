@@ -834,5 +834,228 @@
  "checklist": {
   "number": null,
   "url": "paper mode: approved trades are placed automatically in Alpaca paper next trading morning"
+ },
+ "broker": {
+  "T01": {
+   "order_id": "e4b56924-5e2e-4c45-80c9-2ce6eb2f3055",
+   "sent": {
+    "symbol": "ALL",
+    "side": "sell",
+    "type": "market",
+    "time_in_force": "day",
+    "client_order_id": "ada9d35637043e13",
+    "notional": "414.62"
+   },
+   "at": "2026-11-30T09:05-05:00",
+   "note": "queued for the 2026-11-30 open"
+  },
+  "T02": {
+   "order_id": "e9f6bb77-f380-41c6-9caf-513c6c18a958",
+   "sent": {
+    "symbol": "VCTR",
+    "side": "sell",
+    "type": "market",
+    "time_in_force": "day",
+    "client_order_id": "1e0231f580dfa238",
+    "qty": "2.42487989"
+   },
+   "at": "2026-11-30T09:05-05:00",
+   "note": "queued for the 2026-11-30 open"
+  },
+  "T03": {
+   "order_id": "8e1a0523-d27e-4863-a12b-1c4ed8136c41",
+   "sent": {
+    "symbol": "APA",
+    "side": "sell",
+    "type": "market",
+    "time_in_force": "day",
+    "client_order_id": "eebb4e1cfb38e2e6",
+    "notional": "865.06"
+   },
+   "at": "2026-11-30T09:05-05:00",
+   "note": "queued for the 2026-11-30 open"
+  },
+  "T04": {
+   "order_id": "29df757b-ae3d-4a18-b032-23384f4591e1",
+   "sent": {
+    "symbol": "APA",
+    "side": "sell",
+    "type": "market",
+    "time_in_force": "day",
+    "client_order_id": "fb88986584f2153c",
+    "notional": "14.64"
+   },
+   "at": "2026-11-30T09:05-05:00",
+   "note": "queued for the 2026-11-30 open"
+  },
+  "T06": {
+   "order_id": "5957e4d6-fc91-4742-92fe-4f4c501cbb12",
+   "sent": {
+    "symbol": "LPG",
+    "side": "sell",
+    "type": "market",
+    "time_in_force": "day",
+    "client_order_id": "35b7796e5022fdcb",
+    "notional": "180.25"
+   },
+   "at": "2026-11-30T09:05-05:00",
+   "note": "queued for the 2026-11-30 open"
+  },
+  "T07": {
+   "order_id": "a933792e-00d1-4582-8780-021bee1f49fb",
+   "sent": {
+    "symbol": "DRH",
+    "side": "sell",
+    "type": "market",
+    "time_in_force": "day",
+    "client_order_id": "b9e79d457ca0b0ab",
+    "qty": "46.844290657"
+   },
+   "at": "2026-11-30T09:05-05:00",
+   "note": "queued for the 2026-11-30 open"
+  },
+  "T08": {
+   "order_id": "361b2205-6ba9-4bff-883a-b2500e0693e6",
+   "sent": {
+    "symbol": "PGNY",
+    "side": "sell",
+    "type": "market",
+    "time_in_force": "day",
+    "client_order_id": "7fbf827606a2abbf",
+    "notional": "520.19"
+   },
+   "at": "2026-11-30T09:05-05:00",
+   "note": "queued for the 2026-11-30 open"
+  },
+  "T09": {
+   "order_id": "e1ab1daa-c507-460e-badc-8b11cb7e7888",
+   "sent": {
+    "symbol": "REGN",
+    "side": "sell",
+    "type": "market",
+    "time_in_force": "day",
+    "client_order_id": "12988f61dba0bb74",
+    "notional": "393.71"
+   },
+   "at": "2026-11-30T09:05-05:00",
+   "note": "queued for the 2026-11-30 open"
+  },
+  "T10": {
+   "order_id": "ed765064-6353-485d-a256-faf63acd8f4b",
+   "sent": {
+    "symbol": "XOM",
+    "side": "sell",
+    "type": "market",
+    "time_in_force": "day",
+    "client_order_id": "679752a9dde74b3f",
+    "qty": "3.135414208"
+   },
+   "at": "2026-11-30T09:05-05:00",
+   "note": "queued for the 2026-11-30 open"
+  },
+  "T11": {
+   "order_id": "188413f2-aee1-4110-b36f-bc053f1c84d3",
+   "sent": {
+    "symbol": "CHRD",
+    "side": "sell",
+    "type": "market",
+    "time_in_force": "day",
+    "client_order_id": "834c56764473f981",
+    "qty": "3.549699398"
+   },
+   "at": "2026-11-30T09:05-05:00",
+   "note": "queued for the 2026-11-30 open"
+  },
+  "T12": {
+   "order_id": "e1b10174-3511-4dfd-b76b-8a149c9744c7",
+   "sent": {
+    "symbol": "OXY",
+    "side": "sell",
+    "type": "market",
+    "time_in_force": "day",
+    "client_order_id": "9e4eef13c055326c",
+    "qty": "8.013827378"
+   },
+   "at": "2026-11-30T09:05-05:00",
+   "note": "queued for the 2026-11-30 open"
+  },
+  "T13": {
+   "order_id": "601ff775-0eef-470d-9c67-467dd920ca66",
+   "sent": {
+    "symbol": "STBA",
+    "side": "buy",
+    "type": "market",
+    "time_in_force": "day",
+    "client_order_id": "9249f497e0704ac8",
+    "notional": "554.22"
+   },
+   "at": "2026-11-30T09:05-05:00",
+   "note": "queued for the 2026-11-30 open"
+  },
+  "T14": {
+   "order_id": "3c9ae253-548f-4571-b430-00f28b626500",
+   "sent": {
+    "symbol": "ADM",
+    "side": "buy",
+    "type": "market",
+    "time_in_force": "day",
+    "client_order_id": "a59d87d869e4409e",
+    "notional": "311.79"
+   },
+   "at": "2026-11-30T09:05-05:00",
+   "note": "queued for the 2026-11-30 open"
+  },
+  "T15": {
+   "order_id": "aabe9c54-69e0-4c68-95e6-101d9ccd1e70",
+   "sent": {
+    "symbol": "EVRG",
+    "side": "buy",
+    "type": "market",
+    "time_in_force": "day",
+    "client_order_id": "f990b44dd124dd6a",
+    "notional": "949.49"
+   },
+   "at": "2026-11-30T09:05-05:00",
+   "note": "queued for the 2026-11-30 open"
+  },
+  "T16": {
+   "order_id": "6dba2e76-5e58-4c90-9ed0-3169ffbb02f1",
+   "sent": {
+    "symbol": "HALO",
+    "side": "buy",
+    "type": "market",
+    "time_in_force": "day",
+    "client_order_id": "5293480f13729af8",
+    "notional": "741.55"
+   },
+   "at": "2026-11-30T09:05-05:00",
+   "note": "queued for the 2026-11-30 open"
+  },
+  "T17": {
+   "order_id": "494972c0-7bfa-4f9a-a0d5-020a08c43ed3",
+   "sent": {
+    "symbol": "SPY",
+    "side": "buy",
+    "type": "market",
+    "time_in_force": "day",
+    "client_order_id": "86ca45edd80e22ac",
+    "notional": "820.33"
+   },
+   "at": "2026-11-30T09:05-05:00",
+   "note": "queued for the 2026-11-30 open"
+  },
+  "T18": {
+   "order_id": "a6683194-9eff-45d1-9bd5-778a95ce647b",
+   "sent": {
+    "symbol": "SNDK",
+    "side": "buy",
+    "type": "market",
+    "time_in_force": "day",
+    "client_order_id": "a885eda9dca0dbc6",
+    "notional": "1025.41"
+   },
+   "at": "2026-11-30T09:05-05:00",
+   "note": "queued for the 2026-11-30 open"
+  }
  }
 }
