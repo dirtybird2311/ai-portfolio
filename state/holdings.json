@@ -1,54 +1,30 @@
 {
- "updated": "2026-11-16",
+ "updated": "2026-12-01",
  "accounts": {
   "individual": {
-   "cash": 0.022293213406328505
+   "cash": 0.5772322176206899
   },
   "ira": {
-   "cash": 0.0
+   "cash": 381.8063204909199
   }
  },
  "positions": [
   {
    "ticker": "ALL",
    "account": "individual",
-   "shares": 3.512023979,
-   "cost_basis": 802.1539400399221,
+   "shares": 1.989029563,
+   "cost_basis": 454.29869225170637,
    "buy_date": "2026-09-28",
    "lots": [
     {
      "date": "2026-09-28",
-     "shares": 3.512023979,
-     "cost": 802.1539400399221
+     "shares": 1.989029563,
+     "cost": 454.29869225170637
     }
    ],
    "sector": "Financials",
    "thesis": "ALL's improving underwriting income, strong positive analyst revisions, and cheap relative valuation provide modest upside support, though a sharp next-year EPS decline and weak recent price momentum temper conviction. Net edge is positive but not dramatic given the balanced bull/bear case.",
    "exit_condition": "Quarterly catastrophe losses exceed $2.5 billion in a single quarter, reversing the recent improvement in underwriting income.",
-   "primary_driver": "credit spreads",
-   "conviction": 4
-  },
-  {
-   "ticker": "VCTR",
-   "account": "individual",
-   "shares": 2.424879890999999,
-   "cost_basis": 262.3232197247899,
-   "buy_date": "2026-09-28",
-   "lots": [
-    {
-     "date": "2026-09-28",
-     "shares": 0.02868835899999933,
-     "cost": 3.1032197930298935
-    },
-    {
-     "date": "2026-10-20",
-     "shares": 2.396191532,
-     "cost": 259.21999993176
-    }
-   ],
-   "sector": "Financials",
-   "thesis": "Starting from the 47.7% base rate, momentum and documented operating improvement narrowly outweigh stretched valuation. The resulting 51.7% forecast is a modest edge, not a strong call.",
-   "exit_condition": "The next quarterly filing reports net client outflows, reversing the $4.1 billion of net inflows reported for the June quarter.",
    "primary_driver": "credit spreads",
    "conviction": 4
   },
@@ -122,19 +98,24 @@
   {
    "ticker": "ADM",
    "account": "ira",
-   "shares": 4.217370141999998,
-   "cost_basis": 338.8235172082799,
+   "shares": 8.835217754999999,
+   "cost_basis": 650.6035158554146,
    "buy_date": "2026-10-20",
    "lots": [
     {
      "date": "2026-10-20",
      "shares": 4.217370141999998,
      "cost": 338.8235172082799
+    },
+    {
+     "date": "2026-11-30",
+     "shares": 4.617847613,
+     "cost": 311.77999864713473
     }
    ],
    "sector": "Consumer Staples",
-   "thesis": "ADM's guidance raise and estimate upgrades provide a fundamental tailwind beyond what the base rate captures, though credit-spread sensitivity in a reflation regime caps upside. Net edge is modestly positive but not dramatic.",
-   "exit_condition": "High-yield credit spreads widen by more than 50bps from current levels, or management lowers FY2026 EPS guidance below $5.15.",
+   "thesis": "ADM has a narrow sector-beating edge from improving guidance and expected credit-spread tightening. Weak cash conversion and biofuel-policy exposure keep the four-week forecast close to even.",
+   "exit_condition": "ADM cuts its FY2026 adjusted EPS guidance so that the range's lower bound falls below $5.50.",
    "primary_driver": "credit spreads",
    "conviction": 4
   },
@@ -160,14 +141,14 @@
   {
    "ticker": "APA",
    "account": "individual",
-   "shares": 30.073337351,
-   "cost_basis": 1496.74999995927,
+   "shares": 11.597258752999998,
+   "cost_basis": 577.1955681368099,
    "buy_date": "2026-10-20",
    "lots": [
     {
      "date": "2026-10-20",
-     "shares": 30.073337351,
-     "cost": 1496.74999995927
+     "shares": 11.597258752999998,
+     "cost": 577.1955681368099
     }
    ],
    "sector": "Energy",
@@ -179,14 +160,14 @@
   {
    "ticker": "APA",
    "account": "ira",
-   "shares": 0.508795205,
-   "cost_basis": 25.321719762439997,
+   "shares": 0.19550609799999996,
+   "cost_basis": 9.729947485263997,
    "buy_date": "2026-10-20",
    "lots": [
     {
      "date": "2026-10-20",
-     "shares": 0.508795205,
-     "cost": 25.321719762439997
+     "shares": 0.19550609799999996,
+     "cost": 9.729947485263997
     }
    ],
    "sector": "Energy",
@@ -236,39 +217,20 @@
   {
    "ticker": "LPG",
    "account": "ira",
-   "shares": 7.14850081,
-   "cost_basis": 352.8499999816,
+   "shares": 3.2673638599999997,
+   "cost_basis": 161.27708012959997,
    "buy_date": "2026-11-04",
    "lots": [
     {
      "date": "2026-11-04",
-     "shares": 7.14850081,
-     "cost": 352.8499999816
+     "shares": 3.2673638599999997,
+     "cost": 161.27708012959997
     }
    ],
    "sector": "Energy",
    "thesis": "Starting from the 48.1% base rate, upward estimate revisions and reported strength in VLGC freight rates modestly favor outperformance over four weeks. Filing risks limit confidence, while the past rally, earnings reactions, and value ranking are not counted again.",
    "exit_condition": "The upcoming fiscal second-quarter 2027 earnings release reports quarterly revenue below $120 million.",
    "primary_driver": "VLGC freight rates",
-   "conviction": 4
-  },
-  {
-   "ticker": "DRH",
-   "account": "individual",
-   "shares": 46.844290657,
-   "cost_basis": 676.7599824088762,
-   "buy_date": "2026-11-16",
-   "lots": [
-    {
-     "date": "2026-11-16",
-     "shares": 46.844290657,
-     "cost": 676.7599824088762
-    }
-   ],
-   "sector": "Real Estate",
-   "thesis": "Rising estimates and broad-based hotel demand give DRH a modest edge over its sector for the next four weeks. The edge is limited by cost and demand risks, and the Q3 guidance increase has already happened.",
-   "exit_condition": "A subsequent company release cuts its full-year 2026 outlook and forecasts negative comparable RevPAR growth.",
-   "primary_driver": "Travel demand",
    "conviction": 4
   },
   {
@@ -293,21 +255,26 @@
   {
    "ticker": "STBA",
    "account": "individual",
-   "shares": 7.403185084,
-   "cost_basis": 381.24000108721737,
+   "shares": 18.387916394,
+   "cost_basis": 935.4500025504017,
    "buy_date": "2026-11-16",
    "lots": [
     {
      "date": "2026-11-16",
      "shares": 7.403185084,
      "cost": 381.24000108721737
+    },
+    {
+     "date": "2026-11-30",
+     "shares": 10.98473131,
+     "cost": 554.2100014631843
     }
    ],
    "sector": "Financials",
-   "thesis": "Improving estimates and deposit-funded margin expansion give STBA a slight edge over its 48.5% base rate. Rising credit provisions and paused repurchases keep that edge small.",
-   "exit_condition": "Exit the bullish view if the next quarterly filing reports net interest margin down at least 10 basis points sequentially.",
-   "primary_driver": "regional-bank sentiment",
-   "conviction": 3
+   "thesis": "Starting from the 48.5% base rate, revisions and improved funding narrowly outweigh credit concerns and paused repurchases. The resulting edge is slight, with no identified upcoming catalyst or dominant macro sensitivity.",
+   "exit_condition": "The next quarterly filing reports net interest margin at least 10 basis points below its Q3 2026 level.",
+   "primary_driver": "credit quality",
+   "conviction": 4
   },
   {
    "ticker": "STBA",
@@ -331,14 +298,14 @@
   {
    "ticker": "PGNY",
    "account": "ira",
-   "shares": 22.73599344,
-   "cost_basis": 833.2300062767396,
+   "shares": 8.467559306000004,
+   "cost_basis": 310.3196045647278,
    "buy_date": "2026-11-16",
    "lots": [
     {
      "date": "2026-11-16",
-     "shares": 22.73599344,
-     "cost": 833.2300062767396
+     "shares": 8.467559306000004,
+     "cost": 310.3196045647278
     }
    ],
    "sector": "Health Care",
@@ -350,14 +317,14 @@
   {
    "ticker": "REGN",
    "account": "ira",
-   "shares": 0.706888676,
-   "cost_basis": 680.9599993643201,
+   "shares": 0.31250823,
+   "cost_basis": 301.0454281236,
    "buy_date": "2026-11-16",
    "lots": [
     {
      "date": "2026-11-16",
-     "shares": 0.706888676,
-     "cost": 680.9599993643201
+     "shares": 0.31250823,
+     "cost": 301.0454281236
     }
    ],
    "sector": "Health Care",
@@ -367,46 +334,75 @@
    "conviction": 3
   },
   {
-   "ticker": "XOM",
-   "account": "ira",
-   "shares": 3.1354142080000003,
-   "cost_basis": 531.38999997184,
-   "buy_date": "2026-11-16",
+   "ticker": "EVRG",
+   "account": "individual",
+   "shares": 10.804278561,
+   "cost_basis": 949.4799999406799,
+   "buy_date": "2026-11-30",
    "lots": [
     {
-     "date": "2026-11-16",
-     "shares": 3.1354142080000003,
-     "cost": 531.38999997184
+     "date": "2026-11-30",
+     "shares": 10.804278561,
+     "cost": 949.4799999406799
+    }
+   ],
+   "sector": "Utilities",
+   "thesis": "Evergy offers near-term appeal driven by upward guidance revisions, growing data center load commitments, and an impending regulatory rate decision before year-end. However, these positives are heavily counterbalanced by a stretched price-to-sales valuation relative to its history and deep negative free cash flow stemming from major capex requirements.",
+   "exit_condition": "MPSC issues the pending rate case order for Evergy Metro authorizing a revenue increase substantially below the company's request.",
+   "primary_driver": "regulatory rate decisions",
+   "conviction": 4
+  },
+  {
+   "ticker": "HALO",
+   "account": "individual",
+   "shares": 7.728400208,
+   "cost_basis": 741.5399999576,
+   "buy_date": "2026-11-30",
+   "lots": [
+    {
+     "date": "2026-11-30",
+     "shares": 7.728400208,
+     "cost": 741.5399999576
+    }
+   ],
+   "sector": "Health Care",
+   "thesis": "Starting from the 49.8% base rate, filing-specific patent and partner developments and raised guidance modestly favor HALO over the next four weeks. Leverage limits the edge, and the patent ruling is a past event rather than an upcoming catalyst.",
+   "exit_condition": "HALO cuts its FY2026 revenue guidance lower bound below $1.860 billion.",
+   "primary_driver": "credit spreads",
+   "conviction": 4
+  },
+  {
+   "ticker": "SPY",
+   "account": "ira",
+   "shares": 1.121023286,
+   "cost_basis": 820.31999976336,
+   "buy_date": "2026-11-30",
+   "lots": [
+    {
+     "date": "2026-11-30",
+     "shares": 1.121023286,
+     "cost": 820.31999976336
     }
    ]
   },
   {
-   "ticker": "CHRD",
+   "ticker": "SNDK",
    "account": "ira",
-   "shares": 3.549699398,
-   "cost_basis": 531.3899998805999,
-   "buy_date": "2026-11-16",
+   "shares": 10.987267904,
+   "cost_basis": 1025.3999948240885,
+   "buy_date": "2026-11-30",
    "lots": [
     {
-     "date": "2026-11-16",
-     "shares": 3.549699398,
-     "cost": 531.3899998805999
+     "date": "2026-11-30",
+     "shares": 10.987267904,
+     "cost": 1025.3999948240885
     }
-   ]
-  },
-  {
-   "ticker": "OXY",
-   "account": "ira",
-   "shares": 8.013827378076222,
-   "cost_basis": 463.39208322248646,
-   "buy_date": "2026-11-16",
-   "lots": [
-    {
-     "date": "2026-11-16",
-     "shares": 8.013827378076222,
-     "cost": 463.39208322248646
-    }
-   ]
+   ],
+   "sector": "Technology",
+   "thesis": "Valuation and upward estimate revisions give SNDK a modest edge over its equal-weighted sector over the next four weeks. The edge is narrow because the stock has reversed sharply and its receivables and customer concentration warrant caution.",
+   "exit_condition": "Company lowers its Q2 fiscal 2027 revenue guidance below $12.2 billion.",
+   "primary_driver": "credit spreads",
+   "conviction": 4
   }
  ],
  "applied": [
@@ -467,6 +463,23 @@
   "a98ee1588c5f5882",
   "override-XOM-20261114",
   "override-CHRD-20261114",
-  "override-OXY-20261114"
+  "override-OXY-20261114",
+  "ada9d35637043e13",
+  "1e0231f580dfa238",
+  "eebb4e1cfb38e2e6",
+  "fb88986584f2153c",
+  "35b7796e5022fdcb",
+  "b9e79d457ca0b0ab",
+  "7fbf827606a2abbf",
+  "12988f61dba0bb74",
+  "679752a9dde74b3f",
+  "834c56764473f981",
+  "9e4eef13c055326c",
+  "9249f497e0704ac8",
+  "a59d87d869e4409e",
+  "f990b44dd124dd6a",
+  "5293480f13729af8",
+  "86ca45edd80e22ac",
+  "a885eda9dca0dbc6"
  ]
 }

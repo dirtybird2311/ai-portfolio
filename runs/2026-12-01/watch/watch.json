@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-01",
+ "price_flags": {},
+ "triggers": [],
+ "news_screen": {
+  "ADM": {
+   "status": "watch",
+   "why": "Sugar tariff headlines are relevant to ADM's agricultural business and could affect pricing power and volumes, but this is a general tariff discussion without specific ADM guidance cuts or earnings implications yet. Monitor for concrete impact on guidance."
+  },
+  "ALL": {
+   "status": "watch",
+   "why": "Tech outage is operationally disruptive and concerning for an insurer, but does not directly trigger the exit condition (catastrophe losses exceeding $2.5B in a quarter). The reputational and operational damage warrant close monitoring for impacts on underwriting income."
+  },
+  "APA": {
+   "status": "ok",
+   "why": "Headlines confirm strong Q3 performance, Permian efficiency gains, and buyback execution\u2014all supportive of the thesis. The green hydrogen plant headline is about BP/Iberdrola, not APA, and poses no near-term threat to the oil reflationary thesis or $55/bbl exit condition."
+  },
+  "DLTR": {
+   "status": "watch",
+   "why": "Valuation comparison to Walmart/Costco is a macro observation but not company-specific. The article on shoppers flocking to Dollar Tree is positive sentiment. However, the Q3 EPS guidance cut below $0.80 is the precise exit trigger\u2014no cut announced yet, so status is watch pending earnings."
+  },
+  "PBF": {
+   "status": "watch",
+   "why": "Second headline explicitly notes oil has dropped 20% from recent peaks and discusses fears of supply glut. If WTI is approaching or below $70/bbl, this begins to trigger the exit condition. Requires confirmation of current WTI price, but the pivot from supply crunch to glut is a material shift in the macro backdrop."
+  },
+  "RS": {
+   "status": "ok",
+   "why": "BASF carbon capture headline is about BASF's technology, not RS's core metals service centers business. No direct impact on the October 21 earnings test or the revenue thesis."
+  },
+  "SNDK": {
+   "status": "watch",
+   "why": "Multiple headlines discuss memory chip pricing dynamics and storage sector strength, which are tailwinds for SNDK's business. However, Morgan Stanley's shift to Broadcom as top pick and mixed sentiment in the sector warrant monitoring. No Q2 FY2027 revenue guidance cut announced, but sentiment is mixed enough to warrant close watch."
+  }
+ },
+ "reviews": {}
+}
