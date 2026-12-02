@@ -1,0 +1,65 @@
+{
+ "date": "2026-12-02",
+ "price_flags": {
+  "SNDK": {
+   "move": -7.15,
+   "flags": [
+    "down -7.2% today (-0.9x its usual daily move)"
+   ]
+  }
+ },
+ "triggers": [],
+ "news_screen": {
+  "ADM": {
+   "status": "ok",
+   "why": "Biotech protein substitutes project is a strategic diversification move, not guidance-related news. No indication of EPS guidance cuts. Tariff headlines are relevant to ADM's commodity exposure but don't directly signal an exit condition."
+  },
+  "ALL": {
+   "status": "watch",
+   "why": "October 2026 catastrophe losses of $232M ($184M after-tax) are well below the $2.5B single-quarter exit threshold, but recent catastrophe focus and share price weakness warrant monitoring of underwriting trends."
+  },
+  "APA": {
+   "status": "ok",
+   "why": "Permian efficiency gains and improved cash flows reinforce the fundamental thesis. No signal of oil price collapse below $55/bbl or macro reflation reversal."
+  },
+  "DAR": {
+   "status": "ok",
+   "why": "Analyst reiterates Overweight with maintained $80 price target, confirming positive sentiment. No indication of RIN mandate reductions or delays."
+  },
+  "DLTR": {
+   "status": "ok",
+   "why": "Oppenheimer bullish commentary, multi-price strategy driving traffic and basket size gains, and holiday momentum are all supportive. No Q3 EPS guidance cut below $0.80 signaled."
+  },
+  "DXCM": {
+   "status": "ok",
+   "why": "New Ireland manufacturing facility, expanded Type 2 insurance coverage, analyst price target raise to $110, and partnership with Sequel all reinforce positive momentum and thesis. No margin guidance cut or refinancing difficulty disclosed."
+  },
+  "EVRG": {
+   "status": "ok",
+   "why": "Analyst price target raised to $99 and Buy maintained by Truist. Pending MPSC rate case order has not yet issued; no indication the authorization will fall substantially below the company's request."
+  },
+  "HALO": {
+   "status": "ok",
+   "why": "Article highlights HALO as undercovered royalty growth compounder with rapid growth and sentiment reset. No indication of revenue guidance lower bound cut below $1.860B."
+  },
+  "REGN": {
+   "status": "ok",
+   "why": "Record sales for Dupixent, EYLEA HD, and Libtayo reported, with strong revenue growth momentum. No complete response letter for EYLEA HD pre-filled syringe disclosed. Positive momentum supported."
+  },
+  "RS": {
+   "status": "watch",
+   "why": "Article mentions RS performed compared to sector peers, but October 21 Q3 earnings report (the key test date) has already passed and no new earnings data provided in headlines. Monitoring for year-over-year Metals Service Centers revenue trends remains critical."
+  },
+  "SNDK": {
+   "status": "possible_break",
+   "why": "Multiple headlines report SNDK fell 8% and 5% due to Nvidia China probe concerns and chip smuggling investigations. The reputational/supply chain risk and sharp recent declines (stock down two-thirds from June highs) create material headwinds to revenue guidance. While Q2 FY2027 guidance of $12.2B+ has not been formally cut, the negative sentiment and regulatory scrutiny pose a credible threat to near-term execution."
+  }
+ },
+ "reviews": {
+  "SNDK": {
+   "verdict": "at_risk",
+   "action": "review",
+   "why": "No guidance cut has occurred, so the exit condition is not met and the drop looks like sector sentiment from the Nvidia China probe, in line with SNDK's normal volatility. The edge was already narrow and the added regulatory/supply-chain headline risk warrants monitoring for any guidance change or demand impact."
+  }
+ }
+}
