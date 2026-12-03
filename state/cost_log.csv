@@ -7525,3 +7525,5 @@ portfolio_manager,claude-opus-5-5,247,4625,0,12185,0,False,False,0.09836,2026-11
 watch_news,claude-haiku-4-5-20251001,2268,600,0,0,0,False,False,0.00527,2026-12-01,watch
 watch_news,claude-haiku-4-5-20251001,4239,820,0,0,0,False,False,0.00834,2026-12-02,watch
 watch_escalation,claude-sonnet-5-5,4689,532,0,0,0,False,False,0.0147,2026-12-02,watch
+watch_news,claude-haiku-4-5-20251001,4624,885,0,0,0,False,False,0.00905,2026-12-03,watch
+watch_escalation,claude-sonnet-5-5,4854,670,0,0,0,False,False,0.01641,2026-12-03,watch

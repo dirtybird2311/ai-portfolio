@@ -1,0 +1,66 @@
+{
+ "date": "2026-12-03",
+ "price_flags": {
+  "DXCM": {
+   "move": -15.92,
+   "flags": [
+    "down -15.9% today (-5.4x its usual daily move)",
+    "volume 4.3x normal"
+   ]
+  }
+ },
+ "triggers": [],
+ "news_screen": {
+  "ADM": {
+   "status": "watch",
+   "why": "Article mentions 5% decline since earnings 30 days ago but provides no specific information about guidance cuts or EPS revisions. Need to monitor actual earnings and guidance details, but this headline alone doesn't confirm exit condition."
+  },
+  "ALL": {
+   "status": "watch",
+   "why": "Recent catastrophe losses of $232M (October 2026) are well below the $2.5B quarterly exit threshold. Articles highlight cat-loss volatility and underwriting income focus, which are relevant to thesis but do not trigger the exit condition at current loss levels."
+  },
+  "APA": {
+   "status": "ok",
+   "why": "Multiple positive headlines on earnings estimate revisions, momentum, and valuation strength. Oil prices remain elevated (not below $55/bbl exit threshold). Headlines align with thesis of reflationary tailwinds and rising EPS estimates."
+  },
+  "DLTR": {
+   "status": "ok",
+   "why": "Q3 EPS guidance not mentioned as being cut below $0.80 exit level. Headlines discuss tariff reinvestment headwinds and trucking/fuel cost pressures but no guidance cut disclosure. Recent stock action shows strength post-earnings with modest pullback, consistent with thesis framing."
+  },
+  "DXCM": {
+   "status": "possible_break",
+   "why": "Medicare's narrower-than-expected glucose monitor coverage proposal for Type 2 diabetes patients materially undermines the bullish thesis built on 'unusually strong revision trend' and 'bullish news flow.' Baird's downgrade and 15% stock decline reflect a meaningful negative catalyst that could lead to margin pressure or guidance cuts, approaching the 20% operating margin exit threshold."
+  },
+  "HALO": {
+   "status": "ok",
+   "why": "Headlines mention potential for stock appreciation and describe HALO as an undercovered growth compounder. No indication of revenue guidance cuts below $1.860B threshold. Positive sentiment aligns with thesis."
+  },
+  "PBF": {
+   "status": "watch",
+   "why": "Goldman Sachs downgrade and price target cut from $91 to $67 is a negative development for momentum, but oil prices remain elevated (exit condition requires WTI below $70/bbl). The downgrade warrants monitoring but does not yet confirm the oil-price exit condition."
+  },
+  "REGN": {
+   "status": "ok",
+   "why": "Articles discuss R&D spending increases, strong historical returns, sector outperformance, and valuation comparisons. No indication of FDA complete response letter for EYLEA HD pre-filled syringe. Headlines do not signal the specific exit condition."
+  },
+  "RS": {
+   "status": "ok",
+   "why": "Headlines highlight momentum, robust end-market demand, higher metal prices, and market share gains. The exit condition requires year-over-year decline in Metals Service Centers revenue, which is contradicted by positive demand narrative. No earnings decline indicated."
+  },
+  "SNDK": {
+   "status": "watch",
+   "why": "Stock has shown high volatility (tripled then shed a third of gains). Recent headlines discuss buyback potential, valuation, and competitive positioning but no Q2 FY2027 revenue guidance cut below $12.2B is disclosed. Warrant monitoring given recent sharp pullback and valuation concerns."
+  },
+  "STBA": {
+   "status": "ok",
+   "why": "Articles focus on dividend sustainability and workplace recognition. No disclosure of sequential net interest margin decline of 10+ basis points. Headline content does not address the exit condition."
+  }
+ },
+ "reviews": {
+  "DXCM": {
+   "verdict": "at_risk",
+   "action": "review",
+   "why": "Medicare's narrower-than-expected draft CGM coverage (Baird downgrade, 15% drop) undercuts the revision-trend and news-flow edge, but neither exit condition (margin guidance below 20% or refinancing difficulty) has been disclosed and the 2027 growth baseline of about 10% was already modest. Review the refinancing status of the October 2026 facility and upcoming estimate revisions before deciding to hold or sell."
+  }
+ }
+}
