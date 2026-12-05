@@ -1,77 +1,66 @@
 {
  "date": "2026-12-04",
- "price_flags": {
-  "DXCM": {
-   "move": -15.92,
-   "flags": [
-    "down -15.9% today (-5.4x its usual daily move)",
-    "volume 4.6x normal"
-   ]
-  },
-  "PBF": {
-   "move": 0.0,
-   "flags": [
-    "-27% below cost"
-   ]
-  }
- },
+ "price_flags": {},
  "triggers": [],
  "news_screen": {
   "ADM": {
    "status": "watch",
-   "why": "Article mentions ADM down 5% since earnings 30 days ago and asks about next earnings estimates, but provides no specific guidance cut or new information about FY2026 adjusted EPS. Warrants monitoring but doesn't directly signal the exit condition (guidance below $5.50)."
+   "why": "Article asks what's next for ADM after earnings 30 days ago with 5% decline. No specific guidance cut or EPS impact disclosed; needs monitoring but doesn't trigger exit condition of FY2026 adjusted EPS lower bound falling below $5.50."
+  },
+  "ALL": {
+   "status": "watch",
+   "why": "Multiple headlines discuss long-term headwinds from autonomous vehicle safety (Tesla FSD claims) and analyst downgrades, but no quarterly catastrophe losses exceeding $2.5B reported. These represent thesis pressure (fewer claims/smaller premiums) but not the specific exit trigger of catastrophe losses."
   },
   "APA": {
    "status": "ok",
-   "why": "Multiple headlines confirm strong momentum, rising earnings estimates, and strong oil price environment. No indication that WTI has fallen below $55/bbl. The reflationary tailwind remains intact and supports the thesis."
+   "why": "Headlines confirm strong momentum, rising earnings estimates, and 52-week highs near support thesis. Oil prices remain elevated; no evidence of WTI falling below $55/bbl exit condition. Multiple positive analyst calls reinforce sector tailwind."
+  },
+  "DAR": {
+   "status": "ok",
+   "why": "Award and investor relations update on collagen/gelatin products support fundamental turnaround narrative. No news of EPA RIN mandate reductions or delays; exit condition not triggered."
   },
   "DLTR": {
-   "status": "ok",
-   "why": "Articles compare Dollar Tree and Dollar General with no specific Q3 EPS guidance cuts mentioned. References to comparable sales growth and transaction metrics do not signal an EPS cut below $0.80."
+   "status": "watch",
+   "why": "CEO commentary on consumer trend weakness and comparison to DG's comparable sales growth raise near-term operational concerns. However, article does not report Q3 EPS guidance cut below $0.80; needs monitoring for guidance revisions but exit condition not yet triggered."
   },
   "DXCM": {
    "status": "possible_break",
-   "why": "Multiple headlines report a 15%+ selloff following a CMS proposal for Medicare coverage expansion that is narrower than expected. While not directly stating operating margin guidance below 20% or refinancing difficulty, this represents a material negative revision to the bullish news flow and sector tailwind that formed the thesis foundation. The headlines explicitly describe investor disappointment with restricted coverage and analysts revising expectations downward."
+   "why": "Massive selloff (15.9%) triggered by Medicare proposal fine print restricting coverage expansion. Multiple analyst downgrades (Baird to Neutral, Leerink to Market Perform) and much narrower coverage eligibility than expected directly undermine the bullish revision trend and 'unusually strong' news flow thesis. This materially weakens the fundamental case even if not directly hitting the operating margin or refinancing exit triggers."
   },
   "HALO": {
    "status": "ok",
-   "why": "Article asks if HALO stock can hit $140 but provides no guidance cut or revenue forecast revision below the $1.860 billion lower bound. Insufficient information to signal the exit condition."
+   "why": "Brief mention of potential $140 price target. No revenue guidance cuts reported; exit condition not triggered."
   },
   "LPG": {
    "status": "watch",
-   "why": "Article questions earnings durability and valuation after a strong run, raising concerns about sustainability of the thesis. However, it does not report actual Q2 fiscal 2027 earnings or revenue below $120 million, so the exit condition is not triggered yet. Warrants monitoring."
+   "why": "Article questions earnings durability and valuation after a strong multi-year run, raising caution on sustainability. No Q2 FY2027 earnings released yet; this is a soft caution on the thesis but not the specific revenue-below-$120M trigger."
   },
   "PBF": {
    "status": "ok",
-   "why": "Article about Valero (a competitor) discusses refining strength and margin benefits in the current environment. No indication that WTI has fallen below $70/bbl; the refining macro environment remains supportive of the thesis."
+   "why": "Stock mentioned among top picks in energy sector with no negative crude price developments reported. WTI remains elevated; exit condition of falling below $70/bbl not triggered."
   },
   "PGNY": {
    "status": "ok",
-   "why": "Article lists PGNY as a Strong Buy momentum stock on December 3rd. No disclosure of analyst consensus EPS estimates falling below $2.10 for the current fiscal year."
+   "why": "Included in Zacks Rank #1 momentum stocks list; no guidance cuts or analyst consensus EPS estimate revisions below $2.10 reported. Positive momentum supports thesis."
   },
   "REGN": {
    "status": "ok",
-   "why": "Multiple headlines report strong Dupixent and EYLEA HD sales, record drug sales, CRISPR breakthroughs, and pipeline advances. No FDA complete response letter for EYLEA HD pre-filled syringe disclosed. Positive catalysts reinforce the thesis; exit condition not triggered."
+   "why": "Strong Q3 earnings, record Dupixent sales, EYLEA HD demand confirmation, and CRISPR gene editing breakthrough all support thesis. No FDA complete response letter disclosed; exit condition not triggered. Pipeline and product momentum intact."
   },
   "RS": {
-   "status": "ok",
-   "why": "Article reports RS shares rallying 46% YTD on robust end-market demand, higher metal prices, and market share gains. No disclosure of a year-over-year revenue decline in Metals Service Centers. The October 21 earnings test has not yet occurred or been reported."
+   "status": "watch",
+   "why": "Article highlights strong 46% YTD momentum driven by robust demand and metal prices, supporting thesis. However, the exit condition references an October 21 Q3 earnings test, and while the YTD article is positive, there is no specific new earnings release or Q3 revenue data provided to confirm passage of that gate."
   },
   "SNDK": {
    "status": "watch",
-   "why": "Articles report OpenAI revenue stalling and AI demand concerns, leading to pullback in AI-related stocks including memory/storage plays. While SNDK is not explicitly mentioned as cutting guidance, the broader AI demand weakness and negative sentiment around AI chips/data storage could presage guidance cuts. No explicit Q2 FY2027 revenue guidance below $12.2 billion disclosed, but risk has risen materially."
+   "why": "Stock rallies despite Goldman Sachs price target cut and SK Hynix canceling its $45B NY plant (reducing NAND competition). Mixed signals: valuation support intact but competitive landscape and SK Hynix exit heighten scrutiny. No Q2 FY2027 revenue guidance below $12.2B reported; needs close monitoring."
   }
  },
  "reviews": {
   "DXCM": {
    "verdict": "at_risk",
    "action": "review",
-   "why": "The narrower-than-expected CMS coverage proposal weakens the sector-tailwind and revision-trend legs of a thesis that had only a slight edge, but neither exit trigger (operating margin guidance below 20% or refinancing difficulty) is reported. The proposal is still a coverage expansion and not final, so the thesis is damaged rather than broken; re-check estimate revisions, margin guidance, and credit facility status."
-  },
-  "PBF": {
-   "verdict": "at_risk",
-   "action": "review",
-   "why": "No evidence the WTI < $70 exit condition has occurred, and the Valero headline suggests a supportive refining backdrop, so the thesis is not broken. However, PBF is 27% below cost while a peer is up ~100%, and the provided data can't verify the earnings-revision or squeeze drivers, so the divergence warrants review."
+   "why": "The draft Medicare proposal gates Type 2 non-insulin coverage behind step therapy, shrinking the addressable market by an estimated 30-40%, and it triggered downgrades from Baird and Leerink that undercut the revision-trend and news-flow thesis. Neither exit condition (operating margin guidance below 20% or refinancing difficulty) has occurred, and the company still has net cash and double-digit growth, so the thesis is damaged but not broken."
   }
  }
 }

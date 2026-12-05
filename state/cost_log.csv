@@ -7531,3 +7531,5 @@ watch_news,claude-haiku-4-5-20251001,3936,912,0,0,0,False,False,0.0085,2026-12-0
 watch_news,gemma-4-31b-it,3538,2044,0,0,0,False,False,0.0,2026-12-04,watch
 watch_escalation,claude-sonnet-5-5,4748,585,0,0,0,False,False,0.01535,2026-12-04,watch
 watch_escalation,claude-sonnet-5-5,2003,472,0,0,0,False,False,0.00873,2026-12-04,watch
+watch_news,claude-haiku-4-5-20251001,5324,1035,0,0,0,False,False,0.0105,2026-12-04,watch
+watch_escalation,claude-sonnet-5-5,4696,481,0,0,0,False,False,0.0142,2026-12-04,watch
