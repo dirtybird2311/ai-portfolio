@@ -307,3 +307,4 @@ time,stage,status,cost,calls,fallbacks,seconds,paper,code_version,config_hash,er
 2026-12-04 23:24,screen,ok,0.0,0,0,1730,True,a9e9504af767,6816d7eb9fc6,
 2026-12-04 23:27,history,features,0.0,0,0,207,True,a9e9504af767,6816d7eb9fc6,
 2026-12-04 23:28,track,error,0.0,0,0,29,True,a9e9504af767,20fdd237ac8a,Market data missing: SPY not returned for tracking (usually a temporary Yahoo Finance problem; the run will retry).
+2026-12-05 16:36,rebuild,skipped,0.0,0,0,1,True,d9ad0cf2136c,20fdd237ac8a,
