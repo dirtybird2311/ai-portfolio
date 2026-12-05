@@ -1,0 +1,65 @@
+agent,url,title,status,snippet_kind,snippets,page_age
+macro_gather,https://www.cnbc.com/2026/12/03/iran-war-trump-hormuz-oil-.html,Iran threatens to retaliate regionwide if its energy sites are hit,cited,source_text,"The hardened rhetoric comes as the conflict between Iranian and U.S. forces over the Hormuz Straight has escalated to its highest intensity since the ... | Attacks from Iranian forces have targeted at least 15 commercial vessels on their way through the Strait of Hormuz during the second half of November,... | An escalation in recent weeks has seen the Iran-backed Houthi militia launch missile and drone attacks at airports and oil and gas facilities in Saudi... | The prolonged conflict has **disrupted commercial shipping through the Strait of Hormuz**, a critical maritime choke point that carried one-fifth of t...",
+macro_gather,https://www.cnbc.com/2026/12/02/oil-price-shipping-hormuz-wti-brent.html,Oil extends rally as mounting attacks on Gulf shipping raise supply concerns,cited,source_text,"Two oil tankers caught fire after striking sea mines in the Strait of Hormuz on Tuesday night, one near Oman's port of Khasab and the other in the eas...",
+macro_gather,https://www.cnbc.com/2026/12/01/oil-mideast-disruptions-supply-wti-brent-hormuz.html,"Oil rises nearly 5% as demand rebounds, Middle East supply disrupted",cited,source_text,"Three oil tankers struck mines while attempting to leave the strait on Tuesday, causing explosions and fires, Iran's Revolutionary Guards navy said.
+
+... | Yemen's Iran-aligned Houthis have stepped up attacks on Saudi energy infrastructure in recent weeks, claiming strikes on Jeddah port, gas facilities i...",
+macro_gather,https://www.npr.org/2026/11/17/g-s1-153946/russia-ukraine-war,Ukraine strikes major Russian bridge with drones and missiles as aerial attacks escalate,cited,source_text,"# Ukraine strikes major Russian bridge with drones and missiles as aerial attacks escalate
+KYIV, Ukraine — Ukrainian drones and missiles struck the vi... | ### Trump's envoys hope to get Europe involved in Russia-Ukraine peace talks
+Zelenskyy didn't detail the damage, but the Ukrainian General Staff said ...",
+macro_gather,https://www.crisisgroup.org/europe/caucasus/russia,Russia,cited,source_text,"* Kyiv intensified long-range strikes on oil sector, reportedly disrupting operations at 15 of country’s 35 major refineries.  | Further afield, Ukrainian drones 21 Nov struck Russian cargo ship in Gulf of Finland, next day hit Russian warship docked in Libyan port some 2,400km ...",
+macro_gather,https://www.cnbc.com/2026/11/25/ukraine-putin-russia-oil-refinery-attacks.html,Ukraine tells Putin to ‘stop complaining’ over oil refinery attacks as Russia promises retaliation,cited,source_text,"- Zelenskyy said Nov. 15 that Ukrainian strikes have disabled more than 55% of Russia’s oil-refining capacity.
+",
+macro_gather,https://www.npr.org/2026/11/23/nx-s1-6051013/russian-incursions-into-nato-territory-are-increasing,Russian incursions into NATO territory are increasing : NPR,cited,source_text,It started on Friday morning with what Polish authorities have now identified as **three Russian cruise missiles striking a rural part of southeastern... | It started on Friday morning with what Polish authorities have now identified as three Russian cruise missiles striking a rural part of southeastern P...,
+macro_gather,https://www.cfr.org/global-conflict-tracker/conflict/conflict-ukraine,War in Ukraine,cited,source_text,"# War in Ukraine
+## Latest News
+### Russian Strike on Shopping Mall in Kyiv Kills Five
+
+December 3, 2026
+
+- In its third straight day of daytime strik...",
+macro_gather,https://www.drewry.co.uk/supply-chain-advisors/supply-chain-expertise/world-container-index-assessed-by-drewry,Drewry - Service Expertise - World Container Index - 03 Dec,cited,source_text,"03 Dec 2026: **Drewry’s World Container Index (WCI) rose 7% to $4,308 per 40ft container**.
+
+ | - On the Asia-Europe/Med trade route, spot rates from Shanghai to Genoa rose 16% to $5,577 per 40ft container, while rates from Shanghai to Rotterdam ...",
+macro_gather,https://www.drewry.co.uk/trackers-and-indices/latest-trackers-and-indices,Drewry - Latest Trackers and Indices,cited,source_text,"26 Nov 2026: **Drewry’s World Container Index (WCI) decreased 3% to $4,032 per 40ft container**.
+
+",
+macro_gather,https://www.oecd.org/en/publications/2026/11/agricultural-policy-monitoring-and-evaluation-2026_5e15be68/full-report/public-support-for-farmers-and-consumers_54c902c5.html,Public support for farmers and consumers: Agricultural Policy Monitoring and Evaluation 2026,cited,source_text,**Constraints in the Panama Canal (due to low water levels)** and disruptions in the Red Sea/Suez route highlighted in previous editions of this repor...,
+macro_gather,https://www.cnbc.com/2026/12/03/oil-rises-for-a-third-day-as-gulf-shipping-attacks-increase-supply-worries.html,Oil falls as market weighs mounting supply and Gulf tanker attacks,consulted,source_text,,1 days ago
+macro_gather,https://www.cnbc.com/2026/12/04/brian-sullivan-why-oil-could-fall-to-60-a-barrel-next-year.html,Brian Sullivan: Why oil could fall to $60 a barrel next year,consulted,source_text,,0 days ago
+macro_gather,https://www.cnbc.com/2026/12/04/oil-inches-up-after-more-than-2percent-drop-investors-eye-middle-east-disruptions.html,"Oil inches up after more than 2% drop, investors eye Middle East disruptions",consulted,source_text,,0 days ago
+macro_gather,https://www.cnbc.com/amp/2026/12/01/oil-mideast-disruptions-supply-wti-brent-hormuz.html,Oil rises as Mideast disruptions counter supply glut concern,consulted,source_text,,3 days ago
+macro_gather,https://www.cnbc.com/2026/12/04/oil-prices-brent-wti.html,"Oil falls after US employment declines, crude inventories build",consulted,source_text,,0 days ago
+macro_gather,https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html,Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade,consulted,source_text,,2 days ago
+macro_gather,https://www.cnbc.com/2026/12/01/iran-trump-war-hormuz-oil-.html,"Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says, as fighting escalates",consulted,source_text,,3 days ago
+macro_gather,https://www.cfr.org/global-conflict-tracker/conflict/conflict-ukraine/alerts,Latest News,consulted,source_text,,110 days ago
+macro_gather,https://www.npr.org/2026/11/24/nx-s1-6051564/fighting-between-russia-and-ukraine-has-expanded-geographically-drawing-concerns,"Fighting between Russia and Ukraine has expanded geographically, drawing concerns : NPR",consulted,source_text,,10 days ago
+macro_gather,https://www.npr.org/2026/11/12/nx-s1-6038809/us-envoys-meet-putin-russia-ukraine-war-talks,"U.S. envoys meet with Putin in Moscow on Ukraine talks, then see Zelenskyy in Dublin",consulted,source_text,,22 days ago
+macro_gather,https://www.crisisgroup.org/europe/eastern-europe/ukraine,Ukraine,consulted,source_text,,51 days ago
+macro_gather,https://www.npr.org/2026/11/08/nx-s1-6034014/europe-join-us-brokered-ukraine-talks-abu-dhabi-russia,"Europe to join U.S.-brokered Ukraine talks in Abu Dhabi, defying Kremlin objections : NPR",consulted,source_text,,26 days ago
+macro_gather,https://www.ismworld.org/supply-management-news-and-reports/news-publications/inside-supply-management-magazine/blog/2026/2026-03/the-impacts-of-the-iran-attack-on-supply-chains-and-global-business/,The Impacts of the Iran Attack on Supply Chains and Global Business,consulted,source_text,,277 days ago
+macro_gather,https://cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html,Saudi-led coalition strikes Houthi targets as the Iran-backed group vows to hit key ports,consulted,source_text,,5 days ago
+macro_gather,https://www.cnbc.com/2026/03/02/strait-of-hormuz-crisis-us-iran-israel-war-shipping-trade-oil.html,The Strait of Hormuz crisis explained: What it means for global shipping,consulted,source_text,,277 days ago
+macro_gather,https://cnbc.com/2026/12/03/iran-war-trump-hormuz-oil-.html,Iran threatens to retaliate regionwide if its energy sites are hit,consulted,source_text,,1 days ago
+macro_gather,https://npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks,Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks : NPR,consulted,source_text,,5 days ago
+macro_gather,https://www.imf.org/en/blogs/articles/2026/04/29/global-disruptions-are-testing-how-the-world-moves-goods-and-people,Global Disruptions Are Testing How the World Moves Goods and People,consulted,source_text,,220 days ago
+macro_gather,https://portwatch.imf.org/pages/eventc1000000,eventc1000000,consulted,source_text,,1085 days ago
+macro_gather,https://www.oecd.org/en/publications/risks-and-resilience-in-global-trade_1c66c439-en/full-report/component-6.html,Maritime transportation disruptions and international trade: Risks and Resilience in Global Trade,consulted,source_text,,724 days ago
+macro_gather,https://www.eia.gov/todayinenergy/detail.php?id=61363,Red Sea attacks increase shipping times and freight rates - U.S. Energy Information Administration (EIA),consulted,source_text,,1038 days ago
+macro_gather,https://www.cnbc.com/video/2026/08/06/panama-canal-transit-costs-hit-record-amid-global-shipping-disruptions.html,Panama Canal transit costs hit record amid global shipping disruptions,consulted,source_text,,120 days ago
+macro_gather,https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/12/oecd-economic-outlook-volume-2026-issue-2_a0662bef/7d1b78b8-en.pdf,"OECD Economic Outlook, Volume 2026 Issue 2 (EN)",consulted,source_text,,0 days ago
+macro_gather,https://www.cnbc.com/2026/07/30/strait-hormuz-drone-shipping-risks.html,Strait of Hormuz and drone threats to global shipping,consulted,source_text,,127 days ago
+macro_gather,https://www.eia.gov/todayinenergy/detail.php?id=60842,"Drought at the Panama Canal delays energy shipments, increasing shipping costs - U.S. Energy Information Administration (EIA)",consulted,source_text,,1131 days ago
+macro_gather,https://portwatch.imf.org/pages/76f7d4b0062e46c5bbc862d4c3ce1d4b,eventc1000001 - IMF PortWatch - International Monetary Fund,consulted,source_text,,
+macro_gather,https://www.cnbc.com/amp/2026/08/12/cctv-script-12/08/26.html,CCTV Script 12/08/26,consulted,source_text,,114 days ago
+macro_gather,https://www.npr.org/2026/08/14/nx-s1-5929414/why-some-companies-are-paying-more-than-1-million-to-get-through-the-panama-canal,Why some companies are paying more than $1 million to get through the Panama Canal : NPR,consulted,source_text,,112 days ago
+macro_gather,https://www.cnbc.com/2026/02/06/panama-canal-us-trump-china-xi-ck-hutchison-ports.html,U.S.-China power struggle thrusts Panama Canal back into the spotlight,consulted,source_text,,302 days ago
+macro_gather,https://www.cfr.org/articles/whats-causing-panama-canal-logjam,What’s Causing the Panama Canal Logjam,consulted,source_text,,1162 days ago
+macro_gather,https://www.drewry.co.uk/,"Drewry - Maritime Research, Consulting and Financial Advisory Services",consulted,source_text,,543 days ago
+macro_gather,https://www.drewry.co.uk/supply-chain-advisors/world-container-index-weekly-update?topics=Supply+Chain+Advisors,Drewry - World Container Index Weekly Update - World Container Index - 26 Nov,consulted,source_text,,7 days ago
+macro_gather,https://www.drewry.co.uk/trackers-and-indices/latest-trackers-and-indices/world-container-index-assessed-by-drewry,Drewry - Latest Trackers and Indices - World Container Index - 19 Nov,consulted,source_text,,
+macro_gather,https://www.drewry.co.uk/supply-chain-advisors/supply-chain-expertise/cancelled-sailings-tracker,Drewry - Service Expertise - Cancelled Sailings Tracker - 27 Nov,consulted,source_text,,7 days ago
+macro_gather,https://www.drewry.co.uk/maritime-research-products/container-freight-rate-insight-annual-subscription?redirected=1,Drewry - Maritime Research Products - Container Freight Rate Insight (Annual Subscription),consulted,source_text,,
+macro_gather,https://www.drewry.co.uk/trackers-and-indices/trackers-and-indices-hub-section,Drewry - Trackers and Indices Hub Section,consulted,source_text,,
+macro_gather,https://www.drewry.co.uk/trackers-and-indices/latest-trackers-and-indices/ais-weekly-assessment,Drewry - Latest Trackers and Indices - AIS Analytics - Week 39 2026,consulted,source_text,,
+macro_gather,https://www.drewry.co.uk/logistics-executive-briefing/logistics-executive-briefing-articles/world-container-index-methodology,Drewry - Logistics Executive Briefing - World Container Index: Methodology,consulted,source_text,,703 days ago

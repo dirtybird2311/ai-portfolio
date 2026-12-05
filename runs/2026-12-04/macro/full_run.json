@@ -1,0 +1,5119 @@
+{
+ "packet": {
+  "today": "2026-12-04",
+  "why_this_run": [
+   "tripwire: Initial jobless claims, 4-wk avg is newly unusual (z -1.9 -> -2.0)"
+  ],
+  "fred": {
+   "PCEPILFE": {
+    "id": "PCEPILFE",
+    "label": "Core PCE inflation YoY %",
+    "tier": "core",
+    "latest": 3.26,
+    "as_of": "2026-10-31",
+    "3m_ago": 3.0,
+    "12m_ago": 2.7,
+    "direction_3m": "rising",
+    "z_5yr": -0.47,
+    "percentile_5yr": 55.74,
+    "flags": []
+   },
+   "CPIAUCSL": {
+    "id": "CPIAUCSL",
+    "label": "CPI inflation YoY %",
+    "tier": "core",
+    "latest": 4.08,
+    "as_of": "2026-10-31",
+    "3m_ago": 3.3,
+    "12m_ago": 2.73,
+    "direction_3m": "rising",
+    "z_5yr": -0.15,
+    "percentile_5yr": 63.93,
+    "flags": []
+   },
+   "CPILFESL": {
+    "id": "CPILFESL",
+    "label": "Core CPI inflation YoY %",
+    "tier": "core",
+    "latest": 2.87,
+    "as_of": "2026-10-31",
+    "3m_ago": 2.47,
+    "12m_ago": 2.7,
+    "direction_3m": "rising",
+    "z_5yr": -0.89,
+    "percentile_5yr": 24.59,
+    "flags": []
+   },
+   "CES0500000003": {
+    "id": "CES0500000003",
+    "label": "Average hourly earnings YoY %",
+    "tier": "core",
+    "latest": 2.97,
+    "as_of": "2026-11-30",
+    "3m_ago": 3.21,
+    "12m_ago": 3.93,
+    "direction_3m": "falling",
+    "z_5yr": -1.83,
+    "percentile_5yr": 0.0,
+    "flags": []
+   },
+   "UNRATE": {
+    "id": "UNRATE",
+    "label": "Unemployment rate %",
+    "tier": "core",
+    "latest": 4.0,
+    "as_of": "2026-11-01",
+    "3m_ago": 4.1,
+    "12m_ago": 4.4,
+    "direction_3m": "falling",
+    "z_5yr": 0.15,
+    "percentile_5yr": 47.54,
+    "flags": []
+   },
+   "PAYEMS": {
+    "id": "PAYEMS",
+    "label": "Payrolls monthly change (thousands)",
+    "tier": "core",
+    "latest": -6.0,
+    "as_of": "2026-11-30",
+    "3m_ago": -10.0,
+    "12m_ago": 41.0,
+    "direction_3m": "flat",
+    "z_5yr": -0.94,
+    "percentile_5yr": 11.48,
+    "flags": []
+   },
+   "IC4WSA": {
+    "id": "IC4WSA",
+    "label": "Initial jobless claims, 4-wk avg",
+    "tier": "core",
+    "latest": 194000.0,
+    "as_of": "2026-11-28",
+    "3m_ago": 203250.0,
+    "12m_ago": 226750.0,
+    "direction_3m": "falling",
+    "z_5yr": -2.03,
+    "percentile_5yr": 0.0,
+    "flags": [
+     "UNUSUAL (z=-2.0 vs 5-yr history)"
+    ]
+   },
+   "DFF": {
+    "id": "DFF",
+    "label": "Fed funds effective rate %",
+    "tier": "core",
+    "latest": 3.89,
+    "as_of": "2026-12-03",
+    "3m_ago": 3.63,
+    "12m_ago": 3.89,
+    "direction_3m": "flat",
+    "z_5yr": -0.02,
+    "percentile_5yr": 39.34,
+    "flags": []
+   },
+   "DGS2": {
+    "id": "DGS2",
+    "label": "2-yr Treasury yield %",
+    "tier": "core",
+    "latest": 4.86,
+    "as_of": "2026-12-03",
+    "3m_ago": 4.34,
+    "12m_ago": 3.47,
+    "direction_3m": "rising",
+    "z_5yr": 1.01,
+    "percentile_5yr": 86.89,
+    "flags": []
+   },
+   "DGS10": {
+    "id": "DGS10",
+    "label": "10-yr Treasury yield %",
+    "tier": "core",
+    "latest": 5.08,
+    "as_of": "2026-12-03",
+    "3m_ago": 4.75,
+    "12m_ago": 4.02,
+    "direction_3m": "rising",
+    "z_5yr": 1.43,
+    "percentile_5yr": 96.72,
+    "flags": []
+   },
+   "T10Y2Y": {
+    "id": "T10Y2Y",
+    "label": "10-yr minus 2-yr spread",
+    "tier": "core",
+    "latest": 0.22,
+    "as_of": "2026-12-04",
+    "3m_ago": 0.41,
+    "12m_ago": 0.55,
+    "direction_3m": "falling",
+    "z_5yr": 0.39,
+    "percentile_5yr": 54.1,
+    "flags": []
+   },
+   "BAMLH0A0HYM2": {
+    "id": "BAMLH0A0HYM2",
+    "label": "High-yield credit spread",
+    "tier": "core",
+    "latest": 3.48,
+    "as_of": "2026-12-03",
+    "3m_ago": 2.63,
+    "12m_ago": 2.92,
+    "direction_3m": "rising",
+    "z_5yr": 1.28,
+    "percentile_5yr": 86.49,
+    "flags": []
+   },
+   "NFCI": {
+    "id": "NFCI",
+    "label": "Chicago Fed financial conditions (negative = loose)",
+    "tier": "core",
+    "latest": -0.41,
+    "as_of": "2026-11-27",
+    "3m_ago": -0.54,
+    "12m_ago": -0.51,
+    "direction_3m": "rising",
+    "z_5yr": -0.11,
+    "percentile_5yr": 54.1,
+    "flags": []
+   },
+   "DCOILWTICO": {
+    "id": "DCOILWTICO",
+    "label": "WTI crude oil $/bbl",
+    "tier": "core",
+    "latest": 86.72,
+    "as_of": "2026-12-01",
+    "3m_ago": 87.03,
+    "12m_ago": 58.58,
+    "direction_3m": "flat",
+    "z_5yr": 0.49,
+    "percentile_5yr": 73.77,
+    "flags": []
+   },
+   "DCOILBRENTEU": {
+    "id": "DCOILBRENTEU",
+    "label": "Brent crude oil $/bbl",
+    "tier": "core",
+    "latest": 98.28,
+    "as_of": "2026-12-01",
+    "3m_ago": 89.75,
+    "12m_ago": 64.07,
+    "direction_3m": "rising",
+    "z_5yr": 0.74,
+    "percentile_5yr": 80.33,
+    "flags": []
+   },
+   "DTWEXBGS": {
+    "id": "DTWEXBGS",
+    "label": "Trade-weighted dollar index",
+    "tier": "driver",
+    "latest": 123.99,
+    "as_of": "2026-11-27",
+    "3m_ago": 119.7,
+    "12m_ago": 121.39,
+    "direction_3m": "rising",
+    "z_5yr": 0.85,
+    "percentile_5yr": 83.61,
+    "flags": []
+   },
+   "MORTGAGE30US": {
+    "id": "MORTGAGE30US",
+    "label": "30-yr mortgage rate %",
+    "tier": "driver",
+    "latest": 7.21,
+    "as_of": "2026-12-03",
+    "3m_ago": 6.66,
+    "12m_ago": 6.23,
+    "direction_3m": "rising",
+    "z_5yr": 0.93,
+    "percentile_5yr": 90.16,
+    "flags": []
+   },
+   "PERMIT": {
+    "id": "PERMIT",
+    "label": "Building permits (thousands, annual rate)",
+    "tier": "driver",
+    "latest": 1297.0,
+    "as_of": "2026-10-01",
+    "3m_ago": 1374.0,
+    "12m_ago": 1444.0,
+    "direction_3m": "falling",
+    "z_5yr": -1.53,
+    "percentile_5yr": 0.0,
+    "flags": []
+   },
+   "TOTLL": {
+    "id": "TOTLL",
+    "label": "Bank loans & leases YoY %",
+    "tier": "driver",
+    "latest": 7.66,
+    "as_of": "2026-11-30",
+    "3m_ago": 7.16,
+    "12m_ago": 5.57,
+    "direction_3m": "flat",
+    "z_5yr": 0.58,
+    "percentile_5yr": 73.77,
+    "flags": []
+   },
+   "DHHNGSP": {
+    "id": "DHHNGSP",
+    "label": "Henry Hub natural gas $/MMBtu",
+    "tier": "driver",
+    "latest": 3.14,
+    "as_of": "2026-12-01",
+    "3m_ago": 2.9,
+    "12m_ago": 4.59,
+    "direction_3m": "flat",
+    "z_5yr": -0.25,
+    "percentile_5yr": 57.38,
+    "flags": []
+   },
+   "PCOPPUSDM": {
+    "id": "PCOPPUSDM",
+    "label": "Copper $/metric ton",
+    "tier": "driver",
+    "latest": 14507.97,
+    "as_of": "2026-10-01",
+    "3m_ago": 13552.04,
+    "12m_ago": 9994.77,
+    "direction_3m": "rising",
+    "z_5yr": 2.52,
+    "percentile_5yr": 98.36,
+    "flags": [
+     "UNUSUAL (z=+2.5 vs 5-yr history)"
+    ]
+   },
+   "GASREGW": {
+    "id": "GASREGW",
+    "label": "Regular gasoline $/gal",
+    "tier": "driver",
+    "latest": 3.5,
+    "as_of": "2026-11-30",
+    "3m_ago": 4.1,
+    "12m_ago": 3.06,
+    "direction_3m": "falling",
+    "z_5yr": -0.06,
+    "percentile_5yr": 54.1,
+    "flags": []
+   },
+   "PFOODINDEXM": {
+    "id": "PFOODINDEXM",
+    "label": "Global food price index",
+    "tier": "driver",
+    "latest": 138.71,
+    "as_of": "2026-10-01",
+    "3m_ago": 130.31,
+    "12m_ago": 126.66,
+    "direction_3m": "rising",
+    "z_5yr": 0.32,
+    "percentile_5yr": 77.05,
+    "flags": []
+   },
+   "IR": {
+    "id": "IR",
+    "label": "Import prices YoY %",
+    "tier": "driver",
+    "latest": 9.23,
+    "as_of": "2026-10-31",
+    "3m_ago": 6.09,
+    "12m_ago": -0.21,
+    "direction_3m": "rising",
+    "z_5yr": 1.31,
+    "percentile_5yr": 83.61,
+    "flags": []
+   },
+   "RSAFS": {
+    "id": "RSAFS",
+    "label": "Retail sales YoY %",
+    "tier": "driver",
+    "latest": 6.82,
+    "as_of": "2026-10-31",
+    "3m_ago": 4.53,
+    "12m_ago": 2.73,
+    "direction_3m": "rising",
+    "z_5yr": 0.52,
+    "percentile_5yr": 77.05,
+    "flags": []
+   },
+   "PSAVERT": {
+    "id": "PSAVERT",
+    "label": "Personal saving rate %",
+    "tier": "driver",
+    "latest": 4.1,
+    "as_of": "2026-10-01",
+    "3m_ago": 4.2,
+    "12m_ago": 5.1,
+    "direction_3m": "flat",
+    "z_5yr": -0.95,
+    "percentile_5yr": 18.03,
+    "flags": []
+   },
+   "CP": {
+    "id": "CP",
+    "label": "Corporate profits YoY %",
+    "tier": "driver",
+    "latest": 23.08,
+    "as_of": "2026-07-31",
+    "3m_ago": 26.61,
+    "12m_ago": 6.54,
+    "direction_3m": "falling",
+    "z_5yr": 1.87,
+    "percentile_5yr": 93.44,
+    "flags": []
+   },
+   "T10YIE": {
+    "id": "T10YIE",
+    "label": "10-yr breakeven inflation %",
+    "tier": "watch",
+    "latest": 2.11,
+    "as_of": "2026-12-04",
+    "3m_ago": 2.31,
+    "12m_ago": 2.23,
+    "direction_3m": "falling",
+    "z_5yr": -1.57,
+    "percentile_5yr": 0.0,
+    "flags": []
+   },
+   "A191RL1Q225SBEA": {
+    "id": "A191RL1Q225SBEA",
+    "label": "Real GDP growth, annualized %",
+    "tier": "watch",
+    "latest": 4.3,
+    "as_of": "2026-07-01",
+    "3m_ago": 2.5,
+    "12m_ago": 4.0,
+    "direction_3m": "rising",
+    "z_5yr": 0.96,
+    "percentile_5yr": 88.52,
+    "flags": []
+   },
+   "GDPNOW": {
+    "id": "GDPNOW",
+    "label": "Atlanta Fed GDPNow estimate %",
+    "tier": "watch",
+    "latest": 3.1,
+    "as_of": "2026-10-01",
+    "3m_ago": 1.54,
+    "12m_ago": 3.47,
+    "direction_3m": "rising",
+    "z_5yr": 0.35,
+    "percentile_5yr": 68.85,
+    "flags": []
+   },
+   "INDPRO": {
+    "id": "INDPRO",
+    "label": "Industrial production YoY %",
+    "tier": "watch",
+    "latest": 1.66,
+    "as_of": "2026-10-31",
+    "3m_ago": 0.92,
+    "12m_ago": 1.25,
+    "direction_3m": "rising",
+    "z_5yr": 0.67,
+    "percentile_5yr": 81.97,
+    "flags": []
+   },
+   "UMCSENT": {
+    "id": "UMCSENT",
+    "label": "U. Michigan consumer sentiment",
+    "tier": "watch",
+    "latest": 48.0,
+    "as_of": "2026-10-01",
+    "3m_ago": 49.5,
+    "12m_ago": 55.1,
+    "direction_3m": "flat",
+    "z_5yr": -1.63,
+    "percentile_5yr": 1.64,
+    "flags": []
+   },
+   "VIXCLS": {
+    "id": "VIXCLS",
+    "label": "VIX",
+    "tier": "watch",
+    "latest": 18.46,
+    "as_of": "2026-12-03",
+    "3m_ago": 14.92,
+    "12m_ago": 16.35,
+    "direction_3m": "rising",
+    "z_5yr": -0.05,
+    "percentile_5yr": 59.02,
+    "flags": []
+   },
+   "OVXCLS": {
+    "id": "OVXCLS",
+    "label": "Oil volatility index (OVX)",
+    "tier": "driver",
+    "latest": 41.76,
+    "as_of": "2026-12-03",
+    "3m_ago": 44.91,
+    "12m_ago": 35.95,
+    "direction_3m": "falling",
+    "z_5yr": -0.05,
+    "percentile_5yr": 55.74,
+    "flags": []
+   },
+   "EPUTRADE": {
+    "id": "EPUTRADE",
+    "label": "Trade policy uncertainty index",
+    "tier": "driver",
+    "latest": 1273.75,
+    "as_of": "2026-10-01",
+    "3m_ago": 1230.86,
+    "12m_ago": 3767.43,
+    "direction_3m": "flat",
+    "z_5yr": 0.09,
+    "percentile_5yr": 65.57,
+    "flags": []
+   },
+   "USEPUINDXD": {
+    "id": "USEPUINDXD",
+    "label": "Economic policy uncertainty index (daily news)",
+    "tier": "watch",
+    "latest": 162.43,
+    "as_of": "2026-12-03",
+    "3m_ago": 266.29,
+    "12m_ago": 321.03,
+    "direction_3m": "falling",
+    "z_5yr": -0.38,
+    "percentile_5yr": 47.54,
+    "flags": []
+   },
+   "SAHMREALTIME": {
+    "id": "SAHMREALTIME",
+    "label": "Sahm rule recession indicator",
+    "tier": "watch",
+    "latest": -0.03,
+    "as_of": "2026-11-01",
+    "3m_ago": -0.03,
+    "12m_ago": 0.23,
+    "direction_3m": "flat",
+    "z_5yr": -0.89,
+    "percentile_5yr": 14.75,
+    "flags": []
+   },
+   "ECIWAG": {
+    "id": "ECIWAG",
+    "label": "Employment Cost Index (wages) YoY %",
+    "tier": "watch",
+    "latest": 3.12,
+    "as_of": "2026-07-31",
+    "3m_ago": 3.14,
+    "12m_ago": 3.58,
+    "direction_3m": "flat",
+    "z_5yr": -1.49,
+    "percentile_5yr": 0.0,
+    "flags": []
+   },
+   "JTSJOL": {
+    "id": "JTSJOL",
+    "label": "Job openings (thousands)",
+    "tier": "watch",
+    "latest": 7739.0,
+    "as_of": "2026-10-01",
+    "3m_ago": 7182.0,
+    "12m_ago": 7169.0,
+    "direction_3m": "rising",
+    "z_5yr": -0.55,
+    "percentile_5yr": 47.54,
+    "flags": []
+   },
+   "JTSQUR": {
+    "id": "JTSQUR",
+    "label": "Quits rate %",
+    "tier": "watch",
+    "latest": 2.1,
+    "as_of": "2026-10-01",
+    "3m_ago": 2.0,
+    "12m_ago": 1.9,
+    "direction_3m": "rising",
+    "z_5yr": -0.53,
+    "percentile_5yr": 34.43,
+    "flags": []
+   },
+   "DTB3": {
+    "id": "DTB3",
+    "label": "3-month T-bill %",
+    "tier": "watch",
+    "latest": 4.22,
+    "as_of": "2026-12-03",
+    "3m_ago": 3.78,
+    "12m_ago": 3.73,
+    "direction_3m": "rising",
+    "z_5yr": 0.21,
+    "percentile_5yr": 50.82,
+    "flags": []
+   },
+   "DRTSCILM": {
+    "id": "DRTSCILM",
+    "label": "Banks tightening business loan standards (net %)",
+    "tier": "watch",
+    "latest": 1.7,
+    "as_of": "2026-10-01",
+    "3m_ago": 8.1,
+    "12m_ago": 9.5,
+    "direction_3m": "falling",
+    "z_5yr": -0.68,
+    "percentile_5yr": 24.59,
+    "flags": []
+   },
+   "PALLFNFINDEXM": {
+    "id": "PALLFNFINDEXM",
+    "label": "Global all-commodity price index",
+    "tier": "watch",
+    "latest": 224.91,
+    "as_of": "2026-10-01",
+    "3m_ago": 194.63,
+    "12m_ago": 167.46,
+    "direction_3m": "rising",
+    "z_5yr": 1.69,
+    "percentile_5yr": 88.52,
+    "flags": []
+   },
+   "BOPGSTB": {
+    "id": "BOPGSTB",
+    "label": "U.S. trade balance ($M)",
+    "tier": "watch",
+    "latest": -105047.0,
+    "as_of": "2026-09-01",
+    "3m_ago": -75752.0,
+    "12m_ago": -59642.0,
+    "direction_3m": "falling",
+    "z_5yr": -1.86,
+    "percentile_5yr": 6.56,
+    "flags": [
+     "STALE (94 days old)"
+    ]
+   },
+   "MTSDS133FMS": {
+    "id": "MTSDS133FMS",
+    "label": "Federal deficit, 12-month total ($M)",
+    "tier": "watch",
+    "latest": -2112241.66,
+    "as_of": "2026-10-01",
+    "3m_ago": -1804507.92,
+    "12m_ago": -1775711.46,
+    "direction_3m": "falling",
+    "z_5yr": -0.86,
+    "percentile_5yr": 16.39,
+    "flags": []
+   },
+   "B235RC1Q027SBEA": {
+    "id": "B235RC1Q027SBEA",
+    "label": "Customs duties (tariff revenue) YoY %",
+    "tier": "watch",
+    "latest": -17.51,
+    "as_of": "2026-07-31",
+    "3m_ago": 13.23,
+    "12m_ago": 292.26,
+    "direction_3m": "falling",
+    "z_5yr": -0.7,
+    "percentile_5yr": 14.75,
+    "flags": []
+   },
+   "CLVMNACSCAB1GQEA19": {
+    "id": "CLVMNACSCAB1GQEA19",
+    "label": "Euro area real GDP YoY %",
+    "tier": "watch",
+    "latest": 1.28,
+    "as_of": "2026-07-31",
+    "3m_ago": 1.19,
+    "12m_ago": 1.11,
+    "direction_3m": "flat",
+    "z_5yr": -0.39,
+    "percentile_5yr": 49.18,
+    "flags": []
+   }
+  },
+  "fed_projections_dot_plot": {
+   "Fed funds rate, median projection %": {
+    "series": "FEDTARMD",
+    "by_year": {
+     "2026": 4.1,
+     "2027": 4.1,
+     "2028": 3.9,
+     "2029": 3.6
+    }
+   },
+   "Fed funds rate, longer-run median %": {
+    "series": "FEDTARMDLR",
+    "by_year": {
+     "2025": 3.0,
+     "2026": 3.2
+    }
+   },
+   "Core PCE inflation, median projection %": {
+    "series": "JCXFEMD",
+    "by_year": {
+     "2026": 3.4,
+     "2027": 2.5,
+     "2028": 2.2,
+     "2029": 2.0
+    }
+   },
+   "Unemployment rate, median projection %": {
+    "series": "UNRATEMD",
+    "by_year": {
+     "2026": 4.1,
+     "2027": 4.1,
+     "2028": 4.1,
+     "2029": 4.1
+    }
+   },
+   "Real GDP growth, median projection %": {
+    "series": "GDPC1MD",
+    "by_year": {
+     "2026": 2.3,
+     "2027": 2.4,
+     "2028": 2.2,
+     "2029": 2.1
+    }
+   }
+  },
+  "facts": {
+   "SEP_FEDTARMD_2026": 4.1,
+   "SEP_FEDTARMD_2027": 4.1,
+   "SEP_FEDTARMD_2028": 3.9,
+   "SEP_FEDTARMD_2029": 3.6,
+   "SEP_FEDTARMDLR_2025": 3.0,
+   "SEP_FEDTARMDLR_2026": 3.2,
+   "SEP_JCXFEMD_2026": 3.4,
+   "SEP_JCXFEMD_2027": 2.5,
+   "SEP_JCXFEMD_2028": 2.2,
+   "SEP_JCXFEMD_2029": 2.0,
+   "SEP_UNRATEMD_2026": 4.1,
+   "SEP_UNRATEMD_2027": 4.1,
+   "SEP_UNRATEMD_2028": 4.1,
+   "SEP_UNRATEMD_2029": 4.1,
+   "SEP_GDPC1MD_2026": 2.3,
+   "SEP_GDPC1MD_2027": 2.4,
+   "SEP_GDPC1MD_2028": 2.2,
+   "SEP_GDPC1MD_2029": 2.1
+  },
+  "calc": {
+   "regime": "Reflation (growth up, inflation up)",
+   "fed_direction": "on hold",
+   "market_implied_fed_path": {
+    "2yr_minus_fed_funds": 0.97,
+    "reading": "markets price further hikes"
+   },
+   "copper_gold_ratio": {
+    "latest": 3.52,
+    "3m_ago": 3.32,
+    "as_of": "2026-10-31"
+   },
+   "gold": {
+    "latest": 3820.1,
+    "as_of": "2026-12-04",
+    "3m_ago": 4476.6
+   },
+   "recession_risk": {
+    "p_12m": 0.212,
+    "typical": 0.229,
+    "level": "normal",
+    "yield_curve_model": 0.161,
+    "in_recession_now_p": 0.012,
+    "top_drivers": "Chicago Fed financial conditions (above 0 = tighter than average) -0.7, 10-yr minus 3-month Treasury spread (pts) +0.7, S&P 500, 6-month return (%) +0.6",
+    "oos_auc": 0.874
+   },
+   "pullback_risk": {
+    "p_10pct_3m": 0.143,
+    "typical": 0.134,
+    "level": "normal",
+    "top_drivers": "S&P 500 1-month realized volatility (log) +0.2, S&P 500 vs its 200-day average (%) +0.2, Baa corporate bond spread over 10-yr Treasury (pts) -0.1",
+    "oos_auc": 0.677
+   },
+   "risk_indicators": {
+    "Yield curve (10y - 3m)": "0.72 (positive; inverted 0 of the last 24 months)",
+    "Sahm rule (real time)": "-0.03 (calm)",
+    "High-yield credit spread": "3.48 (90th percentile since 2023; widening)",
+    "Chicago Fed financial conditions (NFCI)": "-0.41 (looser than average)",
+    "S&P 500 vs 200-day average": "-1.0% (below (downtrend))",
+    "S&P 500 1-month volatility": "31% (96th percentile since 1970 (stressed))",
+    "Geopolitical Risk Index (30-day avg)": "158.3 (93th percentile since 1985 (elevated))",
+    "Economic policy uncertainty (30-day avg)": "492.6 (99th percentile since 1985 (elevated))",
+    "Trade policy uncertainty (monthly)": "1273.8 (95th percentile since 1985 (elevated))",
+    "Oil volatility (OVX)": "41.8 (68th percentile since 2007)",
+    "Oil futures curve (front vs ~6 months out)": "+9.0% (steep backwardation: oil is scarce NOW (real supply squeeze))",
+    "Jobless claims, 6-month change": "-8% (stable)"
+   }
+  },
+  "history_by_regime": {
+   "current_regime": "Reflation (growth up, inflation up)",
+   "current_fed": "on hold",
+   "sectors": {
+    "Technology": {
+     "same_regime_1m": {
+      "avg_excess_%": 0.34,
+      "beat_spy_%": 53.0,
+      "n_months": 83
+     },
+     "same_regime_and_fed_1m": {
+      "avg_excess_%": 0.29,
+      "beat_spy_%": 55.6,
+      "n_months": 54
+     },
+     "same_regime_3m": {
+      "avg_excess_%": 0.37,
+      "beat_spy_%": 56.1,
+      "n_months": 82
+     },
+     "same_regime_and_fed_3m": {
+      "avg_excess_%": 0.27,
+      "beat_spy_%": 54.7,
+      "n_months": 53
+     }
+    },
+    "Financials": {
+     "same_regime_1m": {
+      "avg_excess_%": 0.36,
+      "beat_spy_%": 48.2,
+      "n_months": 83
+     },
+     "same_regime_and_fed_1m": {
+      "avg_excess_%": 0.43,
+      "beat_spy_%": 48.1,
+      "n_months": 54
+     },
+     "same_regime_3m": {
+      "avg_excess_%": 0.43,
+      "beat_spy_%": 43.9,
+      "n_months": 82
+     },
+     "same_regime_and_fed_3m": {
+      "avg_excess_%": 0.48,
+      "beat_spy_%": 45.3,
+      "n_months": 53
+     }
+    },
+    "Health Care": {
+     "same_regime_1m": {
+      "avg_excess_%": -0.03,
+      "beat_spy_%": 51.8,
+      "n_months": 83
+     },
+     "same_regime_and_fed_1m": {
+      "avg_excess_%": 0.15,
+      "beat_spy_%": 50.0,
+      "n_months": 54
+     },
+     "same_regime_3m": {
+      "avg_excess_%": 0.01,
+      "beat_spy_%": 52.4,
+      "n_months": 82
+     },
+     "same_regime_and_fed_3m": {
+      "avg_excess_%": 0.11,
+      "beat_spy_%": 54.7,
+      "n_months": 53
+     }
+    },
+    "Energy": {
+     "same_regime_1m": {
+      "avg_excess_%": 0.14,
+      "beat_spy_%": 45.8,
+      "n_months": 83
+     },
+     "same_regime_and_fed_1m": {
+      "avg_excess_%": 0.54,
+      "beat_spy_%": 48.1,
+      "n_months": 54
+     },
+     "same_regime_3m": {
+      "avg_excess_%": 3.58,
+      "beat_spy_%": 56.1,
+      "n_months": 82
+     },
+     "same_regime_and_fed_3m": {
+      "avg_excess_%": 3.55,
+      "beat_spy_%": 52.8,
+      "n_months": 53
+     }
+    },
+    "Industrials": {
+     "same_regime_1m": {
+      "avg_excess_%": 0.14,
+      "beat_spy_%": 54.2,
+      "n_months": 83
+     },
+     "same_regime_and_fed_1m": {
+      "avg_excess_%": 0.4,
+      "beat_spy_%": 59.3,
+      "n_months": 54
+     },
+     "same_regime_3m": {
+      "avg_excess_%": 0.67,
+      "beat_spy_%": 53.7,
+      "n_months": 82
+     },
+     "same_regime_and_fed_3m": {
+      "avg_excess_%": 0.93,
+      "beat_spy_%": 56.6,
+      "n_months": 53
+     }
+    },
+    "Consumer Discretionary": {
+     "same_regime_1m": {
+      "avg_excess_%": -0.14,
+      "beat_spy_%": 48.2,
+      "n_months": 83
+     },
+     "same_regime_and_fed_1m": {
+      "avg_excess_%": -0.07,
+      "beat_spy_%": 48.1,
+      "n_months": 54
+     },
+     "same_regime_3m": {
+      "avg_excess_%": -0.52,
+      "beat_spy_%": 43.9,
+      "n_months": 82
+     },
+     "same_regime_and_fed_3m": {
+      "avg_excess_%": 0.02,
+      "beat_spy_%": 49.1,
+      "n_months": 53
+     }
+    },
+    "Consumer Staples": {
+     "same_regime_1m": {
+      "avg_excess_%": -0.25,
+      "beat_spy_%": 45.8,
+      "n_months": 83
+     },
+     "same_regime_and_fed_1m": {
+      "avg_excess_%": -0.41,
+      "beat_spy_%": 42.6,
+      "n_months": 54
+     },
+     "same_regime_3m": {
+      "avg_excess_%": -1.29,
+      "beat_spy_%": 37.8,
+      "n_months": 82
+     },
+     "same_regime_and_fed_3m": {
+      "avg_excess_%": -1.1,
+      "beat_spy_%": 37.7,
+      "n_months": 53
+     }
+    },
+    "Utilities": {
+     "same_regime_1m": {
+      "avg_excess_%": -0.6,
+      "beat_spy_%": 47.0,
+      "n_months": 83
+     },
+     "same_regime_and_fed_1m": {
+      "avg_excess_%": -0.51,
+      "beat_spy_%": 48.1,
+      "n_months": 54
+     },
+     "same_regime_3m": {
+      "avg_excess_%": -1.23,
+      "beat_spy_%": 40.2,
+      "n_months": 82
+     },
+     "same_regime_and_fed_3m": {
+      "avg_excess_%": -1.3,
+      "beat_spy_%": 39.6,
+      "n_months": 53
+     }
+    },
+    "Materials": {
+     "same_regime_1m": {
+      "avg_excess_%": -0.35,
+      "beat_spy_%": 45.8,
+      "n_months": 83
+     },
+     "same_regime_and_fed_1m": {
+      "avg_excess_%": -0.17,
+      "beat_spy_%": 48.1,
+      "n_months": 54
+     },
+     "same_regime_3m": {
+      "avg_excess_%": -0.9,
+      "beat_spy_%": 40.2,
+      "n_months": 82
+     },
+     "same_regime_and_fed_3m": {
+      "avg_excess_%": -0.37,
+      "beat_spy_%": 41.5,
+      "n_months": 53
+     }
+    },
+    "Real Estate": {
+     "same_regime_1m": {
+      "avg_excess_%": -0.55,
+      "beat_spy_%": 40.7,
+      "n_months": 27
+     },
+     "same_regime_and_fed_1m": {
+      "avg_excess_%": -0.27,
+      "beat_spy_%": 47.1,
+      "n_months": 17
+     },
+     "same_regime_3m": {
+      "avg_excess_%": -1.3,
+      "beat_spy_%": 46.2,
+      "n_months": 26
+     },
+     "same_regime_and_fed_3m": {
+      "avg_excess_%": 0.94,
+      "beat_spy_%": 62.5,
+      "n_months": 16
+     }
+    },
+    "Communication Services": {
+     "same_regime_1m": {
+      "avg_excess_%": -0.22,
+      "beat_spy_%": 47.6,
+      "n_months": 21
+     },
+     "same_regime_and_fed_1m": {
+      "avg_excess_%": 0.44,
+      "beat_spy_%": 50.0,
+      "n_months": 14
+     },
+     "same_regime_3m": {
+      "avg_excess_%": -1.68,
+      "beat_spy_%": 40.0,
+      "n_months": 20
+     },
+     "same_regime_and_fed_3m": {
+      "avg_excess_%": -1.14,
+      "beat_spy_%": 46.2,
+      "n_months": 13
+     }
+    }
+   }
+  },
+  "momentum": {
+   "Technology": {
+    "excess_vs_spy_1m_%": -3.84,
+    "excess_vs_spy_3m_%": -8.8,
+    "excess_vs_spy_6m_%": -9.82
+   },
+   "Financials": {
+    "excess_vs_spy_1m_%": 0.41,
+    "excess_vs_spy_3m_%": 2.74,
+    "excess_vs_spy_6m_%": 9.48
+   },
+   "Health Care": {
+    "excess_vs_spy_1m_%": 2.79,
+    "excess_vs_spy_3m_%": 13.77,
+    "excess_vs_spy_6m_%": 22.94
+   },
+   "Energy": {
+    "excess_vs_spy_1m_%": 4.09,
+    "excess_vs_spy_3m_%": 4.02,
+    "excess_vs_spy_6m_%": 11.31
+   },
+   "Industrials": {
+    "excess_vs_spy_1m_%": 5.75,
+    "excess_vs_spy_3m_%": 2.86,
+    "excess_vs_spy_6m_%": -0.74
+   },
+   "Consumer Discretionary": {
+    "excess_vs_spy_1m_%": 3.11,
+    "excess_vs_spy_3m_%": 9.85,
+    "excess_vs_spy_6m_%": 5.65
+   },
+   "Consumer Staples": {
+    "excess_vs_spy_1m_%": 5.79,
+    "excess_vs_spy_3m_%": 15.46,
+    "excess_vs_spy_6m_%": 13.29
+   },
+   "Utilities": {
+    "excess_vs_spy_1m_%": 6.89,
+    "excess_vs_spy_3m_%": 9.08,
+    "excess_vs_spy_6m_%": 2.3
+   },
+   "Materials": {
+    "excess_vs_spy_1m_%": 2.62,
+    "excess_vs_spy_3m_%": 5.98,
+    "excess_vs_spy_6m_%": 5.52
+   },
+   "Real Estate": {
+    "excess_vs_spy_1m_%": 3.37,
+    "excess_vs_spy_3m_%": 7.06,
+    "excess_vs_spy_6m_%": 1.74
+   },
+   "Communication Services": {
+    "excess_vs_spy_1m_%": 7.98,
+    "excess_vs_spy_3m_%": 1.98,
+    "excess_vs_spy_6m_%": -1.9
+   }
+  },
+  "calendar": [
+   {
+    "date": "2026-12-04",
+    "release": "Employment Situation"
+   },
+   {
+    "date": "2026-12-07",
+    "release": "Chicago Fed Advance Retail Trade Summary"
+   },
+   {
+    "date": "2026-12-10",
+    "release": "Consumer Price Index"
+   },
+   {
+    "date": "2026-12-10",
+    "release": "Consumer Price Index Excluding Energy Commodities"
+   },
+   {
+    "date": "2026-12-10",
+    "release": "Research Consumer Price Index"
+   },
+   {
+    "date": "2026-12-15",
+    "release": "Producer Price Index"
+   },
+   {
+    "date": "2026-12-16",
+    "release": "Advance Monthly Sales for Retail and Food Services"
+   },
+   {
+    "date": "2026-12-16",
+    "release": "Chicago Fed Advance Retail Trade Summary"
+   },
+   {
+    "date": "2026-12-16",
+    "release": "G.17 Industrial Production and Capacity Utilization"
+   },
+   {
+    "date": "2026-12-16",
+    "release": "Monthly Retail Trade and Food Services"
+   },
+   {
+    "date": "2026-12-16",
+    "release": "Selected Real Retail Sales Series"
+   },
+   {
+    "date": "2026-12-23",
+    "release": "Debt to Gross Domestic Product Ratios"
+   },
+   {
+    "date": "2026-12-23",
+    "release": "Gross Domestic Product"
+   },
+   {
+    "date": "2026-12-23",
+    "release": "Gross Domestic Product by Industry"
+   },
+   {
+    "date": "2026-12-23",
+    "release": "Gross Domestic Product by State"
+   },
+   {
+    "date": "2026-12-23",
+    "release": "Personal Income and Outlays"
+   }
+  ],
+  "triggers": [],
+  "sector_sensitivities": {
+   "Technology": {
+    "beta": {
+     "rates_10y": -0.047,
+     "oil": -0.0215,
+     "dollar": 0.0357,
+     "credit": 1.3869,
+     "inflation_exp": 0.1191
+    },
+    "sd_4w_%": 3.5
+   },
+   "Financials": {
+    "beta": {
+     "rates_10y": -0.0101,
+     "oil": -0.0073,
+     "dollar": 0.2563,
+     "credit": -0.0676,
+     "inflation_exp": 0.387
+    },
+    "sd_4w_%": 3.237
+   },
+   "Health Care": {
+    "beta": {
+     "rates_10y": 0.0719,
+     "oil": 0.0136,
+     "dollar": -0.2505,
+     "credit": -1.7423,
+     "inflation_exp": -0.8215
+    },
+    "sd_4w_%": 4.123
+   },
+   "Energy": {
+    "beta": {
+     "rates_10y": 0.0874,
+     "oil": 0.3229,
+     "dollar": 0.1451,
+     "credit": -1.5325,
+     "inflation_exp": 0.2137
+    },
+    "sd_4w_%": 5.659
+   },
+   "Industrials": {
+    "beta": {
+     "rates_10y": 0.0028,
+     "oil": -0.0275,
+     "dollar": 0.095,
+     "credit": -0.0126,
+     "inflation_exp": 0.0602
+    },
+    "sd_4w_%": 2.686
+   },
+   "Consumer Discretionary": {
+    "beta": {
+     "rates_10y": -0.0693,
+     "oil": -0.0687,
+     "dollar": 0.0584,
+     "credit": 0.3933,
+     "inflation_exp": 0.9825
+    },
+    "sd_4w_%": 2.867
+   },
+   "Consumer Staples": {
+    "beta": {
+     "rates_10y": 0.0844,
+     "oil": 0.0105,
+     "dollar": -0.2314,
+     "credit": -2.4552,
+     "inflation_exp": -0.1287
+    },
+    "sd_4w_%": 3.719
+   },
+   "Utilities": {
+    "beta": {
+     "rates_10y": 0.0843,
+     "oil": 0.0739,
+     "dollar": 0.0972,
+     "credit": -2.2177,
+     "inflation_exp": -1.4759
+    },
+    "sd_4w_%": 4.371
+   },
+   "Materials": {
+    "beta": {
+     "rates_10y": 0.0018,
+     "oil": -0.0063,
+     "dollar": -0.4171,
+     "credit": -0.7486,
+     "inflation_exp": 0.3131
+    },
+    "sd_4w_%": 3.798
+   },
+   "Real Estate": {
+    "beta": {
+     "rates_10y": -0.0268,
+     "oil": 0.0655,
+     "dollar": -0.1102,
+     "credit": -1.0108,
+     "inflation_exp": -0.6127
+    },
+    "sd_4w_%": 3.77
+   },
+   "Communication Services": {
+    "beta": {
+     "rates_10y": 0.0231,
+     "oil": 0.0009,
+     "dollar": -0.1294,
+     "credit": -0.2375,
+     "inflation_exp": -0.4166
+    },
+    "sd_4w_%": 3.051
+   }
+  },
+  "oil_shock": {
+   "Energy": {
+    "oil_up_20%": 6.46,
+    "oil_down_20%": -6.46
+   },
+   "Utilities": {
+    "oil_up_20%": 1.48,
+    "oil_down_20%": -1.48
+   },
+   "Real Estate": {
+    "oil_up_20%": 1.31,
+    "oil_down_20%": -1.31
+   },
+   "Health Care": {
+    "oil_up_20%": 0.27,
+    "oil_down_20%": -0.27
+   },
+   "Consumer Staples": {
+    "oil_up_20%": 0.21,
+    "oil_down_20%": -0.21
+   },
+   "Communication Services": {
+    "oil_up_20%": 0.02,
+    "oil_down_20%": -0.02
+   },
+   "Materials": {
+    "oil_up_20%": -0.13,
+    "oil_down_20%": 0.13
+   },
+   "Financials": {
+    "oil_up_20%": -0.15,
+    "oil_down_20%": 0.15
+   },
+   "Technology": {
+    "oil_up_20%": -0.43,
+    "oil_down_20%": 0.43
+   },
+   "Industrials": {
+    "oil_up_20%": -0.55,
+    "oil_down_20%": 0.55
+   },
+   "Consumer Discretionary": {
+    "oil_up_20%": -1.37,
+    "oil_down_20%": 1.37
+   }
+  },
+  "market_implied": {
+   "rates_10y": 0.0,
+   "oil": 0.0,
+   "dollar": 0.0,
+   "credit": 0.0,
+   "inflation_exp": 0.0,
+   "fed_funds_3m_implied_bp": 33
+  },
+  "momentum_rule": {
+   "Energy": {
+    "rank": 1,
+    "p": 0.6,
+    "tilt": 2,
+    "excess_12m_%": 33.3
+   },
+   "Health Care": {
+    "rank": 2,
+    "p": 0.58,
+    "tilt": 2,
+    "excess_12m_%": 13.9
+   },
+   "Consumer Staples": {
+    "rank": 3,
+    "p": 0.56,
+    "tilt": 1,
+    "excess_12m_%": 13.1
+   },
+   "Materials": {
+    "rank": 4,
+    "p": 0.54,
+    "tilt": 1,
+    "excess_12m_%": 12.7
+   },
+   "Industrials": {
+    "rank": 5,
+    "p": 0.52,
+    "tilt": 0,
+    "excess_12m_%": 4.3
+   },
+   "Real Estate": {
+    "rank": 6,
+    "p": 0.5,
+    "tilt": 0,
+    "excess_12m_%": 4.2
+   },
+   "Technology": {
+    "rank": 7,
+    "p": 0.48,
+    "tilt": 0,
+    "excess_12m_%": 3.9
+   },
+   "Financials": {
+    "rank": 8,
+    "p": 0.46,
+    "tilt": -1,
+    "excess_12m_%": -0.5
+   },
+   "Utilities": {
+    "rank": 9,
+    "p": 0.44,
+    "tilt": -1,
+    "excess_12m_%": -3.3
+   },
+   "Consumer Discretionary": {
+    "rank": 10,
+    "p": 0.42,
+    "tilt": -2,
+    "excess_12m_%": -6.4
+   },
+   "Communication Services": {
+    "rank": 11,
+    "p": 0.4,
+    "tilt": -2,
+    "excess_12m_%": -12.6
+   }
+  },
+  "previous_view": {
+   "date": "2026-11-27",
+   "tilts": {
+    "Technology": -1,
+    "Financials": 0,
+    "Health Care": 1,
+    "Energy": 1,
+    "Industrials": 0,
+    "Consumer Discretionary": -1,
+    "Consumer Staples": 2,
+    "Utilities": 2,
+    "Materials": 0,
+    "Real Estate": 0,
+    "Communication Services": 0
+   }
+  },
+  "prediction_scorecard": {
+   "graded": 101,
+   "hits": 39,
+   "hit_rate_%": 38.6,
+   "by_model": {
+    "claude-opus-5-5": "18/27",
+    "claude-sonnet-5": "5/28",
+    "gemini-3.8-flash": "8/22",
+    "gemini-3.8-flash (fallback)": "1/3",
+    "gemini-3.8-flash@paid (fallback)": "1/3",
+    "gemma-4-31b-it (fallback)": "1/3",
+    "xai:grok-4.3": "5/15"
+   }
+  },
+  "missing_data": [],
+  "market_risk": {
+   "date": "2026-12-04",
+   "spx_as_of": "2026-12-04",
+   "recession_12m": {
+    "probability": 0.212,
+    "base_rate": 0.229,
+    "as_of": "2026-11-30",
+    "drivers": [
+     {
+      "input": "Chicago Fed financial conditions (above 0 = tighter than average)",
+      "value": -0.427,
+      "push": -0.71
+     },
+     {
+      "input": "10-yr minus 3-month Treasury spread (pts)",
+      "value": 0.85,
+      "push": 0.66
+     },
+     {
+      "input": "S&P 500, 6-month return (%)",
+      "value": -3.105,
+      "push": 0.57
+     },
+     {
+      "input": "Sahm rule, real time (0.5+ has marked every recession start)",
+      "value": 0.0,
+      "push": -0.03
+     },
+     {
+      "input": "Jobless claims, 6-month change (%)",
+      "value": -8.318,
+      "push": 0.01
+     }
+    ],
+    "samples": 659,
+    "trained_from": "1971-01-31",
+    "out_of_sample": {
+     "auc": 0.874,
+     "months": 431,
+     "from": "1990-01",
+     "brier_skill_%": 13.0
+    },
+    "history": [
+     [
+      "2023-12-31",
+      0.524
+     ],
+     [
+      "2024-01-31",
+      0.521
+     ],
+     [
+      "2024-02-29",
+      0.346
+     ],
+     [
+      "2024-03-31",
+      0.202
+     ],
+     [
+      "2024-04-30",
+      0.184
+     ],
+     [
+      "2024-05-31",
+      0.255
+     ],
+     [
+      "2024-06-30",
+      0.307
+     ],
+     [
+      "2024-07-31",
+      0.33
+     ],
+     [
+      "2024-08-31",
+      0.436
+     ],
+     [
+      "2024-09-30",
+      0.399
+     ],
+     [
+      "2024-10-31",
+      0.215
+     ],
+     [
+      "2024-11-30",
+      0.148
+     ],
+     [
+      "2024-12-31",
+      0.188
+     ],
+     [
+      "2025-01-31",
+      0.13
+     ],
+     [
+      "2025-02-28",
+      0.193
+     ],
+     [
+      "2025-03-31",
+      0.354
+     ],
+     [
+      "2025-04-30",
+      0.37
+     ],
+     [
+      "2025-05-31",
+      0.323
+     ],
+     [
+      "2025-06-30",
+      0.205
+     ],
+     [
+      "2025-07-31",
+      0.206
+     ],
+     [
+      "2025-08-31",
+      0.163
+     ],
+     [
+      "2025-09-30",
+      0.077
+     ],
+     [
+      "2025-10-31",
+      0.059
+     ],
+     [
+      "2025-11-30",
+      0.091
+     ],
+     [
+      "2025-12-31",
+      0.106
+     ],
+     [
+      "2026-01-31",
+      0.097
+     ],
+     [
+      "2026-02-28",
+      0.135
+     ],
+     [
+      "2026-03-31",
+      0.229
+     ],
+     [
+      "2026-04-30",
+      0.133
+     ],
+     [
+      "2026-05-31",
+      0.077
+     ],
+     [
+      "2026-06-30",
+      0.088
+     ],
+     [
+      "2026-07-31",
+      0.091
+     ],
+     [
+      "2026-08-31",
+      0.063
+     ],
+     [
+      "2026-09-30",
+      0.04
+     ],
+     [
+      "2026-10-31",
+      0.097
+     ],
+     [
+      "2026-11-30",
+      0.212
+     ]
+    ],
+    "benchmarks": {
+     "ny_fed_style_yield_curve_model": 0.161,
+     "chauvet_piger_in_recession_now": 0.012,
+     "chauvet_piger_as_of": "2026-10-01"
+    }
+   },
+   "pullback_10pct_3m": {
+    "probability": 0.143,
+    "base_rate": 0.134,
+    "as_of": "2026-12-04",
+    "drivers": [
+     {
+      "input": "S&P 500 1-month realized volatility (log)",
+      "value": -1.169,
+      "push": 0.23
+     },
+     {
+      "input": "S&P 500 vs its 200-day average (%)",
+      "value": -0.953,
+      "push": 0.17
+     },
+     {
+      "input": "Baa corporate bond spread over 10-yr Treasury (pts)",
+      "value": 1.52,
+      "push": -0.11
+     },
+     {
+      "input": "Baa spread, 3-month change (pts)",
+      "value": -0.04,
+      "push": -0.03
+     },
+     {
+      "input": "Chicago Fed financial conditions",
+      "value": -0.407,
+      "push": -0.02
+     }
+    ],
+    "samples": 485,
+    "trained_from": "1986-04-30",
+    "out_of_sample": {
+     "auc": 0.677,
+     "months": 320,
+     "from": "2000-01",
+     "brier_skill_%": -2.1
+    },
+    "history": [
+     [
+      "2024-01-31",
+      0.069
+     ],
+     [
+      "2024-02-29",
+      0.065
+     ],
+     [
+      "2024-03-28",
+      0.059
+     ],
+     [
+      "2024-04-30",
+      0.081
+     ],
+     [
+      "2024-05-31",
+      0.067
+     ],
+     [
+      "2024-06-28",
+      0.067
+     ],
+     [
+      "2024-07-31",
+      0.101
+     ],
+     [
+      "2024-08-30",
+      0.108
+     ],
+     [
+      "2024-09-30",
+      0.088
+     ],
+     [
+      "2024-10-31",
+      0.068
+     ],
+     [
+      "2024-11-29",
+      0.066
+     ],
+     [
+      "2024-12-31",
+      0.079
+     ],
+     [
+      "2025-01-31",
+      0.084
+     ],
+     [
+      "2025-02-28",
+      0.108
+     ],
+     [
+      "2025-03-31",
+      0.18
+     ],
+     [
+      "2025-04-30",
+      0.249
+     ],
+     [
+      "2025-05-30",
+      0.138
+     ],
+     [
+      "2025-06-30",
+      0.086
+     ],
+     [
+      "2025-07-31",
+      0.06
+     ],
+     [
+      "2025-08-29",
+      0.081
+     ],
+     [
+      "2025-09-30",
+      0.063
+     ],
+     [
+      "2025-10-31",
+      0.074
+     ],
+     [
+      "2025-11-28",
+      0.081
+     ],
+     [
+      "2025-12-31",
+      0.076
+     ],
+     [
+      "2026-01-30",
+      0.08
+     ],
+     [
+      "2026-02-27",
+      0.098
+     ],
+     [
+      "2026-03-31",
+      0.137
+     ],
+     [
+      "2026-04-30",
+      0.091
+     ],
+     [
+      "2026-05-29",
+      0.061
+     ],
+     [
+      "2026-06-30",
+      0.075
+     ],
+     [
+      "2026-07-31",
+      0.083
+     ],
+     [
+      "2026-08-31",
+      0.082
+     ],
+     [
+      "2026-09-30",
+      0.081
+     ],
+     [
+      "2026-10-30",
+      0.092
+     ],
+     [
+      "2026-11-30",
+      0.144
+     ],
+     [
+      "2026-12-04",
+      0.143
+     ]
+    ],
+    "inputs_tested": {
+     "Geopolitical Risk Index, 30-day average (log)": {
+      "kept": false,
+      "auc_without": 0.677,
+      "auc_with": 0.673
+     },
+     "Economic policy uncertainty, 30-day average (log)": {
+      "kept": false,
+      "auc_without": 0.677,
+      "auc_with": 0.663
+     }
+    }
+   },
+   "indicators": [
+    {
+     "name": "Yield curve (10y - 3m)",
+     "value": 0.72,
+     "as_of": "2026-12-04",
+     "reading": "positive; inverted 0 of the last 24 months"
+    },
+    {
+     "name": "Sahm rule (real time)",
+     "value": -0.03,
+     "as_of": "2026-11-01",
+     "reading": "calm"
+    },
+    {
+     "name": "High-yield credit spread",
+     "value": 3.48,
+     "as_of": "2026-12-03",
+     "change_3m": 0.8,
+     "reading": "90th percentile since 2023; widening"
+    },
+    {
+     "name": "Chicago Fed financial conditions (NFCI)",
+     "value": -0.41,
+     "as_of": "2026-11-27",
+     "reading": "looser than average"
+    },
+    {
+     "name": "S&P 500 vs 200-day average",
+     "value": "-1.0%",
+     "as_of": "2026-12-04",
+     "reading": "below (downtrend)"
+    },
+    {
+     "name": "S&P 500 1-month volatility",
+     "value": "31%",
+     "as_of": "2026-12-04",
+     "reading": "96th percentile since 1970 (stressed)"
+    },
+    {
+     "name": "Geopolitical Risk Index (30-day avg)",
+     "value": 158.3,
+     "as_of": "2026-12-01",
+     "reading": "93th percentile since 1985 (elevated)"
+    },
+    {
+     "name": "Economic policy uncertainty (30-day avg)",
+     "value": 492.6,
+     "as_of": "2026-12-03",
+     "reading": "99th percentile since 1985 (elevated)"
+    },
+    {
+     "name": "Trade policy uncertainty (monthly)",
+     "value": 1273.8,
+     "as_of": "2026-10-01",
+     "reading": "95th percentile since 1985 (elevated)"
+    },
+    {
+     "name": "Oil volatility (OVX)",
+     "value": 41.8,
+     "as_of": "2026-12-03",
+     "reading": "68th percentile since 2007"
+    },
+    {
+     "name": "Oil futures curve (front vs ~6 months out)",
+     "value": "+9.0%",
+     "as_of": "2026-12-04",
+     "reading": "steep backwardation: oil is scarce NOW (real supply squeeze)"
+    },
+    {
+     "name": "Jobless claims, 6-month change",
+     "value": "-8%",
+     "as_of": "2026-11-28",
+     "reading": "stable"
+    }
+   ],
+   "summary": "Recession within 12 months: 21% (normal; typical 23%). S&P 500 10%+ pullback within 3 months: 14% (normal; typical 13%)."
+  },
+  "notes": [
+   {
+    "id": "A1",
+    "topic": "Next FOMC meeting dates",
+    "finding": "The upcoming regularly scheduled FOMC meeting following the October 2026 meeting is scheduled for December 8-9, 2026.",
+    "value": "8-9*",
+    "as_of": "2026-12-04",
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+    "source_id": "fomc_calendar",
+    "quote": "December \n\n 8-9* \n\n * Meeting associated with a Summary of Economic Projections.",
+    "source_class": "allowed",
+    "score_eligible": true,
+    "method": "direct fetch",
+    "verified_number": false
+   },
+   {
+    "id": "A2",
+    "topic": "FOMC minutes release",
+    "finding": "The minutes of the October 27-28, 2026 Federal Open Market Committee meeting were released on November 18, 2026.",
+    "value": "November 18, 2026",
+    "as_of": "2026-11-18",
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+    "source_id": "fomc_calendar",
+    "quote": "October \n\n 27-28 \n\n Statement: \n\n PDF | HTML \n\n Implementation Note \n\n Press Conference \n\n Minutes: \n\n PDF | HTML \n\n (Released November 18, 2026)",
+    "source_class": "allowed",
+    "score_eligible": true,
+    "method": "direct fetch",
+    "verified_number": true
+   },
+   {
+    "id": "A3",
+    "topic": "Vice Chair for Supervision remarks",
+    "finding": "Vice Chair for Supervision Michelle W. Bowman delivered a speech emphasizing that banking supervisory frameworks must be forward-looking and learn from failures of supervisory effectiveness.",
+    "value": null,
+    "as_of": "2026-11-25",
+    "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261125a.htm",
+    "source_id": "fed_speeches",
+    "quote": "First, we must learn the appropriate lessons from failures of supervisory effectiveness. Recent experience in the United States demonstrates that it is not sufficient to identify financial risks.",
+    "source_class": "allowed",
+    "score_eligible": true,
+    "method": "direct fetch",
+    "verified_number": null
+   },
+   {
+    "id": "A4",
+    "topic": "Discount rate meeting minutes release",
+    "finding": "The Federal Reserve Board published minutes covering its discount rate meetings held on October 19 and October 28, 2026.",
+    "value": null,
+    "as_of": "2026-11-24",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
+    "source_id": "fed_policy",
+    "quote": "The Federal Reserve Board on Tuesday released the minutes from its recent meetings to review and determine the discount rates provided to depository institutions through the discount window.",
+    "source_class": "allowed",
+    "score_eligible": true,
+    "method": "direct fetch",
+    "verified_number": null
+   },
+   {
+    "id": "B1",
+    "topic": "Truflation US Inflation vs BLS CPI",
+    "finding": "The Truflation page notes the next BLS CPI print is scheduled for December 10, but the live numerical inflation values are not stated in the text.",
+    "value": "10 Dec",
+    "as_of": "Nov 25, 2026",
+    "url": "https://truflation.com/",
+    "source_id": "truflation",
+    "quote": "Last BLS print \n Truflation vs BLS \n Next BLS print 10 Dec",
+    "source_class": "allowed",
+    "score_eligible": true,
+    "method": "direct fetch",
+    "verified_number": true
+   },
+   {
+    "id": "B2",
+    "topic": "EIA STEO Brent Crude Oil Price Forecast",
+    "finding": "EIA projects the Brent crude oil spot price will average $97 per barrel in 2026 and $86 per barrel in 2027.",
+    "value": "$97",
+    "as_of": "November 2026",
+    "url": "https://www.eia.gov/outlooks/steo/",
+    "source_id": "eia_steo",
+    "quote": "Brent crude oil \n\n (dollars per barrel) \n 81 69 97 86",
+    "source_class": "allowed",
+    "score_eligible": true,
+    "method": "direct fetch",
+    "verified_number": true
+   },
+   {
+    "id": "B3",
+    "topic": "EIA STEO Natural Gas Price Forecast",
+    "finding": "EIA forecasts the Henry Hub spot price for natural gas to average $2.87 per million British thermal units from November through March.",
+    "value": "$2.87 per million British thermal units",
+    "as_of": "November 2026",
+    "url": "https://www.eia.gov/outlooks/steo/",
+    "source_id": "eia_steo",
+    "quote": "We forecast the Henry Hub spot price for natural gas to average $2.87 per million British thermal units from November through March, 16% lower than we expected last month.",
+    "source_class": "allowed",
+    "score_eligible": true,
+    "method": "direct fetch",
+    "verified_number": true
+   },
+   {
+    "id": "B4",
+    "topic": "EIA Commercial Crude Oil Inventories vs 5-Year Average",
+    "finding": "U.S. commercial crude oil inventories dropped to 410 million barrels at the end of October and are projected to remain below the five-year average through mid-2027.",
+    "value": "410 million barrels",
+    "as_of": "October 2026",
+    "url": "https://www.eia.gov/outlooks/steo/",
+    "source_id": "eia_steo",
+    "quote": "Inventories remain below the five-year average through the middle of next year in our forecast as ongoing tightness in the global oil tanker market sustains a wide, albeit narrowing, Brent-WTI price spread.",
+    "source_class": "allowed",
+    "score_eligible": true,
+    "method": "direct fetch",
+    "verified_number": true
+   },
+   {
+    "id": "B5",
+    "topic": "Trade Actions - Section 301 Modifications",
+    "finding": "USTR requested public comments on proposed modifications to Section 301 trade actions concerning Brazil.",
+    "value": null,
+    "as_of": "2026-11-25",
+    "url": "https://ustr.gov/about-us/policy-offices/press-office/press-releases",
+    "source_id": "ustr",
+    "quote": "USTR Invites Public Comment on Proposed Modifications of the Section 301 Action Regarding Brazil\u2019s Unreasonable Acts, Policies, and Practices",
+    "source_class": "allowed",
+    "score_eligible": true,
+    "method": "direct fetch",
+    "verified_number": null
+   },
+   {
+    "id": "B6",
+    "topic": "Trade Actions - Manufacturing Excess Capacity",
+    "finding": "USTR issued determinations and proposed actions across 14 Section 301 investigations regarding manufacturing structural excess capacity.",
+    "value": "14",
+    "as_of": "2026-11-25",
+    "url": "https://ustr.gov/about-us/policy-offices/press-office/press-releases",
+    "source_id": "ustr",
+    "quote": "USTR Makes Determinations and Proposes Actions in 14 Section 301 Investigations Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
+    "source_class": "allowed",
+    "score_eligible": true,
+    "method": "direct fetch",
+    "verified_number": true
+   },
+   {
+    "id": "D1",
+    "topic": "IMF Global Growth Forecast 2026",
+    "finding": "In its January 2026 update, the IMF projected global growth at 3.3 percent for 2026, revised slightly up from the October 2025 WEO.",
+    "value": "3.3 percent",
+    "as_of": "2026-01-19",
+    "url": "https://www.imf.org/en/Publications/WEO",
+    "source_id": "imf_weo",
+    "quote": "Global growth is projected at 3.3 percent for 2026 and 3.2 percent for 2027, revised slightly up since the October 2025 World Economic Outlook.",
+    "source_class": "allowed",
+    "score_eligible": true,
+    "method": "direct fetch",
+    "verified_number": true
+   },
+   {
+    "id": "D2",
+    "topic": "IMF Global Growth Forecast 2027",
+    "finding": "The IMF projected global growth at 3.2 percent for 2027 in its January 2026 update, an upward revision from October 2025.",
+    "value": "3.2 percent",
+    "as_of": "2026-01-19",
+    "url": "https://www.imf.org/en/Publications/WEO",
+    "source_id": "imf_weo",
+    "quote": "Global growth is projected at 3.3 percent for 2026 and 3.2 percent for 2027, revised slightly up since the October 2025 World Economic Outlook.",
+    "source_class": "allowed",
+    "score_eligible": true,
+    "method": "direct fetch",
+    "verified_number": true
+   },
+   {
+    "id": "E1",
+    "topic": "Drewry World Container Index Freight Rate",
+    "finding": "The Drewry World Container Index rose 7% to $4,308 per 40ft container as of December 3, 2026.",
+    "value": "$4,308",
+    "as_of": "2026-12-03",
+    "url": "https://www.drewry.co.uk/supply-chain-advisors/supply-chain-expertise/world-container-index-assessed-by-drewry",
+    "source_id": "drewry_wci",
+    "quote": "The Drewry World Container Index (WCI), the benchmark widely referenced by procurement teams, rose 7% to $4,308 per 40ft container this week",
+    "source_class": "allowed",
+    "score_eligible": true,
+    "method": "direct fetch",
+    "verified_number": false
+   },
+   {
+    "id": "E2",
+    "topic": "Shipping Chokepoint Disruptions",
+    "finding": "An accelerated return to the Suez Canal route created schedule disruptions across European ports, while geopolitical uncertainty in the Strait of Hormuz remained a key concern.",
+    "value": null,
+    "as_of": "2026-12-03",
+    "url": "https://www.drewry.co.uk/supply-chain-advisors/supply-chain-expertise/world-container-index-assessed-by-drewry",
+    "source_id": "drewry_wci",
+    "quote": "An accelerated return to the Suez Canal route posed a key risk to Asia-Europe trade, as overlapping vessel arrivals from the Suez and COGH routes disrupted vessel schedules at European ports.",
+    "source_class": "allowed",
+    "score_eligible": true,
+    "method": "direct fetch",
+    "verified_number": null
+   },
+   {
+    "id": "E3",
+    "topic": "U.S. OFAC Sanctions Actions",
+    "finding": "OFAC issued an Iran-related designation on December 2, 2026.",
+    "value": null,
+    "as_of": "2026-12-02",
+    "url": "https://ofac.treasury.gov/recent-actions",
+    "source_id": "ofac_actions",
+    "quote": "Iran-related Designation \n\n December 02, 2026 - \n Sanctions List Updates",
+    "source_class": "allowed",
+    "score_eligible": true,
+    "method": "direct fetch",
+    "verified_number": null
+   },
+   {
+    "id": "E4",
+    "topic": "U.S. OFAC Sanctions Actions",
+    "finding": "OFAC issued an amended Russia-related General License alongside counter-narcotics and cyber-related designations on November 19, 2026.",
+    "value": null,
+    "as_of": "2026-11-19",
+    "url": "https://ofac.treasury.gov/recent-actions",
+    "source_id": "ofac_actions",
+    "quote": "Issuance of Illicit Drugs General License; Issuance of Amended Russia-related General License and Frequently Asked Questions \n\n November 19, 2026 -",
+    "source_class": "allowed",
+    "score_eligible": true,
+    "method": "direct fetch",
+    "verified_number": null
+   },
+   {
+    "id": "C1",
+    "topic": "FactSet Earnings Insight - EPS Estimate Revisions",
+    "finding": "Analysts raised EPS estimates for S&P 500 companies for the second straight quarter.",
+    "value": "2nd",
+    "as_of": "2026-10-07",
+    "url": "https://insight.factset.com/topic/earnings/page/2",
+    "source_id": "factset",
+    "quote": "Analysts Increased EPS Estimates for S&P 500 Companies for 2nd Straight Quarter",
+    "source_class": "allowed",
+    "score_eligible": true,
+    "method": "direct fetch",
+    "verified_number": true
+   },
+   {
+    "id": "C2",
+    "topic": "FactSet Earnings Insight - Q3 Earnings Growth",
+    "finding": "The S&P 500 was projected to report earnings growth exceeding 35% for the third quarter.",
+    "value": "35%",
+    "as_of": "2026-10-09",
+    "url": "https://insight.factset.com/topic/earnings/page/2",
+    "source_id": "factset",
+    "quote": "S&P 500 Likely to Report Earnings Growth Above 35% for Q3",
+    "source_class": "allowed",
+    "score_eligible": true,
+    "method": "direct fetch",
+    "verified_number": true
+   },
+   {
+    "id": "C3",
+    "topic": "FactSet Earnings Insight - S&P 500 12-Month Price Projection",
+    "finding": "Industry analysts projected a 20% increase in the S&P 500 price over the subsequent 12 months.",
+    "value": "20%",
+    "as_of": "2026-09-28",
+    "url": "https://insight.factset.com/topic/earnings/page/2",
+    "source_id": "factset",
+    "quote": "Industry Analysts Project 20% Increase in S&P 500 Price Over the Next 12 Months",
+    "source_class": "allowed",
+    "score_eligible": true,
+    "method": "direct fetch",
+    "verified_number": true
+   },
+   {
+    "id": "C4",
+    "topic": "CFTC Commitments of Traders - NY Harbor ULSD Speculative Positioning",
+    "finding": "Managed money held 30,220 long and 22,650 short positions in NY Harbor ULSD futures as of December 1, 2026.",
+    "value": "30,220",
+    "as_of": "2026-12-01",
+    "url": "https://www.cftc.gov/dea/futures/petroleum_sf.htm",
+    "source_id": "cftc_petroleum",
+    "quote": "56,645 129,069 61,015 6,122 5,347 30,220 22,650 22,726 9,848 9,823 20,681",
+    "source_class": "allowed",
+    "score_eligible": true,
+    "method": "direct fetch",
+    "verified_number": false
+   },
+   {
+    "id": "C5",
+    "topic": "CFTC Commitments of Traders - WCS Houston/WTI Crude Diff Positioning",
+    "finding": "Managed money held 13,033 long and 1,690 short positions in the WCS Houston/WTI crude oil differential contract.",
+    "value": "13,033",
+    "as_of": "2026-12-01",
+    "url": "https://www.cftc.gov/dea/futures/petroleum_sf.htm",
+    "source_id": "cftc_petroleum",
+    "quote": "45,709 69,546 11,409 0 0 13,033 1,690 2,741 1,030 0 0",
+    "source_class": "allowed",
+    "score_eligible": true,
+    "method": "direct fetch",
+    "verified_number": false
+   },
+   {
+    "id": "E1",
+    "topic": "Middle East: Strait of Hormuz Vessel Attacks",
+    "finding": "15+ commercial vessels attacked by Iranian forces during second half of November; tanker mines struck on Nov 30-Dec 1-2 causing fires and explosions.",
+    "value": "15",
+    "as_of": "2026-11-30 to 2026-12-02",
+    "url": "https://www.cnbc.com/2026/12/02/oil-price-shipping-hormuz-wti-brent.html",
+    "source_class": "allowed",
+    "score_eligible": true,
+    "verified_number": false
+   },
+   {
+    "id": "E3",
+    "topic": "Russia-Ukraine: Kerch Bridge Strike",
+    "finding": "Ukrainian drones and missiles struck Kerch Bridge linking Russia to Crimea; road section arch and span collapsed, railway damaged but standing.",
+    "value": null,
+    "as_of": "2026-11-17",
+    "url": "https://www.npr.org/2026/11/17/g-s1-153946/russia-ukraine-war",
+    "source_class": "allowed",
+    "score_eligible": true,
+    "verified_number": null
+   },
+   {
+    "id": "E4",
+    "topic": "Russia-Ukraine: Oil Refinery Attacks",
+    "finding": "Zelenskyy said Ukrainian strikes have disabled more than 55% of Russia's oil-refining capacity.",
+    "value": "55%",
+    "as_of": "2026-11-15",
+    "url": "https://www.cnbc.com/2026/11/25/ukraine-putin-russia-oil-refinery-attacks.html",
+    "source_class": "allowed",
+    "score_eligible": true,
+    "verified_number": true
+   },
+   {
+    "id": "E5",
+    "topic": "Russia-Ukraine: Ukrainian Strikes Beyond Theater",
+    "finding": "Ukrainian forces sank Russian warship in Benghazi port Libya (November 22) and struck Russian cargo ship in Baltic Sea (November 21).",
+    "value": null,
+    "as_of": "2026-11-21 to 2026-11-22",
+    "url": "https://www.crisisgroup.org/europe/caucasus/russia",
+    "source_class": "allowed",
+    "score_eligible": true,
+    "verified_number": null
+   },
+   {
+    "id": "E6",
+    "topic": "Russia-Ukraine: Polish Airspace Violation",
+    "finding": "Three Russian cruise missiles struck southeastern Poland approximately 30 miles from the Ukrainian border.",
+    "value": "3",
+    "as_of": "2026-11-20",
+    "url": "https://www.npr.org/2026/11/23/nx-s1-6051013/russian-incursions-into-nato-territory-are-increasing",
+    "source_class": "allowed",
+    "score_eligible": true,
+    "verified_number": false
+   },
+   {
+    "id": "E7",
+    "topic": "Shipping: Drewry World Container Index",
+    "finding": "Drewry's WCI rose 7% to $4,308/40ft container week of Dec 3; prior week (Nov 26) was $4,032, representing week-over-week rise.",
+    "value": "$4,308",
+    "as_of": "2026-12-03",
+    "url": "https://www.drewry.co.uk/supply-chain-advisors/supply-chain-expertise/world-container-index-assessed-by-drewry",
+    "source_class": "allowed",
+    "score_eligible": true,
+    "verified_number": true
+   },
+   {
+    "id": "E8",
+    "topic": "Shipping: Asia-Europe Freight Rate",
+    "finding": "Shanghai to Genoa rates rose 16% to $5,577/40ft container; Shanghai to Rotterdam rose 15% to $3,994/40ft as of Dec 3.",
+    "value": "$5,577",
+    "as_of": "2026-12-03",
+    "url": "https://www.drewry.co.uk/supply-chain-advisors/supply-chain-expertise/world-container-index-assessed-by-drewry",
+    "source_class": "allowed",
+    "score_eligible": true,
+    "verified_number": true
+   },
+   {
+    "id": "E9",
+    "topic": "Middle East: IMO Incident Count",
+    "finding": "International Maritime Organization counted 150 incidents since war began in late February through December 2, with 26 seafarer fatalities.",
+    "value": "150",
+    "as_of": "2026-12-02",
+    "url": "https://www.cnbc.com/2026/12/03/iran-war-trump-hormuz-oil-.html",
+    "source_class": "allowed",
+    "score_eligible": true,
+    "verified_number": false
+   },
+   {
+    "id": "E16",
+    "topic": "US Government Shutdown / Debt Ceiling Deadline",
+    "finding": "Senate Democrats proposed amendment to block Pentagon funding for Iran operations without congressional approval; amendment to be attached to stopgap spending bill to avert shutdown after Dec. 11 deadline.",
+    "value": null,
+    "as_of": "2026-12-11",
+    "url": "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html",
+    "source_class": "allowed",
+    "score_eligible": true,
+    "verified_number": null
+   }
+  ],
+  "sources": [
+   {
+    "theme": "A",
+    "source": "fed_policy",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
+    "status": "used"
+   },
+   {
+    "theme": "A",
+    "source": "fed_speeches",
+    "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261125a.htm",
+    "status": "used"
+   },
+   {
+    "theme": "A",
+    "source": "fomc_calendar",
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+    "status": "used"
+   },
+   {
+    "theme": "A",
+    "source": "beige_book",
+    "url": "https://www.federalreserve.gov/monetarypolicy/beigebook202611.htm",
+    "status": "read, nothing extracted"
+   },
+   {
+    "theme": "B",
+    "source": "truflation",
+    "url": "https://truflation.com/",
+    "status": "used"
+   },
+   {
+    "theme": "B",
+    "source": "cleveland_nowcast",
+    "url": "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting",
+    "status": "read, nothing extracted"
+   },
+   {
+    "theme": "B",
+    "source": "eia_steo",
+    "url": "https://www.eia.gov/outlooks/steo/",
+    "status": "used"
+   },
+   {
+    "theme": "B",
+    "source": "eia_weekly",
+    "url": "https://www.eia.gov/petroleum/supply/weekly/",
+    "status": "read, nothing extracted"
+   },
+   {
+    "theme": "B",
+    "source": "ustr",
+    "url": "https://ustr.gov/about-us/policy-offices/press-office/press-releases",
+    "status": "used"
+   },
+   {
+    "theme": "B",
+    "source": "treasury_refunding",
+    "url": "https://home.treasury.gov/policy-issues/financing-the-government/quarterly-refunding",
+    "status": "read, nothing extracted"
+   },
+   {
+    "theme": "D",
+    "source": "ism_manufacturing",
+    "url": "https://ecommerce.ismworld.org/SSO/Login.aspx?DPLF=Y&vi=10&vt=638e1c0678f189ad079285fb53fcd776b82559370c9ea79c55ad488240e6e2326a09c9b7b14bf48c7cb78c576f026b13ffa0bb5f864e8dbbc30d5647d1093891c8bb4f1ac1646e40ce68773535db353bba894bca2eb2527d5fc81a9f5fe67d956641a57bea1f046d773b74a354f20ac0",
+    "status": "too little readable text (JavaScript page?)"
+   },
+   {
+    "theme": "D",
+    "source": "ecb",
+    "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
+    "status": "read, nothing extracted"
+   },
+   {
+    "theme": "D",
+    "source": "boe",
+    "url": "https://www.bankofengland.co.uk/news/2026/december/nathanael-benjamin-reappointed-to-the-financial-policy-committee",
+    "status": "read, nothing extracted"
+   },
+   {
+    "theme": "D",
+    "source": "boj",
+    "url": "http://www.boj.or.jp/en/research/wps_rev/wps_2026/wp26e15.htm",
+    "status": "read, nothing extracted"
+   },
+   {
+    "theme": "D",
+    "source": "imf_weo",
+    "url": "https://www.imf.org/en/Publications/WEO",
+    "status": "used"
+   },
+   {
+    "theme": "D",
+    "source": "oecd_outlook",
+    "url": "https://www.oecd.org/en/publications/oecd-economic-outlook_16097408.html",
+    "status": "page unavailable"
+   },
+   {
+    "theme": "E",
+    "source": "eia_twip",
+    "url": "https://www.eia.gov/petroleum/weekly/",
+    "status": "read, nothing extracted"
+   },
+   {
+    "theme": "E",
+    "source": "ofac_actions",
+    "url": "https://ofac.treasury.gov/recent-actions",
+    "status": "used"
+   },
+   {
+    "theme": "E",
+    "source": "iea_omr",
+    "url": "https://www.iea.org/topics/oil-market-report",
+    "status": "page unavailable"
+   },
+   {
+    "theme": "E",
+    "source": "drewry_wci",
+    "url": "https://www.drewry.co.uk/supply-chain-advisors/supply-chain-expertise/world-container-index-assessed-by-drewry",
+    "status": "used"
+   },
+   {
+    "theme": "E",
+    "source": "gpr_index",
+    "url": "https://www.matteoiacoviello.com/gpr.htm",
+    "status": "read, nothing extracted"
+   },
+   {
+    "theme": "C",
+    "source": "factset",
+    "url": "https://insight.factset.com/topic/earnings/page/2",
+    "status": "used"
+   },
+   {
+    "theme": "C",
+    "source": "fedwatch",
+    "url": "https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool.html",
+    "status": "HTTPSConnectionPool(host='www.cmegroup.com', port=443): Read timed out. (read timeout=30)"
+   },
+   {
+    "theme": "C",
+    "source": "nyfed_nowcast",
+    "url": "https://www.newyorkfed.org/research/policy/nowcast",
+    "status": "read, nothing extracted"
+   },
+   {
+    "theme": "C",
+    "source": "aaii",
+    "url": "https://www.aaii.com/sentimentsurvey",
+    "status": "read, nothing extracted"
+   },
+   {
+    "theme": "C",
+    "source": "cftc_petroleum",
+    "url": "https://www.cftc.gov/dea/futures/petroleum_sf.htm",
+    "status": "used"
+   },
+   {
+    "theme": "C",
+    "source": "shiller",
+    "url": "https://shillerdata.com/",
+    "status": "read, nothing extracted"
+   }
+  ],
+  "sector_base_rates": {
+   "Technology": {
+    "p": 0.5233,
+    "n_months": 83
+   },
+   "Financials": {
+    "p": 0.486,
+    "n_months": 83
+   },
+   "Health Care": {
+    "p": 0.514,
+    "n_months": 83
+   },
+   "Energy": {
+    "p": 0.4674,
+    "n_months": 83
+   },
+   "Industrials": {
+    "p": 0.5326,
+    "n_months": 83
+   },
+   "Consumer Discretionary": {
+    "p": 0.486,
+    "n_months": 83
+   },
+   "Consumer Staples": {
+    "p": 0.4674,
+    "n_months": 83
+   },
+   "Utilities": {
+    "p": 0.4767,
+    "n_months": 83
+   },
+   "Materials": {
+    "p": 0.4674,
+    "n_months": 83
+   },
+   "Real Estate": {
+    "p": 0.4508,
+    "n_months": 27
+   },
+   "Communication Services": {
+    "p": 0.4888,
+    "n_months": 21
+   }
+  },
+  "factor_view_combined": {
+   "rates_10y": 0.0,
+   "oil": 1.0,
+   "dollar": 0.25,
+   "credit": -0.5,
+   "inflation_exp": 0.0
+  },
+  "review_url": null
+ },
+ "runs": [
+  {
+   "regime": {
+    "code_regime_agrees": true,
+    "assessment": "Reflation persists: core/headline inflation is accelerating (PCEPILFE 3.26% rising, CPIAUCSL 4.08% rising) while growth is hot (GDPNow 3.1%, real GDP 4.3%) and unemployment is low/falling (4.0%). But this reflation is now colliding with a sharp bond selloff (DGS10 5.08%, +33bp in 3m) and visibly widening credit spreads (HY spread 3.48, 86th pctile and rising) even as NFCI is still loose -0.41 - a classic late-cycle 'good growth, bad bond market' mix. The newly unusual jobless-claims drop (4wk avg 194k, z=-2.0) is hard to square with flat-to-negative payrolls (-6k) and could reflect either genuine labor tightness (hawkish for Fed) or noise/seasonal distortion - a key uncertainty for the next CPI/claims prints.",
+    "evidence": [
+     {
+      "ref": "FRED:PCEPILFE",
+      "value": 3.26
+     },
+     {
+      "ref": "FRED:CPIAUCSL",
+      "value": 4.08
+     },
+     {
+      "ref": "FRED:GDPNOW",
+      "value": 3.1
+     },
+     {
+      "ref": "FRED:UNRATE",
+      "value": 4.0
+     },
+     {
+      "ref": "FRED:DGS10",
+      "value": 5.08
+     },
+     {
+      "ref": "FRED:BAMLH0A0HYM2",
+      "value": 3.48
+     },
+     {
+      "ref": "FRED:IC4WSA",
+      "value": 194000
+     },
+     {
+      "ref": "FRED:PAYEMS",
+      "value": -6
+     },
+     {
+      "ref": "CALC:regime",
+      "value": "Reflation"
+     }
+    ]
+   },
+   "core_review": [
+    {
+     "variable": "PCEPILFE",
+     "reading": "3.26% YoY, rising from 2.7% a year ago",
+     "consensus": "SEP_JCXFEMD_2026=3.4%",
+     "view_vs_consensus": "in line",
+     "evidence": [
+      {
+       "ref": "FRED:PCEPILFE",
+       "value": 3.26
+      },
+      {
+       "ref": "FACT:SEP_JCXFEMD_2026",
+       "value": 3.4
+      }
+     ]
+    },
+    {
+     "variable": "CPIAUCSL",
+     "reading": "4.08% YoY, rising sharply from 3.3% 3m ago",
+     "consensus": "no direct dot-plot analog; above Fed's implicit comfort zone",
+     "view_vs_consensus": "above",
+     "evidence": [
+      {
+       "ref": "FRED:CPIAUCSL",
+       "value": 4.08
+      }
+     ]
+    },
+    {
+     "variable": "UNRATE",
+     "reading": "4.0%, falling",
+     "consensus": "SEP_UNRATEMD_2026=4.1%",
+     "view_vs_consensus": "below",
+     "evidence": [
+      {
+       "ref": "FRED:UNRATE",
+       "value": 4.0
+      },
+      {
+       "ref": "FACT:SEP_UNRATEMD_2026",
+       "value": 4.1
+      }
+     ]
+    },
+    {
+     "variable": "PAYEMS",
+     "reading": "-6k, essentially flat/negative for 2nd month",
+     "consensus": "n/a (no dot plot)",
+     "view_vs_consensus": "n/a",
+     "evidence": [
+      {
+       "ref": "FRED:PAYEMS",
+       "value": -6
+      }
+     ]
+    },
+    {
+     "variable": "IC4WSA",
+     "reading": "194,000, down from 203k 3m ago - statistically unusual tightening (z=-2.0)",
+     "consensus": "n/a",
+     "view_vs_consensus": "n/a",
+     "evidence": [
+      {
+       "ref": "FRED:IC4WSA",
+       "value": 194000
+      }
+     ]
+    },
+    {
+     "variable": "DFF/DGS2/DGS10",
+     "reading": "Fed funds 3.89% held steady, but 2yr 4.86% and 10yr 5.08% both rising sharply; 2yr minus funds=0.97 implies market pricing MORE hikes, not cuts",
+     "consensus": "SEP_FEDTARMD_2026=4.1 (implies cuts from current effective rate toward target)",
+     "view_vs_consensus": "above (market now hawkish vs dots)",
+     "evidence": [
+      {
+       "ref": "FRED:DFF",
+       "value": 3.89
+      },
+      {
+       "ref": "FRED:DGS2",
+       "value": 4.86
+      },
+      {
+       "ref": "FRED:DGS10",
+       "value": 5.08
+      },
+      {
+       "ref": "CALC:market_implied_fed_path",
+       "value": 0.97
+      },
+      {
+       "ref": "FACT:SEP_FEDTARMD_2026",
+       "value": 4.1
+      }
+     ]
+    },
+    {
+     "variable": "BAMLH0A0HYM2",
+     "reading": "3.48, 86th percentile since 2023 and widening from 2.63 3m ago",
+     "consensus": "n/a",
+     "view_vs_consensus": "above (deteriorating)",
+     "evidence": [
+      {
+       "ref": "FRED:BAMLH0A0HYM2",
+       "value": 3.48
+      }
+     ]
+    },
+    {
+     "variable": "NFCI",
+     "reading": "-0.41, still loose but rising (tightening) from -0.54",
+     "consensus": "n/a",
+     "view_vs_consensus": "in line",
+     "evidence": [
+      {
+       "ref": "FRED:NFCI",
+       "value": -0.41
+      }
+     ]
+    },
+    {
+     "variable": "DCOILWTICO/DCOILBRENTEU",
+     "reading": "WTI 86.72 flat, Brent 98.28 rising, steep backwardation (+9%) signaling real near-term scarcity",
+     "consensus": "EIA projects Brent avg $97/bbl for 2026",
+     "view_vs_consensus": "in line",
+     "evidence": [
+      {
+       "ref": "FRED:DCOILBRENTEU",
+       "value": 98.28
+      },
+      {
+       "ref": "CALC:risk_indicators",
+       "value": null
+      },
+      {
+       "ref": "NOTE:B2",
+       "value": "$97"
+      }
+     ]
+    }
+   ],
+   "factor_view": {
+    "rates_10y": {
+     "change": 15.0,
+     "why": "10yr already +33bp in 3m on hot inflation/growth data and a market now pricing further Fed hikes (2yr-funds spread 0.97) rather than cuts despite the Fed's own dots projecting 4.1% for 2026. Momentum plus hawkish repricing argues for continued modest upside in yields over the next month.",
+     "evidence": [
+      {
+       "ref": "FRED:DGS10",
+       "value": 5.08
+      },
+      {
+       "ref": "CALC:market_implied_fed_path",
+       "value": 0.97
+      },
+      {
+       "ref": "FACT:SEP_FEDTARMD_2026",
+       "value": 4.1
+      }
+     ]
+    },
+    "oil": {
+     "change": 5.0,
+     "why": "Steep backwardation (+9%, real supply squeeze), ongoing Iranian attacks on tankers near Hormuz through Dec 1-2, fresh OFAC Iran designation Dec 2, and Russian refining capacity down 55% are all live and escalating threats, not yet fully priced; de-escalation risk exists (Senate funding-block amendment tied to Dec 11 deadline) but attacks have continued through the data cutoff.",
+     "evidence": [
+      {
+       "ref": "CALC:risk_indicators",
+       "value": "backwardation +9.0%"
+      },
+      {
+       "ref": "NOTE:E3",
+       "value": "OFAC Iran designation Dec 2"
+      },
+      {
+       "ref": "NOTE:E4",
+       "value": "55% Russian refining capacity disabled"
+      }
+     ]
+    },
+    "dollar": {
+     "change": 1.0,
+     "why": "Dollar already rising (DTWEXBGS 123.99, 83.6th pctile) on hawkish rate repricing; same forces (market pricing further hikes) should extend modest dollar strength.",
+     "evidence": [
+      {
+       "ref": "FRED:DTWEXBGS",
+       "value": 123.99
+      },
+      {
+       "ref": "CALC:market_implied_fed_path",
+       "value": 0.97
+      }
+     ]
+    },
+    "credit": {
+     "change": -2.0,
+     "why": "HY spreads have widened from 2.63 to 3.48 over 3 months (86th percentile) even as NFCI is still loose - a disconnect that argues the credit deterioration trend continues rather than reverses, especially with pullback_risk citing Baa spread as a top driver.",
+     "evidence": [
+      {
+       "ref": "FRED:BAMLH0A0HYM2",
+       "value": 3.48
+      },
+      {
+       "ref": "CALC:pullback_risk",
+       "value": 0.143
+      }
+     ]
+    },
+    "inflation_exp": {
+     "change": -1.0,
+     "why": "10yr breakeven has fallen from 2.31 to 2.11 over 3 months even as realized CPI/PCE print hotter - markets are discounting a policy response (higher real rates) rather than extrapolating current inflation; this gap has been widening and should persist near-term.",
+     "evidence": [
+      {
+       "ref": "FRED:T10YIE",
+       "value": 2.11
+      },
+      {
+       "ref": "FRED:CPIAUCSL",
+       "value": 4.08
+      }
+     ]
+    }
+   },
+   "scenarios": [
+    {
+     "name": "base",
+     "probability": 0.55,
+     "description": "Reflation continues with the Fed on hold through the Dec 8-9 FOMC; yields grind higher, credit spreads keep drifting wider but without a disorderly event; oil stays elevated/volatile on Hormuz risk without a full supply-loss event."
+    },
+    {
+     "name": "downside",
+     "probability": 0.25,
+     "description": "Credit stress accelerates (HY spreads breaking above 90th percentile) combined with an actual Hormuz supply disruption (not just threats), oil spikes >10%, risk-off hits credit-sensitive growth sectors hard; recession_risk model (21.2%, near typical) likely understates this tail since its features don't directly capture tanker attacks or shipping-cost spikes (Drewry WCI +7-16% in the past week)."
+    },
+    {
+     "name": "upside",
+     "probability": 0.2,
+     "description": "Jobless-claims strength (z=-2.0) proves to be a genuine signal of labor resilience, inflation prints cool at Dec 10 CPI, yields stabilize, and credit spreads retrace some of the widening; equities broaden out beyond defensives."
+    }
+   ],
+   "key_risks": [
+    "Credit spread widening (HY at 86th percentile, rising from 2.63 to 3.48 over 3m) despite still-loose NFCI is a disconnect the recession_risk model may underweight since NFCI (a top driver at -0.7 weight) is pulling the probability down while actual credit markets are stressing - watch for this gap to close via either NFCI catching up (tightening) or spreads retracing.",
+    "Geopolitical oil-shock tail risk (Hormuz tanker attacks, Iran OFAC designation, 93rd percentile Geopolitical Risk Index) is not a feature in either the recession_risk or pullback_risk models (oos_auc 0.874/0.677 built on financial-market features), so a real supply-loss event could surprise both models to the downside.",
+    "Jobless claims at an unusual 2-standard-deviation low (194k) alongside flat/negative payrolls (-6k) is an internally inconsistent labor signal; a reversal (claims spiking) at the Dec 4 Employment Situation or subsequent releases would be a regime-changing data point.",
+    "Market pricing further Fed hikes (2yr-funds spread 0.97) directly contradicts the Fed's own dot plot (SEP_FEDTARMD_2026=4.1, implying cuts from 3.89 current... actually projecting roughly flat-to-up), creating two-way risk around the Dec 8-9 FOMC and Dec 10 CPI.",
+    "Senate amendment tied to the Dec 11 government-funding deadline to block Pentagon funding for Iran operations is a binary political risk that could sharply de-escalate the Hormuz oil-risk premium if it passes, or escalate further if blocked/overridden."
+   ],
+   "upcoming_events": [
+    {
+     "date": "2026-12-08",
+     "event": "FOMC meeting (Dec 8-9)",
+     "exposed": [
+      "Financials",
+      "Real Estate",
+      "Technology",
+      "rates_10y factor"
+     ],
+     "evidence": [
+      {
+       "ref": "NOTE:A1",
+       "value": "8-9*"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-10",
+     "event": "CPI release (Nov data)",
+     "exposed": [
+      "Technology",
+      "Consumer Discretionary",
+      "inflation_exp factor",
+      "rates_10y factor"
+     ],
+     "evidence": [
+      {
+       "ref": "NOTE:B1",
+       "value": "Dec 10"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "event": "Government funding deadline / Senate amendment on Iran operations funding",
+     "exposed": [
+      "Energy",
+      "oil factor",
+      "geopolitics theme"
+     ],
+     "evidence": [
+      {
+       "ref": "NOTE:E16",
+       "value": null
+      }
+     ]
+    },
+    {
+     "date": "2026-12-15",
+     "event": "Producer Price Index (PPI)",
+     "exposed": [
+      "inflation_exp factor",
+      "Materials",
+      "Industrials"
+     ],
+     "evidence": []
+    },
+    {
+     "date": "2026-12-16",
+     "event": "Retail sales, industrial production, G.17",
+     "exposed": [
+      "Consumer Discretionary",
+      "Industrials",
+      "Materials"
+     ],
+     "evidence": []
+    },
+    {
+     "date": "2026-12-23",
+     "event": "Q3 GDP and Personal Income/Outlays release",
+     "exposed": [
+      "broad market",
+      "Technology",
+      "Financials"
+     ],
+     "evidence": []
+    }
+   ],
+   "predictions": [
+    {
+     "type": "sector_vs_spy",
+     "etf": "XLE",
+     "direction": "outperform",
+     "weeks": 4
+    },
+    {
+     "type": "sector_vs_spy",
+     "etf": "XLK",
+     "direction": "underperform",
+     "weeks": 4
+    },
+    {
+     "type": "fred_threshold",
+     "series": "BAMLH0A0HYM2",
+     "comparison": ">=",
+     "value": 3.6,
+     "check_after": "2027-01-29"
+    },
+    {
+     "type": "fred_threshold",
+     "series": "DGS10",
+     "comparison": ">=",
+     "value": 5.2,
+     "check_after": "2027-01-01"
+    }
+   ],
+   "model": "claude-sonnet-5",
+   "tilts": {
+    "Technology": {
+     "adjustments": [],
+     "rationale": "Highest credit-spread beta (1.39) and negative rate beta among sectors; with credit widening (-2% forecast) and rates up, factor model is strongly negative. Momentum confirms: -3.84/-8.8/-9.82 over 1/3/6m.",
+     "counterargument": "Mega-cap tech earnings strength (C1: EPS estimates raised for 2nd straight quarter) could offset macro headwinds if AI capex narrative dominates, but no sector-specific cited catalyst changes this now.",
+     "survives": true,
+     "change_note": "Deepened from -1 to more negative stance purely via factor channel (credit widening, higher rates) - no new sector-specific adjustment added.",
+     "evidence": [],
+     "points": 0,
+     "tilt": 0
+    },
+    "Financials": {
+     "adjustments": [],
+     "rationale": "Positive dollar beta (0.256) offsets negative credit beta (-0.068, small); net factor effect roughly neutral to mildly positive given dollar +1% forecast.",
+     "counterargument": "Rising HY spreads and NFCI tightening could pressure loan-loss expectations, but TOTLL (bank loans YoY 7.66%, rising) shows credit creation still healthy.",
+     "survives": true,
+     "change_note": "No change from prior 0; factors roughly offset.",
+     "evidence": [],
+     "points": 0,
+     "tilt": 0
+    },
+    "Health Care": {
+     "adjustments": [],
+     "rationale": "Large negative credit beta (-1.74) means credit widening (-2%) is a tailwind; also benefits from inflation_exp decline given its -0.82 sensitivity (negative inflation_exp forecast -1% -> positive contribution). Momentum already strongly positive (+2.79/+13.77/+22.94).",
+     "counterargument": "Could be overextended after large 6m outperformance; but no cited sector-specific negative catalyst found.",
+     "survives": true,
+     "change_note": "Reinforced from prior +1 via factor channel; no new adjustment.",
+     "evidence": [],
+     "points": 0,
+     "tilt": 0
+    },
+    "Energy": {
+     "adjustments": [
+      {
+       "points": 2.0,
+       "reason": "Direct supply disruption risk is escalating beyond what today's oil price reflects: ongoing tanker attacks/mines near Hormuz through Dec 1-2, and 55% of Russian refining capacity reportedly knocked out, both of which could further tighten product markets even if crude benchmarks stay rangebound.",
+       "evidence": [
+        {
+         "ref": "NOTE:E4",
+         "value": "55% refining capacity disabled"
+        }
+       ]
+      }
+     ],
+     "rationale": "Oil factor (+5%) already captures the broad Energy beta (0.32); the sector adjustment adds a modest premium for refining/product-market tightness not captured by crude price alone.",
+     "counterargument": "Markets price known attacks within hours - today's $98.28 Brent and steep backwardation already reflect known scarcity; a Senate amendment tied to the Dec 11 funding deadline could curb further U.S. military involvement and de-escalate, capping upside. Adjustment kept small to reflect this.",
+     "survives": true,
+     "change_note": "Raised from +1 to incorporate oil factor increase and a modest sector adjustment given new Dec 1-2 escalation evidence not in the prior packet.",
+     "evidence": [
+      {
+       "ref": "NOTE:E4",
+       "value": "55% refining capacity disabled"
+      }
+     ],
+     "points": 2.0,
+     "tilt": 1
+    },
+    "Industrials": {
+     "adjustments": [
+      {
+       "points": -2.0,
+       "reason": "Global container freight rates spiking (Drewry WCI +7% to $4,308, Shanghai-Genoa +16%) raise input/logistics costs for industrial exporters/importers.",
+       "evidence": [
+        {
+         "ref": "NOTE:E7",
+         "value": "$4,308"
+        },
+        {
+         "ref": "NOTE:E8",
+         "value": "$5,577"
+        }
+       ]
+      }
+     ],
+     "rationale": "Factor exposure is small (near-zero rate/oil/credit betas), so the freight-cost adjustment is the main active view here.",
+     "counterargument": "Industrials often have pricing power and long-term contracts that absorb freight swings over a 1-3 month horizon; momentum is strongly positive (+5.75/+2.86/-0.74), arguing against a negative call. This adjustment barely survives and is kept small.",
+     "survives": true,
+     "change_note": "New negative sector-specific adjustment added vs prior flat 0, based on newly cited freight data (E7/E8) not in prior packet.",
+     "evidence": [
+      {
+       "ref": "NOTE:E7",
+       "value": "$4,308"
+      },
+      {
+       "ref": "NOTE:E8",
+       "value": "$5,577"
+      }
+     ],
+     "points": -2.0,
+     "tilt": -1
+    },
+    "Consumer Discretionary": {
+     "adjustments": [
+      {
+       "points": -2.0,
+       "reason": "Rising import prices (IR 9.23% YoY, sharply up from 6.09% 3m ago) and spiking container freight rates directly raise costs for import-heavy retailers; Section 301 actions (14 investigations, Brazil tariff review) add further tariff uncertainty.",
+       "evidence": [
+        {
+         "ref": "FRED:IR",
+         "value": 9.23
+        },
+        {
+         "ref": "NOTE:E7",
+         "value": "$4,308"
+        },
+        {
+         "ref": "NOTE:B6",
+         "value": 14
+        }
+       ]
+      }
+     ],
+     "rationale": "Combined with negative rate/dollar betas already unfavorable in this factor forecast, and strong negative inflation_exp beta (-0.98 hurts less given our -1% inflation_exp forecast is small), the sector-specific cost pressure reinforces the bearish factor tilt.",
+     "counterargument": "Retail sales YoY is very strong (6.82%, up from 4.53%), suggesting consumers are absorbing higher prices; this argues the margin-squeeze thesis may not show up in near-term relative performance. Adjustment trimmed from a larger magnitude to reflect this tension.",
+     "survives": true,
+     "change_note": "Deepened from -1 to -2-ish combined factor+adjustment view, using newly prominent import-price/freight evidence.",
+     "evidence": [
+      {
+       "ref": "FRED:IR",
+       "value": 9.23
+      },
+      {
+       "ref": "NOTE:E7",
+       "value": "$4,308"
+      },
+      {
+       "ref": "NOTE:B6",
+       "value": 14
+      }
+     ],
+     "points": -2.0,
+     "tilt": -1
+    },
+    "Consumer Staples": {
+     "adjustments": [],
+     "rationale": "Very large negative credit beta (-2.46) makes this the top beneficiary of credit widening (-2% forecast); also benefits modestly from rate/dollar moves. Momentum is strong (+5.79/+15.46/+13.29).",
+     "counterargument": "Global food price index is up sharply (138.71 vs 130.31 3m ago), a margin headwind for packaged food names, but this is a slow-moving input cost not likely to show up within 4-8 weeks and isn't large enough to flip the defensive factor tailwind.",
+     "survives": true,
+     "change_note": "Trimmed slightly from +2 to reflect food-cost headwind, but factor tailwind from credit widening is dominant and unchanged in direction.",
+     "evidence": [],
+     "points": 0,
+     "tilt": 0
+    },
+    "Utilities": {
+     "adjustments": [],
+     "rationale": "Largest negative credit beta (-2.22) among all sectors plus positive oil beta - both the credit-widening and oil-up forecasts are strong tailwinds. Momentum confirms (+6.89/+9.08/+2.30).",
+     "counterargument": "Utilities also have the most negative inflation_exp beta (-1.48); our modest inflation_exp decline (-1%) is actually a small positive here too, so no real counter-argument survives.",
+     "survives": true,
+     "change_note": "Maintained at +2, reinforced by factor channel.",
+     "evidence": [],
+     "points": 0,
+     "tilt": 0
+    },
+    "Materials": {
+     "adjustments": [
+      {
+       "points": 1.0,
+       "reason": "Section 301 actions targeting global manufacturing overcapacity (steel/metals) could provide modest protection/pricing support for domestic materials producers.",
+       "evidence": [
+        {
+         "ref": "NOTE:B6",
+         "value": 14
+        }
+       ]
+      }
+     ],
+     "rationale": "Factor exposure is small; largest beta is negative dollar (-0.42), and our dollar forecast is +1%, a modest headwind, partly offset by the small tariff-protection adjustment.",
+     "counterargument": "Copper at 98th percentile (+2.5 z-score) already signals strong global demand pricing in without needing a tariff catalyst, and the same Section 301 actions could raise input costs for materials users as much as help producers - ambiguous enough that this barely survives at only +1.",
+     "survives": true,
+     "change_note": "Small new positive adjustment added vs prior flat 0.",
+     "evidence": [
+      {
+       "ref": "NOTE:B6",
+       "value": 14
+      }
+     ],
+     "points": 1.0,
+     "tilt": 0
+    },
+    "Real Estate": {
+     "adjustments": [],
+     "rationale": "High negative credit beta (-1.01) benefits from credit widening forecast, but the biggest headwind is rates: 30yr mortgage rate up to 7.21% (from 6.66% 3m ago) directly pressures housing-exposed REITs; permits falling (1297 vs 1374 3m ago, vs 1444 12m ago) confirms housing weakness.",
+     "counterargument": "Credit-widening tailwind (-1.01 beta) is actually the largest single driver and could offset the modest +15bp rate forecast; net factor effect is likely close to flat.",
+     "survives": true,
+     "change_note": "No change from prior 0; competing factor effects roughly cancel.",
+     "evidence": [],
+     "points": 0,
+     "tilt": 0
+    },
+    "Communication Services": {
+     "adjustments": [],
+     "rationale": "Modest betas across the board; no sector-specific catalyst identified in the packet.",
+     "counterargument": "n/a - no adjustment proposed to argue against.",
+     "survives": true,
+     "change_note": "No change from prior 0.",
+     "evidence": [],
+     "points": 0,
+     "tilt": 0
+    }
+   }
+  },
+  {
+   "regime": {
+    "code_regime_agrees": true,
+    "assessment": "Reflation confirmed: growth strong (GDP 4.3% annualized, GDPNow 3.1, retail sales +6.82% YoY, claims 194k at a 5-yr low) and inflation rising (headline CPI 4.08 from 3.3; core PCE 3.26 vs Fed's 3.4 2026 projection; import prices +9.23). Supply-shock flavored rather than overheating: wages 2.97% (0th pctile), breakevens 2.11 (0th pctile), payrolls -6k, sentiment 48. Recession model 0.212 vs typical 0.229: AGREE (curve not inverted in 24m, Sahm -0.03, record-low claims, NFCI looser than average, banks barely tightening). Pullback model 0.143 vs 0.134: risk likely somewhat HIGHER than modeled (oos_auc only 0.677): realized vol 31% (96th pctile), S&P 1% below 200-day, HY spread +85bp in 3m, 10y at 5.08 (96.7 pctile), Hormuz attacks ongoing.",
+    "evidence": [
+     {
+      "ref": "CALC:regime",
+      "value": "Reflation (growth up, inflation up)"
+     },
+     {
+      "ref": "FRED:A191RL1Q225SBEA",
+      "value": 4.3
+     },
+     {
+      "ref": "FRED:GDPNOW",
+      "value": 3.1
+     },
+     {
+      "ref": "FRED:RSAFS",
+      "value": 6.82
+     },
+     {
+      "ref": "FRED:IC4WSA",
+      "value": 194000
+     },
+     {
+      "ref": "FRED:CPIAUCSL",
+      "value": 4.08
+     },
+     {
+      "ref": "FRED:PCEPILFE",
+      "value": 3.26
+     },
+     {
+      "ref": "FACT:SEP_JCXFEMD_2026",
+      "value": 3.4
+     },
+     {
+      "ref": "FRED:IR",
+      "value": 9.23
+     },
+     {
+      "ref": "FRED:CES0500000003",
+      "value": 2.97
+     },
+     {
+      "ref": "FRED:T10YIE",
+      "value": 2.11
+     },
+     {
+      "ref": "FRED:PAYEMS",
+      "value": -6
+     },
+     {
+      "ref": "FRED:UMCSENT",
+      "value": 48
+     },
+     {
+      "ref": "FRED:SAHMREALTIME",
+      "value": -0.03
+     },
+     {
+      "ref": "FRED:NFCI",
+      "value": -0.41
+     },
+     {
+      "ref": "FRED:DRTSCILM",
+      "value": 1.7
+     },
+     {
+      "ref": "CALC:recession_risk",
+      "value": "p_12m=0.212; typical=0.229; oos_auc=0.874"
+     },
+     {
+      "ref": "CALC:pullback_risk",
+      "value": "p_10pct_3m=0.143; typical=0.134; oos_auc=0.677"
+     },
+     {
+      "ref": "CALC:risk_indicators",
+      "value": "Yield curve 10y-3m 0.72, inverted 0 of last 24 months; S&P 1m vol 31% (96th pctile); S&P -1.0% vs 200d; HY 3.48 widening; GPR 93rd pctile"
+     },
+     {
+      "ref": "FRED:BAMLH0A0HYM2",
+      "value": 3.48
+     },
+     {
+      "ref": "FRED:DGS10",
+      "value": 5.08
+     },
+     {
+      "ref": "NOTE:E1",
+      "value": "15+ vessels attacked; tanker mines Nov 30-Dec 2"
+     }
+    ]
+   },
+   "core_review": [
+    {
+     "variable": "PCEPILFE",
+     "reading": "3.26% rising from 3.0",
+     "consensus": "Fed SEP 2026 core PCE median 3.4",
+     "view_vs_consensus": "in line",
+     "evidence": [
+      {
+       "ref": "FRED:PCEPILFE",
+       "value": 3.26
+      },
+      {
+       "ref": "FACT:SEP_JCXFEMD_2026",
+       "value": 3.4
+      }
+     ]
+    },
+    {
+     "variable": "CPIAUCSL",
+     "reading": "4.08% rising from 3.3; energy/import driven; falling gasoline may soften the next print",
+     "consensus": "n/a",
+     "view_vs_consensus": "n/a",
+     "evidence": [
+      {
+       "ref": "FRED:CPIAUCSL",
+       "value": 4.08
+      },
+      {
+       "ref": "FRED:IR",
+       "value": 9.23
+      },
+      {
+       "ref": "FRED:GASREGW",
+       "value": 3.5
+      }
+     ]
+    },
+    {
+     "variable": "CPILFESL",
+     "reading": "2.87% rising from 2.47 but only 24.6 pctile; core contained relative to headline",
+     "consensus": "n/a",
+     "view_vs_consensus": "n/a",
+     "evidence": [
+      {
+       "ref": "FRED:CPILFESL",
+       "value": 2.87
+      }
+     ]
+    },
+    {
+     "variable": "CES0500000003",
+     "reading": "2.97%, 5-yr low and falling; no wage-price spiral",
+     "consensus": "n/a",
+     "view_vs_consensus": "n/a",
+     "evidence": [
+      {
+       "ref": "FRED:CES0500000003",
+       "value": 2.97
+      },
+      {
+       "ref": "FRED:ECIWAG",
+       "value": 3.12
+      }
+     ]
+    },
+    {
+     "variable": "UNRATE",
+     "reading": "4.0%, slightly below the Fed's 4.1",
+     "consensus": "SEP 2026 4.1",
+     "view_vs_consensus": "below",
+     "evidence": [
+      {
+       "ref": "FRED:UNRATE",
+       "value": 4
+      },
+      {
+       "ref": "FACT:SEP_UNRATEMD_2026",
+       "value": 4.1
+      }
+     ]
+    },
+    {
+     "variable": "PAYEMS",
+     "reading": "-6k: flat hiring, consistent with low labor supply rather than layoffs given claims",
+     "consensus": "n/a",
+     "view_vs_consensus": "n/a",
+     "evidence": [
+      {
+       "ref": "FRED:PAYEMS",
+       "value": -6
+      },
+      {
+       "ref": "FRED:IC4WSA",
+       "value": 194000
+      }
+     ]
+    },
+    {
+     "variable": "IC4WSA",
+     "reading": "194k, z -2.03, 5-yr low (tripwire); layoffs very low",
+     "consensus": "n/a",
+     "view_vs_consensus": "n/a",
+     "evidence": [
+      {
+       "ref": "FRED:IC4WSA",
+       "value": 194000
+      }
+     ]
+    },
+    {
+     "variable": "DFF",
+     "reading": "3.89; bill-minus-funds of 33bp and the 2026 dot at 4.1 imply a hike risk at the Dec 8-9 meeting",
+     "consensus": "SEP 2026 4.1; markets price further hikes",
+     "view_vs_consensus": "in line",
+     "evidence": [
+      {
+       "ref": "FRED:DFF",
+       "value": 3.89
+      },
+      {
+       "ref": "FACT:SEP_FEDTARMD_2026",
+       "value": 4.1
+      },
+      {
+       "ref": "CALC:market_implied_fed_path",
+       "value": "2yr_minus_fed_funds=0.97"
+      },
+      {
+       "ref": "FRED:DTB3",
+       "value": 4.22
+      }
+     ]
+    },
+    {
+     "variable": "DGS2",
+     "reading": "4.86, up 52bp in 3m",
+     "consensus": "market forward",
+     "view_vs_consensus": "in line",
+     "evidence": [
+      {
+       "ref": "FRED:DGS2",
+       "value": 4.86
+      }
+     ]
+    },
+    {
+     "variable": "DGS10",
+     "reading": "5.08, 96.7 pctile; real yields rising while breakevens fall",
+     "consensus": "market prices ~0 change",
+     "view_vs_consensus": "in line",
+     "evidence": [
+      {
+       "ref": "FRED:DGS10",
+       "value": 5.08
+      },
+      {
+       "ref": "FRED:T10YIE",
+       "value": 2.11
+      }
+     ]
+    },
+    {
+     "variable": "T10Y2Y",
+     "reading": "0.22, flattening from 0.41 as the front end prices hikes",
+     "consensus": "n/a",
+     "view_vs_consensus": "n/a",
+     "evidence": [
+      {
+       "ref": "FRED:T10Y2Y",
+       "value": 0.22
+      }
+     ]
+    },
+    {
+     "variable": "BAMLH0A0HYM2",
+     "reading": "3.48, +85bp in 3m; widening momentum",
+     "consensus": "market prices ~0 change",
+     "view_vs_consensus": "above",
+     "evidence": [
+      {
+       "ref": "FRED:BAMLH0A0HYM2",
+       "value": 3.48
+      }
+     ]
+    },
+    {
+     "variable": "NFCI",
+     "reading": "-0.41, still loose but tightening from -0.54",
+     "consensus": "n/a",
+     "view_vs_consensus": "n/a",
+     "evidence": [
+      {
+       "ref": "FRED:NFCI",
+       "value": -0.41
+      }
+     ]
+    },
+    {
+     "variable": "DCOILWTICO",
+     "reading": "86.72, flat over 3m",
+     "consensus": "futures in steep backwardation",
+     "view_vs_consensus": "in line",
+     "evidence": [
+      {
+       "ref": "FRED:DCOILWTICO",
+       "value": 86.72
+      }
+     ]
+    },
+    {
+     "variable": "DCOILBRENTEU",
+     "reading": "98.28, rising; Hormuz premium; EIA 2026 avg $97 and $86 in 2027",
+     "consensus": "EIA 2027 $86",
+     "view_vs_consensus": "in line",
+     "evidence": [
+      {
+       "ref": "FRED:DCOILBRENTEU",
+       "value": 98.28
+      },
+      {
+       "ref": "NOTE:B2",
+       "value": "$97 2026, $86 2027"
+      }
+     ]
+    }
+   ],
+   "factor_view": {
+    "rates_10y": {
+     "change": 0.0,
+     "why": "Upward pressure (claims 194k, front end pricing hikes, 2026 dot 4.1 vs funds 3.89) offset by wages at a 5-yr low and breakevens falling to 2.11; no edge vs market.",
+     "evidence": [
+      {
+       "ref": "FRED:IC4WSA",
+       "value": 194000
+      },
+      {
+       "ref": "FACT:SEP_FEDTARMD_2026",
+       "value": 4.1
+      },
+      {
+       "ref": "FRED:CES0500000003",
+       "value": 2.97
+      },
+      {
+       "ref": "FRED:T10YIE",
+       "value": 2.11
+      }
+     ]
+    },
+    "oil": {
+     "change": 0.0,
+     "why": "Upside from ongoing Hormuz attacks and inventories below the 5-yr average, but Brent's 9.5% 3m rise already embeds much of it. Steep backwardation (+9%) and EIA's $86 2027 Brent point to decay, and the Senate Iran-funding amendment is a de-escalation path. Two-sided; no bet.",
+     "evidence": [
+      {
+       "ref": "NOTE:B4",
+       "value": "410 million barrels"
+      },
+      {
+       "ref": "FRED:DCOILBRENTEU",
+       "value": 98.28
+      },
+      {
+       "ref": "CALC:risk_indicators",
+       "value": "Oil futures curve +9.0% backwardation"
+      },
+      {
+       "ref": "NOTE:B2",
+       "value": "$86 2027"
+      },
+      {
+       "ref": "NOTE:E16",
+       "value": "Iran funding amendment"
+      }
+     ]
+    },
+    "dollar": {
+     "change": 0.0,
+     "why": "Dollar up from 119.7 to 123.99 on rate differentials; no evidence for continuation beyond pricing.",
+     "evidence": [
+      {
+       "ref": "FRED:DTWEXBGS",
+       "value": 123.99
+      }
+     ]
+    },
+    "credit": {
+     "change": -0.5,
+     "why": "HY spreads have widened 85bp in 3m with stressed realized equity vol and the S&P below its 200-day. Small bet on further widening; tempered by loose NFCI and easing bank standards.",
+     "evidence": [
+      {
+       "ref": "FRED:BAMLH0A0HYM2",
+       "value": 3.48
+      },
+      {
+       "ref": "CALC:risk_indicators",
+       "value": "S&P 1m vol 31% (96th pctile); S&P -1.0% vs 200d"
+      },
+      {
+       "ref": "FRED:VIXCLS",
+       "value": 18.46
+      },
+      {
+       "ref": "FRED:DRTSCILM",
+       "value": 1.7
+      }
+     ]
+    },
+    "inflation_exp": {
+     "change": 0.0,
+     "why": "Headline CPI rising, but gasoline fell from 4.10 to 3.50, which typically leads breakevens; offsetting.",
+     "evidence": [
+      {
+       "ref": "FRED:CPIAUCSL",
+       "value": 4.08
+      },
+      {
+       "ref": "FRED:GASREGW",
+       "value": 3.5
+      },
+      {
+       "ref": "FRED:T10YIE",
+       "value": 2.11
+      }
+     ]
+    }
+   },
+   "scenarios": [
+    {
+     "name": "base",
+     "probability": 0.55,
+     "description": "Reflation persists: Fed holds or hikes 25bp Dec 9, 10y range-bound near 5%, Brent $90-100, HY spreads drift modestly wider, choppy equities."
+    },
+    {
+     "name": "downside",
+     "probability": 0.3,
+     "description": "Hormuz escalation (more mine strikes, supply actually lost) plus a hot CPI Dec 10 and a hawkish Fed: oil spikes, 10y above 5.2, HY above 3.8, 10% pullback."
+    },
+    {
+     "name": "upside",
+     "probability": 0.15,
+     "description": "De-escalation (congressional constraint, shipping normalizes): Brent back toward $86, spreads retrace, cyclicals and tech rebound."
+    }
+   ],
+   "key_risks": [
+    "Binary: FOMC Dec 8-9 hike vs hold (bill-minus-funds 33bp, 2026 dot 4.1 vs funds 3.89); a hike with a hawkish 2027 dot could push the 10y past 5.2.",
+    "Binary: CPI Dec 10; headline at 4.08 and rising; a hot print compounds rate stress.",
+    "Hormuz escalation to actual supply loss (tanker mines, 150 IMO incidents) drives a Brent spike; de-escalation via the congressional Iran funding fight is the reverse.",
+    "Pullback risk above model: realized vol 96th pctile, HY widening, S&P below its 200-day.",
+    "Dec 11 shutdown deadline tied to the Iran amendment.",
+    "NATO spillover (Russian missiles hit Poland) or Russian refining losses tightening product markets."
+   ],
+   "upcoming_events": [
+    {
+     "date": "2026-12-04",
+     "event": "Employment Situation (Nov)",
+     "exposed": [
+      "rates",
+      "Financials",
+      "Consumer Discretionary"
+     ],
+     "evidence": [
+      {
+       "ref": "FRED:PAYEMS",
+       "value": -6
+      }
+     ]
+    },
+    {
+     "date": "2026-12-09",
+     "event": "FOMC decision (Dec 8-9) with new dot plot",
+     "exposed": [
+      "rates",
+      "Technology",
+      "Real Estate",
+      "Financials",
+      "Utilities"
+     ],
+     "evidence": [
+      {
+       "ref": "NOTE:A1",
+       "value": "8-9"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-10",
+     "event": "November CPI",
+     "exposed": [
+      "rates",
+      "inflation_exp",
+      "Consumer Discretionary"
+     ],
+     "evidence": [
+      {
+       "ref": "NOTE:B1",
+       "value": "10 Dec"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "event": "Government funding deadline; Senate amendment to block Iran operations funding",
+     "exposed": [
+      "oil",
+      "Energy",
+      "Industrials"
+     ],
+     "evidence": [
+      {
+       "ref": "NOTE:E16",
+       "value": "Dec 11 deadline"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-15",
+     "event": "PPI",
+     "exposed": [
+      "inflation_exp",
+      "Materials"
+     ],
+     "evidence": []
+    },
+    {
+     "date": "2026-12-16",
+     "event": "Retail sales and industrial production",
+     "exposed": [
+      "Consumer Discretionary",
+      "Industrials"
+     ],
+     "evidence": [
+      {
+       "ref": "FRED:RSAFS",
+       "value": 6.82
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "event": "GDP and Personal Income/Outlays (core PCE)",
+     "exposed": [
+      "rates",
+      "Consumer Staples",
+      "Consumer Discretionary"
+     ],
+     "evidence": [
+      {
+       "ref": "FRED:PCEPILFE",
+       "value": 3.26
+      }
+     ]
+    }
+   ],
+   "predictions": [
+    {
+     "type": "sector_vs_spy",
+     "etf": "XLE",
+     "direction": "outperform",
+     "weeks": 4
+    },
+    {
+     "type": "fred_threshold",
+     "series": "IC4WSA",
+     "comparison": "<=",
+     "value": 215000,
+     "check_after": "2027-01-08"
+    },
+    {
+     "type": "fred_threshold",
+     "series": "BAMLH0A0HYM2",
+     "comparison": ">=",
+     "value": 3.3,
+     "check_after": "2027-01-04"
+    },
+    {
+     "type": "fred_threshold",
+     "series": "DGS10",
+     "comparison": ">=",
+     "value": 4.75,
+     "check_after": "2027-01-04"
+    }
+   ],
+   "model": "claude-opus-5-5",
+   "tilts": {
+    "Technology": {
+     "adjustments": [],
+     "rationale": "Credit factor (-0.5%) gives about -0.7 via high credit beta; no sector-specific evidence.",
+     "counterargument": "Deeply oversold (3m -8.8) and regime history slightly positive.",
+     "survives": true,
+     "change_note": "-1 to 0: underweight now expressed via the credit factor, not a hand adjustment.",
+     "evidence": [],
+     "points": 0,
+     "tilt": 0
+    },
+    "Financials": {
+     "adjustments": [],
+     "rationale": "Loan growth 7.66% and easing standards are offset by a flattening curve.",
+     "counterargument": "n/a",
+     "survives": true,
+     "change_note": "unchanged",
+     "evidence": [],
+     "points": 0,
+     "tilt": 0
+    },
+    "Health Care": {
+     "adjustments": [],
+     "rationale": "Defensive credit sensitivity gives about +0.9 via the factor.",
+     "counterargument": "Extended momentum (6m +22.9).",
+     "survives": true,
+     "change_note": "+1 to 0: defensiveness now captured by the credit factor.",
+     "evidence": [],
+     "points": 0,
+     "tilt": 0
+    },
+    "Energy": {
+     "adjustments": [
+      {
+       "points": 1.0,
+       "reason": "Refining/product tightness beyond crude: Ukraine disabled >55% of Russian refining, managed money net long ULSD; benefits refiners independent of the crude factor.",
+       "evidence": [
+        {
+         "ref": "NOTE:E4",
+         "value": "55%"
+        },
+        {
+         "ref": "HIST:Energy",
+         "value": "same_regime_and_fed_3m +3.55"
+        }
+       ]
+      }
+     ],
+     "rationale": "Plus about +0.8 from the credit factor.",
+     "counterargument": "The E4 claim dates from Nov 15 and is likely priced, C4 is unconfirmed, and gasoline is falling, which argues against tight products.",
+     "survives": true,
+     "change_note": "unchanged at +1",
+     "evidence": [
+      {
+       "ref": "NOTE:E4",
+       "value": "55%"
+      },
+      {
+       "ref": "HIST:Energy",
+       "value": "same_regime_and_fed_3m +3.55"
+      }
+     ],
+     "points": 1.0,
+     "tilt": 0
+    },
+    "Industrials": {
+     "adjustments": [],
+     "rationale": "Container rates up (WCI +7%) cut both ways across transports/shippers.",
+     "counterargument": "n/a",
+     "survives": true,
+     "change_note": "unchanged",
+     "evidence": [],
+     "points": 0,
+     "tilt": 0
+    },
+    "Consumer Discretionary": {
+     "adjustments": [
+      {
+       "points": -1.0,
+       "reason": "Housing weakness: permits at a 5-yr low, 30y mortgage 7.21%; low savings and sentiment 48.",
+       "evidence": [
+        {
+         "ref": "FRED:PERMIT",
+         "value": 1297
+        },
+        {
+         "ref": "FRED:MORTGAGE30US",
+         "value": 7.21
+        },
+        {
+         "ref": "FRED:PSAVERT",
+         "value": 4.1
+        },
+        {
+         "ref": "FRED:UMCSENT",
+         "value": 48
+        }
+       ]
+      }
+     ],
+     "rationale": "Housing-linked drag not captured with a 0 rate forecast.",
+     "counterargument": "Retail sales +6.82% YoY and 3m momentum +9.85 show spending is robust.",
+     "survives": true,
+     "change_note": "unchanged at -1",
+     "evidence": [
+      {
+       "ref": "FRED:PERMIT",
+       "value": 1297
+      },
+      {
+       "ref": "FRED:MORTGAGE30US",
+       "value": 7.21
+      },
+      {
+       "ref": "FRED:PSAVERT",
+       "value": 4.1
+      },
+      {
+       "ref": "FRED:UMCSENT",
+       "value": 48
+      }
+     ],
+     "points": -1.0,
+     "tilt": 0
+    },
+    "Consumer Staples": {
+     "adjustments": [],
+     "rationale": "Highest credit beta: about +1.2 via the credit factor.",
+     "counterargument": "Regime history negative (3m -1.1, 37.7% beat rate).",
+     "survives": true,
+     "change_note": "+2 to 0: claims at a 5-yr low (new) weaken the recession case; defense now via the credit factor.",
+     "evidence": [],
+     "points": 0,
+     "tilt": 0
+    },
+    "Utilities": {
+     "adjustments": [],
+     "rationale": "About +1.1 via the credit factor.",
+     "counterargument": "Regime history -1.3 over 3m.",
+     "survives": true,
+     "change_note": "+2 to 0: same reasoning as Staples.",
+     "evidence": [],
+     "points": 0,
+     "tilt": 0
+    },
+    "Materials": {
+     "adjustments": [],
+     "rationale": "Section 301 excess-capacity actions could aid domestic producers, but they are only proposed.",
+     "counterargument": "Proposed only; copper data dated Oct; dollar strength hurts.",
+     "survives": false,
+     "change_note": "unchanged",
+     "evidence": [],
+     "points": 0.0,
+     "tilt": 0
+    },
+    "Real Estate": {
+     "adjustments": [],
+     "rationale": "Small positive via credit and oil sensitivities.",
+     "counterargument": "n/a",
+     "survives": true,
+     "change_note": "unchanged",
+     "evidence": [],
+     "points": 0,
+     "tilt": 0
+    },
+    "Communication Services": {
+     "adjustments": [],
+     "rationale": "No specific evidence.",
+     "counterargument": "n/a",
+     "survives": true,
+     "change_note": "unchanged",
+     "evidence": [],
+     "points": 0,
+     "tilt": 0
+    }
+   }
+  },
+  {
+   "regime": {
+    "code_regime_agrees": true,
+    "assessment": "The economy sits in a Reflation regime characterized by firm annualized growth, accelerating headline inflation, and a Fed on hold facing market pricing of higher-for-longer policy rates. Real GDP growth printed at 4.3% (FRED:A191RL1Q225SBEA) with Atlanta Fed GDPNow at 3.1% (FRED:GDPNOW), while CPI inflation accelerated to 4.08% YoY (FRED:CPIAUCSL) and Core PCE rose to 3.26% YoY (FRED:PCEPILFE). The labor market presents cross-currents: payrolls slipped by -6k (FRED:PAYEMS), but the unemployment rate dropped to 4.0% (FRED:UNRATE) and 4-week initial claims plunged to 194,000 (FRED:IC4WSA), signaling lean employer retention. CALC:recession_risk sits low at p_12m=0.212 (below typical 0.229) and CALC:pullback_risk is moderate at p_10pct_3m=0.143 (typical 0.134), though elevated 1-month equity volatility at 31% (CALC:risk_indicators) and high-yield spreads widening to 3.48% (FRED:BAMLH0A0HYM2) highlight underlying market nervousness.",
+    "evidence": [
+     {
+      "ref": "CALC:regime",
+      "value": "Reflation (growth up, inflation up)"
+     },
+     {
+      "ref": "FRED:CPIAUCSL",
+      "value": 4.08
+     },
+     {
+      "ref": "FRED:PCEPILFE",
+      "value": 3.26
+     },
+     {
+      "ref": "FRED:A191RL1Q225SBEA",
+      "value": 4.3
+     },
+     {
+      "ref": "FRED:UNRATE",
+      "value": 4.0
+     },
+     {
+      "ref": "FRED:IC4WSA",
+      "value": 194000
+     },
+     {
+      "ref": "CALC:recession_risk",
+      "value": 0.212
+     },
+     {
+      "ref": "CALC:pullback_risk",
+      "value": 0.143
+     }
+    ]
+   },
+   "core_review": [
+    {
+     "variable": "PCEPILFE",
+     "reading": "Core PCE rose to 3.26% YoY in October from 3.00% 3 months ago.",
+     "consensus": "Approaching Fed 2026 median expectation of 3.4%.",
+     "view_vs_consensus": "in line",
+     "evidence": [
+      {
+       "ref": "FRED:PCEPILFE",
+       "value": 3.26
+      },
+      {
+       "ref": "FACT:SEP_JCXFEMD_2026",
+       "value": 3.4
+      }
+     ]
+    },
+    {
+     "variable": "CPIAUCSL",
+     "reading": "Headline CPI inflation rose to 4.08% YoY in October from 3.30% 3 months ago.",
+     "consensus": "Elevated inflation driven by energy, commodity, and import cost pressures.",
+     "view_vs_consensus": "above",
+     "evidence": [
+      {
+       "ref": "FRED:CPIAUCSL",
+       "value": 4.08
+      },
+      {
+       "ref": "FRED:IR",
+       "value": 9.23
+      }
+     ]
+    },
+    {
+     "variable": "CPILFESL",
+     "reading": "Core CPI rose to 2.87% YoY in October from 2.47% 3 months ago.",
+     "consensus": "Moderately firming but well below headline CPI.",
+     "view_vs_consensus": "in line",
+     "evidence": [
+      {
+       "ref": "FRED:CPILFESL",
+       "value": 2.87
+      }
+     ]
+    },
+    {
+     "variable": "CES0500000003",
+     "reading": "Average hourly earnings growth slowed to 2.97% YoY in November, a 5-year low (0th percentile).",
+     "consensus": "Wage disinflation tempering wage-price spiral fears despite headline inflation firming.",
+     "view_vs_consensus": "below",
+     "evidence": [
+      {
+       "ref": "FRED:CES0500000003",
+       "value": 2.97
+      }
+     ]
+    },
+    {
+     "variable": "UNRATE",
+     "reading": "Unemployment rate fell to 4.0% in November from 4.1% 3 months ago.",
+     "consensus": "Tight labor market matching or beating Fed SEP median of 4.1%.",
+     "view_vs_consensus": "below",
+     "evidence": [
+      {
+       "ref": "FRED:UNRATE",
+       "value": 4.0
+      },
+      {
+       "ref": "FACT:SEP_UNRATEMD_2026",
+       "value": 4.1
+      }
+     ]
+    },
+    {
+     "variable": "PAYEMS",
+     "reading": "Nonfarm payrolls contracted by -6k in November following -10k 3 months ago.",
+     "consensus": "Soft payroll growth contrasting with low unemployment.",
+     "view_vs_consensus": "below",
+     "evidence": [
+      {
+       "ref": "FRED:PAYEMS",
+       "value": -6
+      }
+     ]
+    },
+    {
+     "variable": "IC4WSA",
+     "reading": "4-week initial jobless claims average dropped to 194,000, reaching the 0th percentile of 5-year history.",
+     "consensus": "Exceptionally low layoffs demonstrating persistent labor hoarding.",
+     "view_vs_consensus": "below",
+     "evidence": [
+      {
+       "ref": "FRED:IC4WSA",
+       "value": 194000
+      }
+     ]
+    },
+    {
+     "variable": "DFF",
+     "reading": "Effective federal funds rate is flat at 3.89%.",
+     "consensus": "Fed on hold at current target range.",
+     "view_vs_consensus": "in line",
+     "evidence": [
+      {
+       "ref": "FRED:DFF",
+       "value": 3.89
+      }
+     ]
+    },
+    {
+     "variable": "DGS2",
+     "reading": "2-year Treasury yield rose to 4.86%, putting it 97 bps above the Fed funds rate.",
+     "consensus": "Bond markets pricing in additional Fed tightening or protracted hold.",
+     "evidence": [
+      {
+       "ref": "FRED:DGS2",
+       "value": 4.86
+      },
+      {
+       "ref": "CALC:market_implied_fed_path",
+       "value": 0.97
+      }
+     ],
+     "view_vs_consensus": "above"
+    },
+    {
+     "variable": "DGS10",
+     "reading": "10-year Treasury yield rose to 5.08%, sitting at the 96.7th percentile of 5-year history.",
+     "consensus": "High long-term yields reflecting inflation premiums and large federal deficits.",
+     "view_vs_consensus": "above",
+     "evidence": [
+      {
+       "ref": "FRED:DGS10",
+       "value": 5.08
+      },
+      {
+       "ref": "FRED:MTSDS133FMS",
+       "value": -2112240
+      }
+     ]
+    },
+    {
+     "variable": "T10Y2Y",
+     "reading": "10-year minus 2-year yield curve spread flattened to 0.22% from 0.41% 3 months ago.",
+     "consensus": "Curve remains positive but is flattening as front-end rates adjust upward.",
+     "view_vs_consensus": "in line",
+     "evidence": [
+      {
+       "ref": "FRED:T10Y2Y",
+       "value": 0.22
+      }
+     ]
+    },
+    {
+     "variable": "BAMLH0A0HYM2",
+     "reading": "High-yield credit spread widened to 3.48%, up from 2.63% 3 months ago (86.5th percentile).",
+     "consensus": "Spreads widening modestly reflecting high debt servicing costs and equity volatility.",
+     "view_vs_consensus": "above",
+     "evidence": [
+      {
+       "ref": "FRED:BAMLH0A0HYM2",
+       "value": 3.48
+      }
+     ]
+    },
+    {
+     "variable": "NFCI",
+     "reading": "Chicago Fed National Financial Conditions Index rose to -0.41 from -0.54, remaining loose.",
+     "consensus": "Financial conditions tightening slightly but still accommodative overall.",
+     "view_vs_consensus": "in line",
+     "evidence": [
+      {
+       "ref": "FRED:NFCI",
+       "value": -0.41
+      }
+     ]
+    },
+    {
+     "variable": "DCOILWTICO",
+     "reading": "WTI crude oil is trading flat at $86.72/bbl.",
+     "consensus": "Elevated prices supported by tight commercial inventories and physical tightness.",
+     "view_vs_consensus": "in line",
+     "evidence": [
+      {
+       "ref": "FRED:DCOILWTICO",
+       "value": 86.72
+      },
+      {
+       "ref": "NOTE:B4",
+       "value": 410
+      }
+     ]
+    },
+    {
+     "variable": "DCOILBRENTEU",
+     "reading": "Brent crude oil rose to $98.28/bbl from $89.75 3 months ago.",
+     "consensus": "Severe geopolitical risk premium in Middle East and steep backwardation supporting Brent near $100.",
+     "view_vs_consensus": "above",
+     "evidence": [
+      {
+       "ref": "FRED:DCOILBRENTEU",
+       "value": 98.28
+      },
+      {
+       "ref": "CALC:risk_indicators",
+       "value": 9.0
+      }
+     ]
+    }
+   ],
+   "factor_view": {
+    "rates_10y": {
+     "change": 0.0,
+     "why": "At 5.08%, 10-year yields already trade at the 96.7th percentile of 5-year history (FRED:DGS10) and markets price zero change. High yields are balanced between inflation concerns and deceleration in wage growth to 2.97% (FRED:CES0500000003).",
+     "evidence": [
+      {
+       "ref": "FRED:DGS10",
+       "value": 5.08
+      },
+      {
+       "ref": "FRED:CES0500000003",
+       "value": 2.97
+      }
+     ]
+    },
+    "oil": {
+     "change": 2.0,
+     "why": "Oil futures are in steep backwardation of +9.0% (CALC:risk_indicators), commercial inventories are down to 410 million barrels (NOTE:B4), and multiple commercial vessels have been attacked in Hormuz (NOTE:E1), keeping Brent well supported above $98/bbl (FRED:DCOILBRENTEU).",
+     "evidence": [
+      {
+       "ref": "FRED:DCOILBRENTEU",
+       "value": 98.28
+      },
+      {
+       "ref": "CALC:risk_indicators",
+       "value": 9.0
+      },
+      {
+       "ref": "NOTE:B4",
+       "value": 410
+      }
+     ]
+    },
+    "dollar": {
+     "change": 0.5,
+     "why": "The U.S. dollar index is trending up at 123.99 (FRED:DTWEXBGS) supported by higher front-end U.S. yields at 4.86% (FRED:DGS2) vs modest Euro area GDP growth of 1.28% (FRED:CLVMNACSCAB1GQEA19).",
+     "evidence": [
+      {
+       "ref": "FRED:DTWEXBGS",
+       "value": 123.99
+      },
+      {
+       "ref": "FRED:DGS2",
+       "value": 4.86
+      },
+      {
+       "ref": "FRED:CLVMNACSCAB1GQEA19",
+       "value": 1.28
+      }
+     ]
+    },
+    "credit": {
+     "change": -0.5,
+     "why": "High-yield credit spreads widened to 3.48% (FRED:BAMLH0A0HYM2) alongside S&P 500 1-month volatility at 31% (CALC:risk_indicators) and corporate profits YoY slowing to 23.08% from 26.61% (FRED:CP), indicating slight underperformance of HYG vs IEF.",
+     "evidence": [
+      {
+       "ref": "FRED:BAMLH0A0HYM2",
+       "value": 3.48
+      },
+      {
+       "ref": "CALC:risk_indicators",
+       "value": 31
+      },
+      {
+       "ref": "FRED:CP",
+       "value": 23.08
+      }
+     ]
+    },
+    "inflation_exp": {
+     "change": 0.0,
+     "why": "10-year breakeven inflation has declined to 2.11% (FRED:T10YIE) despite headline CPI reaching 4.08% (FRED:CPIAUCSL), anchored by falling wage growth (FRED:CES0500000003). Markets price zero net change.",
+     "evidence": [
+      {
+       "ref": "FRED:T10YIE",
+       "value": 2.11
+      },
+      {
+       "ref": "FRED:CPIAUCSL",
+       "value": 4.08
+      },
+      {
+       "ref": "FRED:CES0500000003",
+       "value": 2.97
+      }
+     ]
+    }
+   },
+   "scenarios": [
+    {
+     "name": "base",
+     "probability": 0.6,
+     "description": "Reflation persists with resilient consumer spending (FRED:RSAFS at 6.82%) and firm economic output (FRED:A191RL1Q225SBEA at 4.3%). The Fed remains on hold at the December 8-9 meeting (NOTE:A1) as wage growth moderates (FRED:CES0500000003 at 2.97%) while physical commodity tightness maintains elevated energy prices."
+    },
+    {
+     "name": "upside",
+     "probability": 0.2,
+     "description": "Geopolitical tensions in the Strait of Hormuz de-escalate, lowering Brent crude below $90/bbl and alleviating headline CPI pressures (FRED:CPIAUCSL). Long yields ease from 5.08% (FRED:DGS10), sparking a broad equity rebound led by technology."
+    },
+    {
+     "name": "downside",
+     "probability": 0.2,
+     "description": "Strait of Hormuz conflict escalates into severe shipping blockades, sending Brent above $110/bbl. High energy costs feed through import prices (FRED:IR at 9.23%) and push 10-year yields higher, causing credit spreads (FRED:BAMLH0A0HYM2) to widen further and depressing consumer discretionary spending."
+    }
+   ],
+   "key_risks": [
+    "FOMC rate decision on December 8-9 (NOTE:A1) could lean hawkish if the Fed acknowledges core inflation persistence (FRED:PCEPILFE at 3.26%) and tight labor claims (FRED:IC4WSA at 194,000).",
+    "Escalation in the Strait of Hormuz following commercial tanker attacks (NOTE:E1) could trigger a broader oil shock, driving Brent crude significantly above $100/bbl (FRED:DCOILBRENTEU at 98.28).",
+    "Credit spread widening (FRED:BAMLH0A0HYM2 at 3.48%, 86.5th percentile) combined with high equity volatility (31% 1-month realized volatility, CALC:risk_indicators) could spill over into wider financial market pullback risk.",
+    "Congressional budget deadline on December 11 (NOTE:E16) regarding defense funding and potential government shutdown risks."
+   ],
+   "upcoming_events": [
+    {
+     "date": "2026-12-08",
+     "event": "FOMC Meeting and Interest Rate Decision",
+     "exposed": [
+      "Financials",
+      "Technology",
+      "Real Estate",
+      "rates_10y",
+      "dollar"
+     ],
+     "evidence": [
+      {
+       "ref": "NOTE:A1",
+       "value": "8-9*"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-10",
+     "event": "BLS Consumer Price Index (November 2026 release)",
+     "exposed": [
+      "Consumer Staples",
+      "Consumer Discretionary",
+      "Technology",
+      "rates_10y",
+      "inflation_exp"
+     ],
+     "evidence": [
+      {
+       "ref": "NOTE:B1",
+       "value": "10 Dec"
+      },
+      {
+       "ref": "FRED:CPIAUCSL",
+       "value": 4.08
+      }
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "event": "Federal Stopgap Spending Bill Deadline / Iran Pentagon funding debate",
+     "exposed": [
+      "Industrials",
+      "Energy",
+      "credit"
+     ],
+     "evidence": [
+      {
+       "ref": "NOTE:E16",
+       "value": "2026-12-11"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-16",
+     "event": "Advance Monthly Sales for Retail and Food Services & Industrial Production",
+     "exposed": [
+      "Consumer Discretionary",
+      "Consumer Staples",
+      "Industrials"
+     ],
+     "evidence": [
+      {
+       "ref": "FRED:RSAFS",
+       "value": 6.82
+      },
+      {
+       "ref": "FRED:INDPRO",
+       "value": 1.66
+      }
+     ]
+    }
+   ],
+   "predictions": [
+    {
+     "type": "sector_vs_spy",
+     "etf": "XLE",
+     "direction": "outperform",
+     "weeks": 4
+    },
+    {
+     "type": "sector_vs_spy",
+     "etf": "XLK",
+     "direction": "underperform",
+     "weeks": 4
+    },
+    {
+     "type": "fred_threshold",
+     "series": "DGS10",
+     "comparison": ">=",
+     "value": 5.0,
+     "check_after": "2026-12-31"
+    },
+    {
+     "type": "fred_threshold",
+     "series": "CPIAUCSL",
+     "comparison": ">=",
+     "value": 3.8,
+     "check_after": "2026-12-15"
+    }
+   ],
+   "model": "gemini-3.8-flash",
+   "tilts": {
+    "Technology": {
+     "adjustments": [
+      {
+       "points": -1.0,
+       "reason": "Elevated 10-year Treasury yields at 5.08% and negative momentum (-3.84% 1m, -8.8% 3m vs SPY) pressure tech valuations.",
+       "evidence": [
+        {
+         "ref": "FRED:DGS10",
+         "value": 5.08
+        },
+        {
+         "ref": "MOM:Technology",
+         "value": -3.84
+        }
+       ]
+      }
+     ],
+     "rationale": "High yields and negative 1-month and 3-month momentum weigh on technology multiples, consistent with sensitivity of -0.047 per bp of rates.",
+     "counterargument": "Earnings expectations for S&P 500 remain robust with 35% projected growth (NOTE:C2) and historical reflation excess returns are slightly positive (+0.29% 1m, HIST:Technology).",
+     "survives": true,
+     "change_note": "Maintained -1 tilt from previous view based on persistent rate pressure and weak momentum.",
+     "evidence": [
+      {
+       "ref": "FRED:DGS10",
+       "value": 5.08
+      },
+      {
+       "ref": "MOM:Technology",
+       "value": -3.84
+      }
+     ],
+     "points": -1.0,
+     "tilt": 0
+    },
+    "Financials": {
+     "adjustments": [],
+     "rationale": "Benefits from high 10-year yields (FRED:DGS10 at 5.08%) and positive bank loan growth (FRED:TOTLL at 7.66%), but offset by widening credit spreads (FRED:BAMLH0A0HYM2 at 3.48%) and flat 1m momentum (+0.41%, MOM:Financials).",
+     "counterargument": "Bank tightening standards fell to 1.7% (FRED:DRTSCILM) which could expand net interest margins and lending volumes.",
+     "survives": false,
+     "change_note": "Maintained neutral tilt (0) as tailwinds from yields balance credit spread widening.",
+     "evidence": [],
+     "points": 0.0,
+     "tilt": 0
+    },
+    "Health Care": {
+     "adjustments": [
+      {
+       "points": 1.0,
+       "reason": "Strong momentum (+2.79% 1m, +13.77% 3m vs SPY) and defensive positioning amid elevated market volatility (VIX at 18.46, realized vol 31%).",
+       "evidence": [
+        {
+         "ref": "MOM:Health Care",
+         "value": 2.79
+        },
+        {
+         "ref": "FRED:VIXCLS",
+         "value": 18.46
+        },
+        {
+         "ref": "CALC:risk_indicators",
+         "value": 31
+        }
+       ]
+      }
+     ],
+     "rationale": "Health Care serves as an effective shelter in a high-volatility, reflationary backdrop, benefiting from positive rate sensitivity (+0.0719, SENS:Health Care).",
+     "counterargument": "Negative credit sensitivity (-1.7423, SENS:Health Care) means further spread widening could hamper debt-financed health care names.",
+     "survives": true,
+     "change_note": "Maintained +1 tilt from previous view supported by resilient multi-month momentum.",
+     "evidence": [
+      {
+       "ref": "MOM:Health Care",
+       "value": 2.79
+      },
+      {
+       "ref": "FRED:VIXCLS",
+       "value": 18.46
+      },
+      {
+       "ref": "CALC:risk_indicators",
+       "value": 31
+      }
+     ],
+     "points": 1.0,
+     "tilt": 0
+    },
+    "Energy": {
+     "adjustments": [
+      {
+       "points": 1.0,
+       "reason": "Physical oil market tightness marked by +9.0% backwardation, U.S. crude inventories at 410m barrels, and Middle East tanker attacks.",
+       "evidence": [
+        {
+         "ref": "CALC:risk_indicators",
+         "value": 9.0
+        },
+        {
+         "ref": "NOTE:B4",
+         "value": 410
+        },
+        {
+         "ref": "FRED:DCOILBRENTEU",
+         "value": 98.28
+        }
+       ]
+      }
+     ],
+     "rationale": "Energy benefits strongly from physical supply constraints, high Brent crude ($98.28), and historical 3-month reflation outperformance of +3.55% vs SPY (HIST:Energy).",
+     "counterargument": "EIA forecasts 2027 Brent to normalize down to $86/bbl (NOTE:B2) and Energy has a low starting probability (0.4674, STARTING:Energy).",
+     "survives": true,
+     "change_note": "Maintained +1 tilt from previous view based on ongoing Strait of Hormuz conflict and physical backwardation.",
+     "evidence": [
+      {
+       "ref": "CALC:risk_indicators",
+       "value": 9.0
+      },
+      {
+       "ref": "NOTE:B4",
+       "value": 410
+      },
+      {
+       "ref": "FRED:DCOILBRENTEU",
+       "value": 98.28
+      }
+     ],
+     "points": 1.0,
+     "tilt": 0
+    },
+    "Industrials": {
+     "adjustments": [],
+     "rationale": "Industrial production is growing at 1.66% YoY (FRED:INDPRO) and 1m momentum is strong (+5.75%, MOM:Industrials), but high container shipping rates ($4,308/FEU, NOTE:E1/NOTE:E7) and rising import costs (FRED:IR at 9.23%) create margin pressure.",
+     "counterargument": "Historical excess return in Reflation with Fed on hold is +0.40% 1m and +0.93% 3m (HIST:Industrials), supporting an overweight.",
+     "survives": false,
+     "change_note": "Maintained neutral (0) as supply chain friction and shipping costs offset strong momentum.",
+     "evidence": [],
+     "points": 0.0,
+     "tilt": 0
+    },
+    "Consumer Discretionary": {
+     "adjustments": [
+      {
+       "points": -1.0,
+       "reason": "Low personal saving rate at 4.1% (FRED:PSAVERT), weak consumer sentiment at 48.0 (FRED:UMCSENT), and negative rate sensitivity (-0.0693, SENS:Consumer Discretionary).",
+       "evidence": [
+        {
+         "ref": "FRED:PSAVERT",
+         "value": 4.1
+        },
+        {
+         "ref": "FRED:UMCSENT",
+         "value": 48.0
+        }
+       ]
+      }
+     ],
+     "rationale": "High mortgage rates (7.21%, FRED:MORTGAGE30US) and falling real wage growth (FRED:CES0500000003 at 2.97% vs CPI 4.08%) compress discretionary budgets.",
+     "counterargument": "Retail sales YoY expanded 6.82% (FRED:RSAFS) and recent 3-month momentum vs SPY is +9.85% (MOM:Consumer Discretionary).",
+     "survives": true,
+     "change_note": "Maintained -1 tilt from previous view due to consumer balance sheet constraints.",
+     "evidence": [
+      {
+       "ref": "FRED:PSAVERT",
+       "value": 4.1
+      },
+      {
+       "ref": "FRED:UMCSENT",
+       "value": 48.0
+      }
+     ],
+     "points": -1.0,
+     "tilt": 0
+    },
+    "Consumer Staples": {
+     "adjustments": [
+      {
+       "points": 2.0,
+       "reason": "Dominant defensive momentum (+5.79% 1m, +15.46% 3m vs SPY) and positive rate sensitivity (+0.0844, SENS:Consumer Staples) provide portfolio defense amidst 31% equity market volatility.",
+       "evidence": [
+        {
+         "ref": "MOM:Consumer Staples",
+         "value": 5.79
+        },
+        {
+         "ref": "MOM:Consumer Staples",
+         "value": 15.46
+        },
+        {
+         "ref": "CALC:risk_indicators",
+         "value": 31
+        }
+       ]
+      }
+     ],
+     "rationale": "Consumer Staples continues to outperform during this late-cycle reflationary environment, serving as an inflation and volatility hedge.",
+     "counterargument": "Historical 3m excess return in Reflation is -1.10% (HIST:Consumer Staples) and negative credit sensitivity is substantial (-2.4552, SENS:Consumer Staples).",
+     "survives": true,
+     "change_note": "Maintained +2 tilt from previous view based on exceptional momentum and volatility hedging.",
+     "evidence": [
+      {
+       "ref": "MOM:Consumer Staples",
+       "value": 5.79
+      },
+      {
+       "ref": "MOM:Consumer Staples",
+       "value": 15.46
+      },
+      {
+       "ref": "CALC:risk_indicators",
+       "value": 31
+      }
+     ],
+     "points": 2.0,
+     "tilt": 1
+    },
+    "Utilities": {
+     "adjustments": [
+      {
+       "points": 2.0,
+       "reason": "Leading short-term momentum (+6.89% 1m, +9.08% 3m vs SPY), high positive rate sensitivity (+0.0843, SENS:Utilities), and positive oil sensitivity (+0.0739, SENS:Utilities).",
+       "evidence": [
+        {
+         "ref": "MOM:Utilities",
+         "value": 6.89
+        }
+       ]
+      }
+     ],
+     "rationale": "Utilities are displaying strong price leadership and benefit from power demand and positive factor loadings to rates and energy.",
+     "counterargument": "Historical regime excess returns are negative (-0.51% 1m, -1.30% 3m, HIST:Utilities) and sensitive to credit spreads (-2.2177, SENS:Utilities).",
+     "survives": true,
+     "change_note": "Maintained +2 tilt from previous view supported by powerful momentum and positive factor sensitivities.",
+     "evidence": [
+      {
+       "ref": "MOM:Utilities",
+       "value": 6.89
+      }
+     ],
+     "points": 2.0,
+     "tilt": 1
+    },
+    "Materials": {
+     "adjustments": [],
+     "rationale": "High copper prices ($14,508/MT, FRED:PCOPPUSDM) and strong 3m momentum (+5.98%, MOM:Materials) are countered by a strong dollar index (123.99, FRED:DTWEXBGS) given high negative dollar sensitivity (-0.4171, SENS:Materials).",
+     "counterargument": "Historical 1-month and 3-month regime returns are negative (-0.17% 1m, -0.37% 3m, HIST:Materials).",
+     "survives": false,
+     "change_note": "Maintained neutral (0) tilt as commodity strength is neutralized by the rising dollar.",
+     "evidence": [],
+     "points": 0.0,
+     "tilt": 0
+    },
+    "Real Estate": {
+     "adjustments": [],
+     "rationale": "30-year mortgage rates surged to 7.21% (FRED:MORTGAGE30US) and building permits dropped to 1,297k (FRED:PERMIT), although the sector exhibits decent 3m momentum (+7.06%, MOM:Real Estate).",
+     "counterargument": "Historical 3-month excess return when Fed is on hold in Reflation is positive (+0.94%, HIST:Real Estate).",
+     "survives": false,
+     "change_note": "Maintained neutral (0) tilt due to mortgage rate headwinds balancing recent momentum.",
+     "evidence": [],
+     "points": 0.0,
+     "tilt": 0
+    },
+    "Communication Services": {
+     "adjustments": [],
+     "rationale": "Exceptional 1-month momentum (+7.98% vs SPY, MOM:Communication Services) is balanced by weak 6-month momentum (-1.90%, MOM:Communication Services) and poor 3m historical regime track record (-1.14%, HIST:Communication Services).",
+     "counterargument": "Starting probability is 0.4888 and sample size is small (n=14-21, HIST:Communication Services).",
+     "survives": false,
+     "change_note": "Maintained neutral (0) tilt due to conflicting momentum horizons and historical underperformance in reflation.",
+     "evidence": [],
+     "points": 0.0,
+     "tilt": 0
+    }
+   }
+  },
+  {
+   "regime": {
+    "code_regime_agrees": true,
+    "assessment": "Reflation regime intact with growth up and inflation up; low claims and falling unemployment support, despite rising yields and widening credit spreads.",
+    "evidence": [
+     {
+      "ref": "FRED:IC4WSA",
+      "value": 194000
+     },
+     {
+      "ref": "FRED:UNRATE",
+      "value": 4
+     },
+     {
+      "ref": "CALC:regime",
+      "value": "Reflation (growth up, inflation up)"
+     }
+    ]
+   },
+   "core_review": [
+    {
+     "variable": "PCEPILFE",
+     "reading": "3.26 rising",
+     "consensus": "above target",
+     "view_vs_consensus": "above",
+     "evidence": [
+      {
+       "ref": "FRED:PCEPILFE",
+       "value": 3.26
+      }
+     ]
+    },
+    {
+     "variable": "UNRATE",
+     "reading": "4 falling",
+     "consensus": "stable",
+     "view_vs_consensus": "below",
+     "evidence": [
+      {
+       "ref": "FRED:UNRATE",
+       "value": 4
+      }
+     ]
+    },
+    {
+     "variable": "IC4WSA",
+     "reading": "194000 unusual low",
+     "consensus": "normal",
+     "view_vs_consensus": "below",
+     "evidence": [
+      {
+       "ref": "FRED:IC4WSA",
+       "value": 194000
+      }
+     ]
+    },
+    {
+     "variable": "DGS10",
+     "reading": "5.08 rising sharply",
+     "consensus": "stable",
+     "view_vs_consensus": "above",
+     "evidence": [
+      {
+       "ref": "FRED:DGS10",
+       "value": 5.08
+      }
+     ]
+    },
+    {
+     "variable": "BAMLH0A0HYM2",
+     "reading": "3.48 widening",
+     "consensus": "stable",
+     "view_vs_consensus": "above",
+     "evidence": [
+      {
+       "ref": "FRED:BAMLH0A0HYM2",
+       "value": 3.48
+      }
+     ]
+    }
+   ],
+   "factor_view": {
+    "rates_10y": {
+     "change": 0.0,
+     "why": "markets price zero; no new 4-week evidence overrides",
+     "evidence": []
+    },
+    "oil": {
+     "change": 0.0,
+     "why": "markets price zero; geopolitics already in price",
+     "evidence": []
+    },
+    "dollar": {
+     "change": 0.0,
+     "why": "markets price zero",
+     "evidence": []
+    },
+    "credit": {
+     "change": 0.0,
+     "why": "markets price zero",
+     "evidence": []
+    },
+    "inflation_exp": {
+     "change": 0.0,
+     "why": "markets price zero",
+     "evidence": []
+    }
+   },
+   "scenarios": [
+    {
+     "name": "base",
+     "probability": 0.6,
+     "description": "Reflation continues with stable low claims and moderate inflation prints"
+    },
+    {
+     "name": "upside",
+     "probability": 0.25,
+     "description": "Stronger growth data reinforces reflation"
+    },
+    {
+     "name": "downside",
+     "probability": 0.15,
+     "description": "Yield spike or CPI surprise triggers pullback"
+    }
+   ],
+   "key_risks": [
+    "FOMC Dec 8-9 decision",
+    "CPI Dec 10 release",
+    "potential oil supply loss from Hormuz escalation"
+   ],
+   "upcoming_events": [
+    {
+     "date": "2026-12-08",
+     "event": "FOMC meeting",
+     "exposed": [
+      "all sectors via rates"
+     ],
+     "evidence": [
+      {
+       "ref": "NOTE:A1",
+       "value": "8-9*"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-10",
+     "event": "CPI release",
+     "exposed": [
+      "inflation-sensitive sectors"
+     ],
+     "evidence": [
+      {
+       "ref": "NOTE:B1",
+       "value": "10 Dec"
+      }
+     ]
+    }
+   ],
+   "predictions": [
+    {
+     "type": "sector_vs_spy",
+     "etf": "XLE",
+     "direction": "outperform",
+     "weeks": 4
+    },
+    {
+     "type": "fred_threshold",
+     "series": "IC4WSA",
+     "comparison": "<=",
+     "value": 200000,
+     "check_after": "2027-01-15"
+    },
+    {
+     "type": "fred_threshold",
+     "series": "UNRATE",
+     "comparison": "<=",
+     "value": 4.1,
+     "check_after": "2027-01-15"
+    }
+   ],
+   "model": "xai:grok-4.3",
+   "tilts": {
+    "Technology": {
+     "adjustments": [],
+     "rationale": "History neutral in regime",
+     "counterargument": "Rising yields pressure growth stocks",
+     "survives": false,
+     "change_note": "no change from prior",
+     "evidence": [],
+     "points": 0.0,
+     "tilt": 0
+    },
+    "Financials": {
+     "adjustments": [],
+     "rationale": "History neutral",
+     "counterargument": "Widening spreads offset yield benefit",
+     "survives": false,
+     "change_note": "no change",
+     "evidence": [],
+     "points": 0.0,
+     "tilt": 0
+    },
+    "Health Care": {
+     "adjustments": [],
+     "rationale": "History neutral",
+     "counterargument": "none material",
+     "survives": false,
+     "change_note": "no change",
+     "evidence": [],
+     "points": 0.0,
+     "tilt": 0
+    },
+    "Energy": {
+     "adjustments": [],
+     "rationale": "History positive in regime",
+     "counterargument": "oil already elevated",
+     "survives": false,
+     "change_note": "no change",
+     "evidence": [],
+     "points": 0.0,
+     "tilt": 0
+    },
+    "Industrials": {
+     "adjustments": [],
+     "rationale": "History positive",
+     "counterargument": "none",
+     "survives": false,
+     "change_note": "no change",
+     "evidence": [],
+     "points": 0.0,
+     "tilt": 0
+    },
+    "Consumer Discretionary": {
+     "adjustments": [],
+     "rationale": "History neutral",
+     "counterargument": "none",
+     "survives": false,
+     "change_note": "no change",
+     "evidence": [],
+     "points": 0.0,
+     "tilt": 0
+    },
+    "Consumer Staples": {
+     "adjustments": [],
+     "rationale": "History positive in regime",
+     "counterargument": "none",
+     "survives": false,
+     "change_note": "no change",
+     "evidence": [],
+     "points": 0.0,
+     "tilt": 0
+    },
+    "Utilities": {
+     "adjustments": [],
+     "rationale": "History positive",
+     "counterargument": "none",
+     "survives": false,
+     "change_note": "no change",
+     "evidence": [],
+     "points": 0.0,
+     "tilt": 0
+    },
+    "Materials": {
+     "adjustments": [],
+     "rationale": "History neutral",
+     "counterargument": "none",
+     "survives": false,
+     "change_note": "no change",
+     "evidence": [],
+     "points": 0.0,
+     "tilt": 0
+    },
+    "Real Estate": {
+     "adjustments": [],
+     "rationale": "History neutral",
+     "counterargument": "rising yields",
+     "survives": false,
+     "change_note": "no change",
+     "evidence": [],
+     "points": 0.0,
+     "tilt": 0
+    },
+    "Communication Services": {
+     "adjustments": [],
+     "rationale": "History neutral",
+     "counterargument": "none",
+     "survives": false,
+     "change_note": "no change",
+     "evidence": [],
+     "points": 0.0,
+     "tilt": 0
+    }
+   }
+  }
+ ],
+ "final": {
+  "Technology": {
+   "p": 0.443,
+   "base_p": 0.5233,
+   "p_market": 0.5233,
+   "disagreement_pts": -8.03,
+   "factor_pts": -8.03,
+   "narrative_pts": 0.0,
+   "tilt": -1,
+   "note": "base 52%, factors -8.0, sector-specific +0.0 (models [0, 0, -1.0, 0.0]) -> 44%; vs market pricing -8.0 pts; capped at +/-1 (only two full tilts allowed)",
+   "range_%": [
+    0,
+    10
+   ]
+  },
+  "Financials": {
+   "p": 0.4972,
+   "base_p": 0.486,
+   "p_market": 0.486,
+   "disagreement_pts": 1.12,
+   "factor_pts": 1.12,
+   "narrative_pts": 0.0,
+   "tilt": 0,
+   "note": "base 49%, factors +1.1, sector-specific +0.0 (models [0, 0, 0.0, 0.0]) -> 50%; vs market pricing +1.1 pts",
+   "range_%": [
+    0,
+    18
+   ]
+  },
+  "Health Care": {
+   "p": 0.5927,
+   "base_p": 0.514,
+   "p_market": 0.514,
+   "disagreement_pts": 7.87,
+   "factor_pts": 7.87,
+   "narrative_pts": 0.0,
+   "tilt": 1,
+   "note": "base 51%, factors +7.9, sector-specific +0.0 (models [0, 0, 1.0, 0.0]) -> 59%; vs market pricing +7.9 pts; capped at +/-1 (only two full tilts allowed)",
+   "range_%": [
+    5,
+    22
+   ]
+  },
+  "Energy": {
+   "p": 0.5566,
+   "base_p": 0.4674,
+   "p_market": 0.4674,
+   "disagreement_pts": 8.92,
+   "factor_pts": 7.92,
+   "narrative_pts": 1.0,
+   "tilt": 0,
+   "note": "base 47%, factors +7.9, sector-specific +1.0 (models [2.0, 1.0, 1.0, 0.0]) -> 56%; vs market pricing +8.9 pts; capped at +/-1 (only two full tilts allowed); critic flagged it (The factor effect (+7.9, mostly credit plus an oil forecast of +5/0/+2/0) supports +1 on its own. The sector-specific +1): tilt +1 -> +0",
+   "range_%": [
+    0,
+    18
+   ]
+  },
+  "Industrials": {
+   "p": 0.533,
+   "base_p": 0.5326,
+   "p_market": 0.5326,
+   "disagreement_pts": 0.04,
+   "factor_pts": 0.04,
+   "narrative_pts": 0.0,
+   "tilt": 0,
+   "note": "base 53%, factors +0.0, sector-specific +0.0 (models [-2.0, 0, 0.0, 0.0]) -> 53%; vs market pricing +0.0 pts",
+   "range_%": [
+    0,
+    18
+   ]
+  },
+  "Consumer Discretionary": {
+   "p": 0.4412,
+   "base_p": 0.486,
+   "p_market": 0.486,
+   "disagreement_pts": -4.48,
+   "factor_pts": -3.48,
+   "narrative_pts": -1.0,
+   "tilt": -1,
+   "note": "base 49%, factors -3.5, sector-specific -1.0 (models [-2.0, -1.0, -1.0, 0.0]) -> 44%; vs market pricing -4.5 pts",
+   "range_%": [
+    0,
+    10
+   ]
+  },
+  "Consumer Staples": {
+   "p": 0.5931,
+   "base_p": 0.4674,
+   "p_market": 0.4674,
+   "disagreement_pts": 12.57,
+   "factor_pts": 12.57,
+   "narrative_pts": 0.0,
+   "tilt": 1,
+   "note": "base 47%, factors +12.6, sector-specific +0.0 (models [0, 0, 2.0, 0.0]) -> 59%; vs market pricing +12.6 pts; critic flagged it (+2 comes almost entirely from the credit-widening factor (+12.6 pts), where only Sonnet is strongly positive; Opus and G): tilt +2 -> +1",
+   "range_%": [
+    5,
+    22
+   ]
+  },
+  "Utilities": {
+   "p": 0.5862,
+   "base_p": 0.4767,
+   "p_market": 0.4767,
+   "disagreement_pts": 10.95,
+   "factor_pts": 10.95,
+   "narrative_pts": 0.0,
+   "tilt": 1,
+   "note": "base 48%, factors +10.9, sector-specific +0.0 (models [0, 0, 2.0, 0.0]) -> 59%; vs market pricing +10.9 pts; critic flagged it (+2 is likewise driven by the shared credit factor plus momentum. Regime history is negative (3m -1.3, 39.6% beat rate). ): tilt +2 -> +1",
+   "range_%": [
+    5,
+    22
+   ]
+  },
+  "Materials": {
+   "p": 0.4951,
+   "base_p": 0.4674,
+   "p_market": 0.4674,
+   "disagreement_pts": 2.77,
+   "factor_pts": 2.77,
+   "narrative_pts": 0.0,
+   "tilt": 0,
+   "note": "base 47%, factors +2.8, sector-specific +0.0 (models [1.0, 0.0, 0.0, 0.0]) -> 50%; vs market pricing +2.8 pts",
+   "range_%": [
+    0,
+    18
+   ]
+  },
+  "Real Estate": {
+   "p": 0.5082,
+   "base_p": 0.4508,
+   "p_market": 0.4508,
+   "disagreement_pts": 5.74,
+   "factor_pts": 5.74,
+   "narrative_pts": 0.0,
+   "tilt": 0,
+   "note": "base 45%, factors +5.7, sector-specific +0.0 (models [0, 0, 0.0, 0.0]) -> 51%; vs market pricing +5.7 pts; critic flagged it (+1 comes purely from the mechanical factor sum (+5.7, mostly the credit beta), while every model's qualitative view was ): tilt +1 -> +0",
+   "range_%": [
+    0,
+    18
+   ]
+  },
+  "Communication Services": {
+   "p": 0.5002,
+   "base_p": 0.4888,
+   "p_market": 0.4888,
+   "disagreement_pts": 1.14,
+   "factor_pts": 1.14,
+   "narrative_pts": 0.0,
+   "tilt": 0,
+   "note": "base 49%, factors +1.1, sector-specific +0.0 (models [0, 0, 0.0, 0.0]) -> 50%; vs market pricing +1.1 pts",
+   "range_%": [
+    0,
+    18
+   ]
+  }
+ },
+ "critic": {
+  "overall": "FLAG",
+  "summary": "No tilt is clearly unsupported or contradicted, so none fails. Most of the active tilts (Staples, Utilities, Health Care, Real Estate, Energy, and part of Tech's -1) rest on one shared bet: HY credit spreads keep widening. Markets price zero change there, and only Sonnet's forecast of -2 is strong; Opus and Gemini use -0.5 and xAI uses 0. Credit widening itself is reasonable given the +85bp move in 3m, the S&P below its 200-day average and 1-month vol at the 96th percentile. But these tilts are one correlated position, not independent evidence. The mixed regime history for Staples and Utilities and the housing-linked headwinds for Real Estate are only weakly addressed. Energy's sector-specific add leans on a stale item (NOTE:E4, Nov 15) and partly double counts the oil factor. The tripwire (claims at a z of -2.0) is not discussed in any rationale, though it does not change a specific tilt.",
+  "sectors": {
+   "Technology": {
+    "status": "PASS",
+    "issue": "-1 follows from the high credit beta (1.39) with widening forecast, negative rate beta with 10y at 5.08%, and momentum of -3.84/-8.8/-9.82. Regime history is slightly positive, but the counterargument is acknowledged and the tilt is only -1."
+   },
+   "Financials": {
+    "status": "PASS",
+    "issue": "Neutral is consistent with a small factor effect (+1.1), flat momentum and offsetting loan-growth and spread evidence."
+   },
+   "Health Care": {
+    "status": "PASS",
+    "issue": "+1 follows from the large negative credit beta (-1.74) and negative inflation-expectations beta, with strong momentum. It is the same credit-widening bet as the other defensives. The +22.9 6m run-up is noted as an extension risk."
+   },
+   "Energy": {
+    "status": "FLAG",
+    "issue": "The factor effect (+7.9, mostly credit plus an oil forecast of +5/0/+2/0) supports +1 on its own. The sector-specific +1 relies on NOTE:E4 (Nov 15 refining strikes), which is likely priced, and on unconfirmed C4. It also double counts the oil factor, given backwardation and Brent at $98 are already known. Opus itself notes gasoline is falling, which cuts against tight products. The tilt holds but the extra adjustment is weak."
+   },
+   "Industrials": {
+    "status": "PASS",
+    "issue": "0 is reasonable. The freight-cost -2 from Sonnet was not adopted, and the positive history and momentum are balanced against margin pressure."
+   },
+   "Consumer Discretionary": {
+    "status": "PASS",
+    "issue": "-1 is supported by negative factors (-3.5), housing weakness (mortgage 7.21%, permits at a 5-yr low), a low saving rate and weak sentiment. Counter-evidence (retail sales +6.82%, 3m momentum +9.85) is acknowledged. Support is moderate, not strong."
+   },
+   "Consumer Staples": {
+    "status": "FLAG",
+    "issue": "+2 comes almost entirely from the credit-widening factor (+12.6 pts), where only Sonnet is strongly positive; Opus and Gemini use only -0.5 each. Regime history is negative (3m -1.1, 37.7% beat rate). Momentum is strong (+15.5 3m) but may be priced, and the tilt overlaps with the Utilities, Health Care and Real Estate credit bet. A full +2 is aggressive relative to the evidence."
+   },
+   "Utilities": {
+    "status": "FLAG",
+    "issue": "+2 is likewise driven by the shared credit factor plus momentum. Regime history is negative (3m -1.3, 39.6% beat rate). Utilities' own argument concedes the history but offers no sector-specific catalyst. A full tilt depends on one correlated macro bet that markets price at zero."
+   },
+   "Materials": {
+    "status": "PASS",
+    "issue": "0 is reasonable. The Section 301 catalyst is only proposed, and the strong dollar and negative history offset copper strength."
+   },
+   "Real Estate": {
+    "status": "FLAG",
+    "issue": "+1 comes purely from the mechanical factor sum (+5.7, mostly the credit beta), while every model's qualitative view was 0 and Sonnet said the net effect is 'close to flat'. Headwinds were not reflected in the factors: mortgage rate 7.21% at the 90th percentile, permits at the 0th percentile, 10y at the 97th percentile, a below-50% starting probability and weak 1m/3m history. The tilt is weakly supported but not contradicted."
+   },
+   "Communication Services": {
+    "status": "PASS",
+    "issue": "0 is consistent with small factors, no sector catalyst, a small history sample and mixed momentum."
+   }
+  }
+ },
+ "audit": [
+  {
+   "model": "claude-sonnet-5",
+   "sector": "factor oil",
+   "problem": "NOTE:E1: its number wasn't found in the cited source text"
+  },
+  {
+   "model": "claude-sonnet-5",
+   "sector": "Energy",
+   "problem": "NOTE:E1: its number wasn't found in the cited source text"
+  },
+  {
+   "model": "claude-opus-5-5",
+   "sector": "factor oil",
+   "problem": "NOTE:E1: its number wasn't found in the cited source text"
+  },
+  {
+   "model": "claude-opus-5-5",
+   "sector": "Energy",
+   "problem": "NOTE:C4: its number wasn't found in the cited source text"
+  },
+  {
+   "model": "gemini-3.8-flash",
+   "sector": "factor oil",
+   "problem": "NOTE:E1: its number wasn't found in the cited source text"
+  },
+  {
+   "model": "gemini-3.8-flash",
+   "sector": "Technology",
+   "problem": "unrecognized reference 'SENS:Technology'"
+  },
+  {
+   "model": "gemini-3.8-flash",
+   "sector": "Energy",
+   "problem": "NOTE:E1: its number wasn't found in the cited source text"
+  },
+  {
+   "model": "gemini-3.8-flash",
+   "sector": "Consumer Discretionary",
+   "problem": "unrecognized reference 'SENS:Consumer Discretionary'"
+  },
+  {
+   "model": "gemini-3.8-flash",
+   "sector": "Consumer Staples",
+   "problem": "unrecognized reference 'SENS:Consumer Staples'"
+  },
+  {
+   "model": "gemini-3.8-flash",
+   "sector": "Utilities",
+   "problem": "unrecognized reference 'SENS:Utilities'"
+  },
+  {
+   "model": "gemini-3.8-flash",
+   "sector": "Utilities",
+   "problem": "unrecognized reference 'SENS:Utilities'"
+  }
+ ],
+ "dropped_notes": [
+  {
+   "id": "E2",
+   "topic": "Middle East: Houthi Attacks on Saudi Energy",
+   "finding": "Iran-backed Houthis launched missile and drone attacks at Saudi Arabian oil and gas facilities including Jeddah port and Eastern Province gas facilities in late November.",
+   "value": null,
+   "as_of": "2026-11-25 to 2026-12-01",
+   "url": "https://www.cnbc.com/2026/12/01/oil-mideast-disruptions-supply-wti-brent.html",
+   "reason": "URL was not in the agent's search results"
+  }
+ ],
+ "missing": []
+}

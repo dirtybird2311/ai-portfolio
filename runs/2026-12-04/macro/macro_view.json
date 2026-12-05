@@ -1,0 +1,284 @@
+{
+ "date": "2026-12-04",
+ "status": "OK",
+ "regime": "Reflation (growth up, inflation up)",
+ "fed": "on hold",
+ "tilts": {
+  "Technology": -1,
+  "Financials": 0,
+  "Health Care": 1,
+  "Energy": 0,
+  "Industrials": 0,
+  "Consumer Discretionary": -1,
+  "Consumer Staples": 1,
+  "Utilities": 1,
+  "Materials": 0,
+  "Real Estate": 0,
+  "Communication Services": 0
+ },
+ "sector_probabilities": {
+  "Technology": 0.443,
+  "Financials": 0.4972,
+  "Health Care": 0.5927,
+  "Energy": 0.5566,
+  "Industrials": 0.533,
+  "Consumer Discretionary": 0.4412,
+  "Consumer Staples": 0.5931,
+  "Utilities": 0.5862,
+  "Materials": 0.4951,
+  "Real Estate": 0.5082,
+  "Communication Services": 0.5002
+ },
+ "factor_view": {
+  "rates_10y": 0.0,
+  "oil": 1.0,
+  "dollar": 0.25,
+  "credit": -0.5,
+  "inflation_exp": 0.0
+ },
+ "weight_ranges_%": {
+  "Technology": [
+   0,
+   10
+  ],
+  "Financials": [
+   0,
+   18
+  ],
+  "Health Care": [
+   5,
+   22
+  ],
+  "Energy": [
+   0,
+   18
+  ],
+  "Industrials": [
+   0,
+   18
+  ],
+  "Consumer Discretionary": [
+   0,
+   10
+  ],
+  "Consumer Staples": [
+   5,
+   22
+  ],
+  "Utilities": [
+   5,
+   22
+  ],
+  "Materials": [
+   0,
+   18
+  ],
+  "Real Estate": [
+   0,
+   18
+  ],
+  "Communication Services": [
+   0,
+   18
+  ]
+ },
+ "triggers": [],
+ "why": [
+  "tripwire: Initial jobless claims, 4-wk avg is newly unusual (z -1.9 -> -2.0)"
+ ],
+ "key_risks": [
+  "Binary: CPI Dec 10; headline at 4.08 and rising; a hot print compounds rate stress.",
+  "Binary: FOMC Dec 8-9 hike vs hold (bill-minus-funds 33bp, 2026 dot 4.1 vs funds 3.89); a hike with a hawkish 2027 dot could push the 10y past 5.2.",
+  "CPI Dec 10 release",
+  "Congressional budget deadline on December 11 (NOTE:E16) regarding defense funding and potential government shutdown risks.",
+  "Credit spread widening (FRED:BAMLH0A0HYM2 at 3.48%, 86.5th percentile) combined with high equity volatility (31% 1-month realized volatility, CALC:risk_indicators) could spill over into wider financial market pullback risk.",
+  "Credit spread widening (HY at 86th percentile, rising from 2.63 to 3.48 over 3m) despite still-loose NFCI is a disconnect the recession_risk model may underweight since NFCI (a top driver at -0.7 weight) is pulling the probability down while actual credit markets are stressing - watch for this gap to close via either NFCI catching up (tightening) or spreads retracing.",
+  "Dec 11 shutdown deadline tied to the Iran amendment.",
+  "Escalation in the Strait of Hormuz following commercial tanker attacks (NOTE:E1) could trigger a broader oil shock, driving Brent crude significantly above $100/bbl (FRED:DCOILBRENTEU at 98.28).",
+  "FOMC Dec 8-9 decision",
+  "FOMC rate decision on December 8-9 (NOTE:A1) could lean hawkish if the Fed acknowledges core inflation persistence (FRED:PCEPILFE at 3.26%) and tight labor claims (FRED:IC4WSA at 194,000).",
+  "Geopolitical oil-shock tail risk (Hormuz tanker attacks, Iran OFAC designation, 93rd percentile Geopolitical Risk Index) is not a feature in either the recession_risk or pullback_risk models (oos_auc 0.874/0.677 built on financial-market features), so a real supply-loss event could surprise both models to the downside.",
+  "Hormuz escalation to actual supply loss (tanker mines, 150 IMO incidents) drives a Brent spike; de-escalation via the congressional Iran funding fight is the reverse.",
+  "Jobless claims at an unusual 2-standard-deviation low (194k) alongside flat/negative payrolls (-6k) is an internally inconsistent labor signal; a reversal (claims spiking) at the Dec 4 Employment Situation or subsequent releases would be a regime-changing data point.",
+  "Market pricing further Fed hikes (2yr-funds spread 0.97) directly contradicts the Fed's own dot plot (SEP_FEDTARMD_2026=4.1, implying cuts from 3.89 current... actually projecting roughly flat-to-up), creating two-way risk around the Dec 8-9 FOMC and Dec 10 CPI.",
+  "NATO spillover (Russian missiles hit Poland) or Russian refining losses tightening product markets.",
+  "Pullback risk above model: realized vol 96th pctile, HY widening, S&P below its 200-day.",
+  "Senate amendment tied to the Dec 11 government-funding deadline to block Pentagon funding for Iran operations is a binary political risk that could sharply de-escalate the Hormuz oil-risk premium if it passes, or escalate further if blocked/overridden.",
+  "potential oil supply loss from Hormuz escalation"
+ ],
+ "upcoming_events": [
+  {
+   "date": "2026-12-04",
+   "event": "Employment Situation (Nov)",
+   "exposed": [
+    "rates",
+    "Financials",
+    "Consumer Discretionary"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "event": "FOMC meeting (Dec 8-9)",
+   "exposed": [
+    "Financials",
+    "Real Estate",
+    "Technology",
+    "rates_10y factor"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "event": "FOMC Meeting and Interest Rate Decision",
+   "exposed": [
+    "Financials",
+    "Technology",
+    "Real Estate",
+    "rates_10y",
+    "dollar"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "event": "FOMC meeting",
+   "exposed": [
+    "all sectors via rates"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "event": "FOMC decision (Dec 8-9) with new dot plot",
+   "exposed": [
+    "rates",
+    "Technology",
+    "Real Estate",
+    "Financials",
+    "Utilities"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "event": "CPI release (Nov data)",
+   "exposed": [
+    "Technology",
+    "Consumer Discretionary",
+    "inflation_exp factor",
+    "rates_10y factor"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "event": "November CPI",
+   "exposed": [
+    "rates",
+    "inflation_exp",
+    "Consumer Discretionary"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "event": "BLS Consumer Price Index (November 2026 release)",
+   "exposed": [
+    "Consumer Staples",
+    "Consumer Discretionary",
+    "Technology",
+    "rates_10y",
+    "inflation_exp"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "event": "CPI release",
+   "exposed": [
+    "inflation-sensitive sectors"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "event": "Government funding deadline / Senate amendment on Iran operations funding",
+   "exposed": [
+    "Energy",
+    "oil factor",
+    "geopolitics theme"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "event": "Government funding deadline; Senate amendment to block Iran operations funding",
+   "exposed": [
+    "oil",
+    "Energy",
+    "Industrials"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "event": "Federal Stopgap Spending Bill Deadline / Iran Pentagon funding debate",
+   "exposed": [
+    "Industrials",
+    "Energy",
+    "credit"
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "event": "Producer Price Index (PPI)",
+   "exposed": [
+    "inflation_exp factor",
+    "Materials",
+    "Industrials"
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "event": "PPI",
+   "exposed": [
+    "inflation_exp",
+    "Materials"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "event": "Retail sales, industrial production, G.17",
+   "exposed": [
+    "Consumer Discretionary",
+    "Industrials",
+    "Materials"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "event": "Retail sales and industrial production",
+   "exposed": [
+    "Consumer Discretionary",
+    "Industrials"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "event": "Advance Monthly Sales for Retail and Food Services & Industrial Production",
+   "exposed": [
+    "Consumer Discretionary",
+    "Consumer Staples",
+    "Industrials"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "event": "Q3 GDP and Personal Income/Outlays release",
+   "exposed": [
+    "broad market",
+    "Technology",
+    "Financials"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "event": "GDP and Personal Income/Outlays (core PCE)",
+   "exposed": [
+    "rates",
+    "Consumer Staples",
+    "Consumer Discretionary"
+   ]
+  }
+ ]
+}

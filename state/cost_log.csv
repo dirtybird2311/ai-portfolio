@@ -7533,3 +7533,14 @@ watch_escalation,claude-sonnet-5-5,4748,585,0,0,0,False,False,0.01535,2026-12-04
 watch_escalation,claude-sonnet-5-5,2003,472,0,0,0,False,False,0.00873,2026-12-04,watch
 watch_news,claude-haiku-4-5-20251001,5324,1035,0,0,0,False,False,0.0105,2026-12-04,watch
 watch_escalation,claude-sonnet-5-5,4696,481,0,0,0,False,False,0.0142,2026-12-04,watch
+macro_extract,gemini-3.8-flash,13153,565,0,0,0,False,False,0.0,2026-12-04,macro
+macro_extract,gemini-3.8-flash,12539,805,0,0,0,False,False,0.0,2026-12-04,macro
+macro_extract,gemini-3.8-flash,13471,297,0,0,0,False,False,0.0,2026-12-04,macro
+macro_extract,gemini-3.8-flash,9987,549,0,0,0,False,False,0.0,2026-12-04,macro
+macro_extract,gemini-3.8-flash,8326,737,0,0,0,False,False,0.0,2026-12-04,macro
+macro_gather,claude-haiku-4-5-20251001,2574,3629,47461,0,5,False,False,0.13005,2026-12-04,macro
+macro_reason_3,gemini-3.8-flash,10899,8490,0,0,0,False,False,0.0,2026-12-04,macro
+macro_reason_4,xai:grok-4.3,9295,1330,0,0,0,False,False,0.01494,2026-12-04,macro
+macro_reason_1,claude-sonnet-5,782,11647,12113,0,0,True,False,0.07416,2026-12-04,macro
+macro_reason_2,claude-opus-5-5,784,11283,12113,0,0,True,False,0.14468,2026-12-04,macro
+macro_critic,claude-sonnet-5-5,12102,3895,11258,0,0,False,False,0.0913,2026-12-04,macro

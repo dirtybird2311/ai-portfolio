@@ -55,7 +55,7 @@ made,model,detail,status,result
 2026-10-02,gemini-3.8-flash,"{""type"": ""fred_threshold"", ""series"": ""DCOILWTICO"", ""comparison"": ""<="", ""value"": 94.0, ""check_after"": ""2026-10-30""}",miss,actual 96.13
 2026-10-02,gemini-3.8-flash,"{""type"": ""fred_threshold"", ""series"": ""BAMLH0A0HYM2"", ""comparison"": "">="", ""value"": 3.1, ""check_after"": ""2026-10-30""}",hit,actual 3.12
 2026-10-02,xai:grok-4.3,"{""type"": ""sector_vs_spy"", ""etf"": ""XLE"", ""direction"": ""underperform"", ""weeks"": 4}",miss,excess +13.27%
-2026-10-02,xai:grok-4.3,"{""type"": ""fred_threshold"", ""series"": ""UNRATE"", ""comparison"": "">="", ""value"": 4.3, ""check_after"": ""2026-11-30""}",pending,
+2026-10-02,xai:grok-4.3,"{""type"": ""fred_threshold"", ""series"": ""UNRATE"", ""comparison"": "">="", ""value"": 4.3, ""check_after"": ""2026-11-30""}",miss,actual 4.00
 2026-10-02,xai:grok-4.3,"{""type"": ""fred_threshold"", ""series"": ""BAMLH0A0HYM2"", ""comparison"": "">="", ""value"": 3.5, ""check_after"": ""2026-11-15""}",miss,actual 3.12
 2026-10-09,claude-sonnet-5,"{""type"": ""sector_vs_spy"", ""etf"": ""XLE"", ""direction"": ""underperform"", ""weeks"": 4}",miss,excess +0.24%
 2026-10-09,claude-sonnet-5,"{""type"": ""fred_threshold"", ""series"": ""DCOILBRENTEU"", ""comparison"": ""<="", ""value"": 118.0, ""check_after"": ""2026-11-06""}",miss,actual 129.95
@@ -78,7 +78,7 @@ made,model,detail,status,result
 2026-10-16,claude-opus-5-5,"{""type"": ""fred_threshold"", ""series"": ""IC4WSA"", ""comparison"": ""<="", ""value"": 235000, ""check_after"": ""2026-11-20""}",hit,actual 198000.00
 2026-10-16,claude-opus-5-5,"{""type"": ""fred_threshold"", ""series"": ""CPILFESL"", ""comparison"": ""<="", ""value"": 2.9, ""check_after"": ""2026-11-12""}",hit,actual 2.87
 2026-10-16,claude-opus-5-5,"{""type"": ""fred_threshold"", ""series"": ""DGS10"", ""comparison"": "">="", ""value"": 4.8, ""check_after"": ""2026-11-13""}",hit,actual 5.15
-2026-10-16,claude-opus-5-5,"{""type"": ""fred_threshold"", ""series"": ""UNRATE"", ""comparison"": ""<="", ""value"": 4.4, ""check_after"": ""2026-11-09""}",pending,
+2026-10-16,claude-opus-5-5,"{""type"": ""fred_threshold"", ""series"": ""UNRATE"", ""comparison"": ""<="", ""value"": 4.4, ""check_after"": ""2026-11-09""}",hit,actual 4.00
 2026-10-16,gemini-3.8-flash,"{""type"": ""sector_vs_spy"", ""etf"": ""XLE"", ""direction"": ""outperform"", ""weeks"": 4}",miss,excess -3.64%
 2026-10-16,gemini-3.8-flash,"{""type"": ""sector_vs_spy"", ""etf"": ""XLU"", ""direction"": ""underperform"", ""weeks"": 4}",miss,excess +5.50%
 2026-10-16,gemini-3.8-flash,"{""type"": ""fred_threshold"", ""series"": ""DGS10"", ""comparison"": "">="", ""value"": 5.0, ""check_after"": ""2026-11-13""}",hit,actual 5.15
@@ -92,14 +92,14 @@ made,model,detail,status,result
 2026-10-23,claude-sonnet-5,"{""type"": ""fred_threshold"", ""series"": ""BAMLH0A0HYM2"", ""comparison"": "">="", ""value"": 3.4, ""check_after"": ""2026-11-20""}",miss,actual 3.30
 2026-10-23,claude-opus-5-5,"{""type"": ""sector_vs_spy"", ""etf"": ""XLE"", ""direction"": ""outperform"", ""weeks"": 4}",miss,excess -3.49%
 2026-10-23,claude-opus-5-5,"{""type"": ""fred_threshold"", ""series"": ""CPIAUCSL"", ""comparison"": "">="", ""value"": 3.5, ""check_after"": ""2026-11-12""}",hit,actual 4.08
-2026-10-23,claude-opus-5-5,"{""type"": ""fred_threshold"", ""series"": ""UNRATE"", ""comparison"": ""<="", ""value"": 4.4, ""check_after"": ""2026-11-09""}",pending,
+2026-10-23,claude-opus-5-5,"{""type"": ""fred_threshold"", ""series"": ""UNRATE"", ""comparison"": ""<="", ""value"": 4.4, ""check_after"": ""2026-11-09""}",hit,actual 4.00
 2026-10-23,gemini-3.8-flash,"{""type"": ""sector_vs_spy"", ""etf"": ""XLE"", ""direction"": ""outperform"", ""weeks"": 4}",miss,excess -3.49%
 2026-10-23,gemini-3.8-flash,"{""type"": ""sector_vs_spy"", ""etf"": ""XLY"", ""direction"": ""underperform"", ""weeks"": 4}",miss,excess +8.67%
 2026-10-23,gemini-3.8-flash,"{""type"": ""fred_threshold"", ""series"": ""DCOILWTICO"", ""comparison"": "">="", ""value"": 100.0, ""check_after"": ""2026-11-20""}",hit,actual 105.25
 2026-10-23,gemini-3.8-flash,"{""type"": ""fred_threshold"", ""series"": ""DGS10"", ""comparison"": "">="", ""value"": 4.85, ""check_after"": ""2026-11-20""}",hit,actual 5.00
 2026-10-23,xai:grok-4.3,"{""type"": ""sector_vs_spy"", ""etf"": ""XLE"", ""direction"": ""outperform"", ""weeks"": 4}",miss,excess -3.49%
-2026-10-23,xai:grok-4.3,"{""type"": ""fred_threshold"", ""series"": ""DCOILWTICO"", ""comparison"": ""<="", ""value"": 100, ""check_after"": ""2026-12-04""}",pending,
-2026-10-23,xai:grok-4.3,"{""type"": ""sector_vs_spy"", ""etf"": ""XLP"", ""direction"": ""underperform"", ""weeks"": 6}",pending,
+2026-10-23,xai:grok-4.3,"{""type"": ""fred_threshold"", ""series"": ""DCOILWTICO"", ""comparison"": ""<="", ""value"": 100, ""check_after"": ""2026-12-04""}",miss,actual 105.25
+2026-10-23,xai:grok-4.3,"{""type"": ""sector_vs_spy"", ""etf"": ""XLP"", ""direction"": ""underperform"", ""weeks"": 6}",miss,excess +9.14%
 2026-11-13,claude-sonnet-5,"{""type"": ""sector_vs_spy"", ""etf"": ""XLE"", ""direction"": ""outperform"", ""weeks"": 4}",pending,
 2026-11-13,claude-sonnet-5,"{""type"": ""sector_vs_spy"", ""etf"": ""XLY"", ""direction"": ""underperform"", ""weeks"": 6}",pending,
 2026-11-13,claude-sonnet-5,"{""type"": ""sector_vs_spy"", ""etf"": ""VNQ"", ""direction"": ""underperform"", ""weeks"": 8}",pending,
@@ -144,3 +144,18 @@ made,model,detail,status,result
 2026-11-27,xai:grok-4.3,"{""type"": ""sector_vs_spy"", ""etf"": ""XLE"", ""direction"": ""outperform"", ""weeks"": 4}",pending,
 2026-11-27,xai:grok-4.3,"{""type"": ""fred_threshold"", ""series"": ""BAMLH0A0HYM2"", ""comparison"": "">="", ""value"": 4.0, ""check_after"": ""2026-12-31""}",pending,
 2026-11-27,xai:grok-4.3,"{""type"": ""fred_threshold"", ""series"": ""UNRATE"", ""comparison"": ""<="", ""value"": 4.0, ""check_after"": ""2027-01-31""}",pending,
+2026-12-04,claude-sonnet-5,"{""type"": ""sector_vs_spy"", ""etf"": ""XLE"", ""direction"": ""outperform"", ""weeks"": 4}",pending,
+2026-12-04,claude-sonnet-5,"{""type"": ""sector_vs_spy"", ""etf"": ""XLK"", ""direction"": ""underperform"", ""weeks"": 4}",pending,
+2026-12-04,claude-sonnet-5,"{""type"": ""fred_threshold"", ""series"": ""BAMLH0A0HYM2"", ""comparison"": "">="", ""value"": 3.6, ""check_after"": ""2027-01-29""}",pending,
+2026-12-04,claude-sonnet-5,"{""type"": ""fred_threshold"", ""series"": ""DGS10"", ""comparison"": "">="", ""value"": 5.2, ""check_after"": ""2027-01-01""}",pending,
+2026-12-04,claude-opus-5-5,"{""type"": ""sector_vs_spy"", ""etf"": ""XLE"", ""direction"": ""outperform"", ""weeks"": 4}",pending,
+2026-12-04,claude-opus-5-5,"{""type"": ""fred_threshold"", ""series"": ""IC4WSA"", ""comparison"": ""<="", ""value"": 215000, ""check_after"": ""2027-01-08""}",pending,
+2026-12-04,claude-opus-5-5,"{""type"": ""fred_threshold"", ""series"": ""BAMLH0A0HYM2"", ""comparison"": "">="", ""value"": 3.3, ""check_after"": ""2027-01-04""}",pending,
+2026-12-04,claude-opus-5-5,"{""type"": ""fred_threshold"", ""series"": ""DGS10"", ""comparison"": "">="", ""value"": 4.75, ""check_after"": ""2027-01-04""}",pending,
+2026-12-04,gemini-3.8-flash,"{""type"": ""sector_vs_spy"", ""etf"": ""XLE"", ""direction"": ""outperform"", ""weeks"": 4}",pending,
+2026-12-04,gemini-3.8-flash,"{""type"": ""sector_vs_spy"", ""etf"": ""XLK"", ""direction"": ""underperform"", ""weeks"": 4}",pending,
+2026-12-04,gemini-3.8-flash,"{""type"": ""fred_threshold"", ""series"": ""DGS10"", ""comparison"": "">="", ""value"": 5.0, ""check_after"": ""2026-12-31""}",pending,
+2026-12-04,gemini-3.8-flash,"{""type"": ""fred_threshold"", ""series"": ""CPIAUCSL"", ""comparison"": "">="", ""value"": 3.8, ""check_after"": ""2026-12-15""}",pending,
+2026-12-04,xai:grok-4.3,"{""type"": ""sector_vs_spy"", ""etf"": ""XLE"", ""direction"": ""outperform"", ""weeks"": 4}",pending,
+2026-12-04,xai:grok-4.3,"{""type"": ""fred_threshold"", ""series"": ""IC4WSA"", ""comparison"": ""<="", ""value"": 200000, ""check_after"": ""2027-01-15""}",pending,
+2026-12-04,xai:grok-4.3,"{""type"": ""fred_threshold"", ""series"": ""UNRATE"", ""comparison"": ""<="", ""value"": 4.1, ""check_after"": ""2027-01-15""}",pending,

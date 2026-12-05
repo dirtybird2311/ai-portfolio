@@ -1,5 +1,5 @@
 {
- "date": "2026-11-27",
+ "date": "2026-12-04",
  "facts": {
   "SEP_FEDTARMD_2026": 4.1,
   "SEP_FEDTARMD_2027": 4.1,
@@ -20,7 +20,7 @@
   "SEP_GDPC1MD_2028": 2.2,
   "SEP_GDPC1MD_2029": 2.1
  },
- "dff": 3.88,
+ "dff": 3.89,
  "fred": {
   "PCEPILFE": {
    "latest": 3.26,
@@ -35,84 +35,84 @@
    "z": -0.89
   },
   "CES0500000003": {
-   "latest": 3.12,
-   "z": -1.68
+   "latest": 2.97,
+   "z": -1.83
   },
   "UNRATE": {
-   "latest": 4.1,
-   "z": 0.44
+   "latest": 4.0,
+   "z": 0.15
   },
   "PAYEMS": {
-   "latest": 165.0,
-   "z": -0.12
+   "latest": -6.0,
+   "z": -0.94
   },
   "IC4WSA": {
-   "latest": 196000.0,
-   "z": -1.88
+   "latest": 194000.0,
+   "z": -2.03
   },
   "DFF": {
-   "latest": 3.88,
-   "z": 0.02
+   "latest": 3.89,
+   "z": -0.02
   },
   "DGS2": {
-   "latest": 4.61,
-   "z": 0.74
+   "latest": 4.86,
+   "z": 1.01
   },
   "DGS10": {
-   "latest": 4.85,
-   "z": 1.14
+   "latest": 5.08,
+   "z": 1.43
   },
   "T10Y2Y": {
-   "latest": 0.25,
-   "z": 0.41
+   "latest": 0.22,
+   "z": 0.39
   },
   "BAMLH0A0HYM2": {
-   "latest": 3.77,
-   "z": 2.01
+   "latest": 3.48,
+   "z": 1.28
   },
   "NFCI": {
-   "latest": -0.44,
-   "z": -0.43
+   "latest": -0.41,
+   "z": -0.11
   },
   "DCOILWTICO": {
-   "latest": 82.24,
-   "z": 0.18
+   "latest": 86.72,
+   "z": 0.49
   },
   "DCOILBRENTEU": {
-   "latest": 91.8,
-   "z": 0.38
+   "latest": 98.28,
+   "z": 0.74
   },
   "DTWEXBGS": {
-   "latest": 123.6,
-   "z": 0.73
+   "latest": 123.99,
+   "z": 0.85
   },
   "MORTGAGE30US": {
    "latest": 7.21,
-   "z": 0.92
+   "z": 0.93
   },
   "PERMIT": {
    "latest": 1297.0,
    "z": -1.53
   },
   "TOTLL": {
-   "latest": 7.5,
-   "z": 0.53
+   "latest": 7.66,
+   "z": 0.58
   },
   "DHHNGSP": {
-   "latest": 3.3,
-   "z": -0.17
+   "latest": 3.14,
+   "z": -0.25
   },
   "PCOPPUSDM": {
-   "latest": 14473.06,
-   "z": 2.7
+   "latest": 14507.97,
+   "z": 2.52
   },
   "GASREGW": {
-   "latest": 3.64,
-   "z": 0.23
+   "latest": 3.5,
+   "z": -0.06
   },
   "PFOODINDEXM": {
-   "latest": 137.11,
-   "z": 0.16
+   "latest": 138.71,
+   "z": 0.32
   },
   "IR": {
    "latest": 9.23,
@@ -131,16 +131,16 @@
    "z": 1.87
   },
   "T10YIE": {
-   "latest": 2.15,
-   "z": -1.36
+   "latest": 2.11,
+   "z": -1.57
   },
   "A191RL1Q225SBEA": {
    "latest": 4.3,
    "z": 0.96
   },
   "GDPNOW": {
-   "latest": 2.9,
-   "z": 0.25
+   "latest": 3.1,
+   "z": 0.35
   },
   "INDPRO": {
    "latest": 1.66,
@@ -151,48 +151,48 @@
    "z": -1.63
   },
   "VIXCLS": {
-   "latest": 26.8,
-   "z": 1.55
+   "latest": 18.46,
+   "z": -0.05
   },
   "OVXCLS": {
-   "latest": 48.04,
-   "z": 0.38
+   "latest": 41.76,
+   "z": -0.05
   },
   "EPUTRADE": {
-   "latest": 1400.77,
-   "z": 0.17
+   "latest": 1273.75,
+   "z": 0.09
   },
   "USEPUINDXD": {
-   "latest": 108.2,
-   "z": -0.78
+   "latest": 162.43,
+   "z": -0.38
   },
   "SAHMREALTIME": {
-   "latest": 0.0,
-   "z": -0.7
+   "latest": -0.03,
+   "z": -0.89
   },
   "ECIWAG": {
    "latest": 3.12,
    "z": -1.49
   },
   "JTSJOL": {
-   "latest": 7523.0,
-   "z": -0.7
+   "latest": 7739.0,
+   "z": -0.55
   },
   "JTSQUR": {
    "latest": 2.1,
-   "z": -0.55
+   "z": -0.53
   },
   "DTB3": {
-   "latest": 4.16,
-   "z": 0.2
+   "latest": 4.22,
+   "z": 0.21
   },
   "DRTSCILM": {
    "latest": 1.7,
    "z": -0.68
   },
   "PALLFNFINDEXM": {
-   "latest": 222.43,
-   "z": 1.67
+   "latest": 224.91,
+   "z": 1.69
   },
   "BOPGSTB": {
    "latest": -105047.0,

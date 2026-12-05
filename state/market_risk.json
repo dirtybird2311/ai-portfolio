@@ -1,25 +1,25 @@
 {
- "date": "2026-11-27",
- "spx_as_of": "2026-11-27",
+ "date": "2026-12-04",
+ "spx_as_of": "2026-12-04",
  "recession_12m": {
-  "probability": 0.243,
+  "probability": 0.212,
   "base_rate": 0.229,
   "as_of": "2026-11-30",
   "drivers": [
    {
-    "input": "10-yr minus 3-month Treasury spread (pts)",
-    "value": 0.677,
-    "push": 0.83
+    "input": "Chicago Fed financial conditions (above 0 = tighter than average)",
+    "value": -0.427,
+    "push": -0.71
    },
    {
-    "input": "Chicago Fed financial conditions (above 0 = tighter than average)",
-    "value": -0.45,
-    "push": -0.74
+    "input": "10-yr minus 3-month Treasury spread (pts)",
+    "value": 0.85,
+    "push": 0.66
    },
    {
     "input": "S&P 500, 6-month return (%)",
-    "value": -3.728,
-    "push": 0.61
+    "value": -3.105,
+    "push": 0.57
    },
    {
     "input": "Sahm rule, real time (0.5+ has marked every recession start)",
@@ -28,15 +28,15 @@
    },
    {
     "input": "Jobless claims, 6-month change (%)",
-    "value": -6.585,
+    "value": -8.318,
     "push": 0.01
    }
   ],
-  "samples": 658,
+  "samples": 659,
   "trained_from": "1971-01-31",
   "out_of_sample": {
    "auc": 0.874,
-   "months": 430,
+   "months": 431,
    "from": "1990-01",
    "brier_skill_%": 13.0
   },
@@ -47,87 +47,87 @@
    ],
    [
     "2024-01-31",
-    0.522
+    0.521
    ],
    [
     "2024-02-29",
-    0.347
+    0.346
    ],
    [
     "2024-03-31",
-    0.204
+    0.202
    ],
    [
     "2024-04-30",
-    0.186
+    0.184
    ],
    [
     "2024-05-31",
-    0.257
+    0.255
    ],
    [
     "2024-06-30",
-    0.31
+    0.307
    ],
    [
     "2024-07-31",
-    0.332
+    0.33
    ],
    [
     "2024-08-31",
-    0.439
+    0.436
    ],
    [
     "2024-09-30",
-    0.402
+    0.399
    ],
    [
     "2024-10-31",
-    0.217
+    0.215
    ],
    [
     "2024-11-30",
-    0.15
+    0.148
    ],
    [
     "2024-12-31",
-    0.19
+    0.188
    ],
    [
     "2025-01-31",
-    0.131
+    0.13
    ],
    [
     "2025-02-28",
-    0.195
+    0.193
    ],
    [
     "2025-03-31",
-    0.355
+    0.354
    ],
    [
     "2025-04-30",
-    0.372
+    0.37
    ],
    [
     "2025-05-31",
-    0.324
+    0.323
    ],
    [
     "2025-06-30",
-    0.207
+    0.205
    ],
    [
     "2025-07-31",
-    0.208
+    0.206
    ],
    [
     "2025-08-31",
-    0.164
+    0.163
    ],
    [
     "2025-09-30",
-    0.078
+    0.077
    ],
    [
     "2025-10-31",
@@ -135,35 +135,35 @@
    ],
    [
     "2025-11-30",
-    0.092
+    0.091
    ],
    [
     "2025-12-31",
-    0.107
+    0.106
    ],
    [
     "2026-01-31",
-    0.098
+    0.097
    ],
    [
     "2026-02-28",
-    0.136
+    0.135
    ],
    [
     "2026-03-31",
-    0.23
+    0.229
    ],
    [
     "2026-04-30",
-    0.134
+    0.133
    ],
    [
     "2026-05-31",
-    0.078
+    0.077
    ],
    [
     "2026-06-30",
-    0.089
+    0.088
    ],
    [
     "2026-07-31",
@@ -175,295 +175,295 @@
    ],
    [
     "2026-09-30",
-    0.041
+    0.04
    ],
    [
     "2026-10-31",
-    0.098
+    0.097
    ],
    [
     "2026-11-30",
-    0.243
+    0.212
    ]
   ],
   "benchmarks": {
-   "ny_fed_style_yield_curve_model": 0.168,
-   "chauvet_piger_in_recession_now": 0.004,
-   "chauvet_piger_as_of": "2026-09-01"
+   "ny_fed_style_yield_curve_model": 0.161,
+   "chauvet_piger_in_recession_now": 0.012,
+   "chauvet_piger_as_of": "2026-10-01"
   }
  },
  "pullback_10pct_3m": {
-  "probability": 0.149,
-  "base_rate": 0.132,
-  "as_of": "2026-11-27",
+  "probability": 0.143,
+  "base_rate": 0.134,
+  "as_of": "2026-12-04",
   "drivers": [
    {
     "input": "S&P 500 1-month realized volatility (log)",
-    "value": -1.152,
-    "push": 0.25
+    "value": -1.169,
+    "push": 0.23
    },
    {
     "input": "S&P 500 vs its 200-day average (%)",
-    "value": -0.772,
+    "value": -0.953,
     "push": 0.17
    },
    {
     "input": "Baa corporate bond spread over 10-yr Treasury (pts)",
-    "value": 1.61,
+    "value": 1.52,
     "push": -0.11
    },
    {
     "input": "Baa spread, 3-month change (pts)",
-    "value": 0.07,
-    "push": 0.05
+    "value": -0.04,
+    "push": -0.03
    },
    {
     "input": "Chicago Fed financial conditions",
-    "value": -0.444,
-    "push": -0.04
+    "value": -0.407,
+    "push": -0.02
    }
   ],
-  "samples": 484,
+  "samples": 485,
   "trained_from": "1986-04-30",
   "out_of_sample": {
-   "auc": 0.68,
-   "months": 319,
+   "auc": 0.677,
+   "months": 320,
    "from": "2000-01",
-   "brier_skill_%": -1.8
+   "brier_skill_%": -2.1
   },
   "history": [
    [
-    "2023-12-29",
-    0.067
-   ],
-   [
     "2024-01-31",
-    0.066
+    0.069
    ],
    [
     "2024-02-29",
-    0.063
+    0.065
    ],
    [
     "2024-03-28",
-    0.057
-   ],
-   [
-    "2024-04-30",
-    0.078
-   ],
-   [
-    "2024-05-31",
-    0.064
-   ],
-   [
-    "2024-06-28",
-    0.064
-   ],
-   [
-    "2024-07-31",
-    0.098
-   ],
-   [
-    "2024-08-30",
-    0.104
-   ],
-   [
-    "2024-09-30",
-    0.085
-   ],
-   [
-    "2024-10-31",
-    0.066
-   ],
-   [
-    "2024-11-29",
-    0.063
-   ],
-   [
-    "2024-12-31",
-    0.076
-   ],
-   [
-    "2025-01-31",
-    0.081
-   ],
-   [
-    "2025-02-28",
-    0.104
-   ],
-   [
-    "2025-03-31",
-    0.176
-   ],
-   [
-    "2025-04-30",
-    0.247
-   ],
-   [
-    "2025-05-30",
-    0.134
-   ],
-   [
-    "2025-06-30",
-    0.083
-   ],
-   [
-    "2025-07-31",
-    0.057
-   ],
-   [
-    "2025-08-29",
-    0.079
-   ],
-   [
-    "2025-09-30",
-    0.06
-   ],
-   [
-    "2025-10-31",
-    0.072
-   ],
-   [
-    "2025-11-28",
-    0.078
-   ],
-   [
-    "2025-12-31",
-    0.073
-   ],
-   [
-    "2026-01-30",
-    0.077
-   ],
-   [
-    "2026-02-27",
-    0.095
-   ],
-   [
-    "2026-03-31",
-    0.134
-   ],
-   [
-    "2026-04-30",
-    0.087
-   ],
-   [
-    "2026-05-29",
     0.059
    ],
    [
-    "2026-06-30",
-    0.073
+    "2024-04-30",
+    0.081
    ],
    [
-    "2026-07-31",
-    0.08
+    "2024-05-31",
+    0.067
    ],
    [
-    "2026-08-31",
-    0.079
+    "2024-06-28",
+    0.067
    ],
    [
-    "2026-09-30",
-    0.078
+    "2024-07-31",
+    0.101
    ],
    [
-    "2026-10-30",
+    "2024-08-30",
+    0.108
+   ],
+   [
+    "2024-09-30",
     0.088
    ],
    [
-    "2026-11-27",
-    0.149
+    "2024-10-31",
+    0.068
+   ],
+   [
+    "2024-11-29",
+    0.066
+   ],
+   [
+    "2024-12-31",
+    0.079
+   ],
+   [
+    "2025-01-31",
+    0.084
+   ],
+   [
+    "2025-02-28",
+    0.108
+   ],
+   [
+    "2025-03-31",
+    0.18
+   ],
+   [
+    "2025-04-30",
+    0.249
+   ],
+   [
+    "2025-05-30",
+    0.138
+   ],
+   [
+    "2025-06-30",
+    0.086
+   ],
+   [
+    "2025-07-31",
+    0.06
+   ],
+   [
+    "2025-08-29",
+    0.081
+   ],
+   [
+    "2025-09-30",
+    0.063
+   ],
+   [
+    "2025-10-31",
+    0.074
+   ],
+   [
+    "2025-11-28",
+    0.081
+   ],
+   [
+    "2025-12-31",
+    0.076
+   ],
+   [
+    "2026-01-30",
+    0.08
+   ],
+   [
+    "2026-02-27",
+    0.098
+   ],
+   [
+    "2026-03-31",
+    0.137
+   ],
+   [
+    "2026-04-30",
+    0.091
+   ],
+   [
+    "2026-05-29",
+    0.061
+   ],
+   [
+    "2026-06-30",
+    0.075
+   ],
+   [
+    "2026-07-31",
+    0.083
+   ],
+   [
+    "2026-08-31",
+    0.082
+   ],
+   [
+    "2026-09-30",
+    0.081
+   ],
+   [
+    "2026-10-30",
+    0.092
+   ],
+   [
+    "2026-11-30",
+    0.144
+   ],
+   [
+    "2026-12-04",
+    0.143
    ]
   ],
   "inputs_tested": {
    "Geopolitical Risk Index, 30-day average (log)": {
     "kept": false,
-    "auc_without": 0.68,
-    "auc_with": 0.676
+    "auc_without": 0.677,
+    "auc_with": 0.673
    },
    "Economic policy uncertainty, 30-day average (log)": {
     "kept": false,
-    "auc_without": 0.68,
-    "auc_with": 0.67
+    "auc_without": 0.677,
+    "auc_with": 0.663
    }
   }
  },
  "indicators": [
   {
    "name": "Yield curve (10y - 3m)",
-   "value": 0.68,
-   "as_of": "2026-11-27",
+   "value": 0.72,
+   "as_of": "2026-12-04",
    "reading": "positive; inverted 0 of the last 24 months"
   },
   {
    "name": "Sahm rule (real time)",
-   "value": 0.0,
-   "as_of": "2026-10-01",
+   "value": -0.03,
+   "as_of": "2026-11-01",
    "reading": "calm"
   },
   {
    "name": "High-yield credit spread",
-   "value": 3.77,
-   "as_of": "2026-11-26",
-   "change_3m": 1.14,
-   "reading": "96th percentile since 2023; widening fast"
+   "value": 3.48,
+   "as_of": "2026-12-03",
+   "change_3m": 0.8,
+   "reading": "90th percentile since 2023; widening"
   },
   {
    "name": "Chicago Fed financial conditions (NFCI)",
-   "value": -0.44,
-   "as_of": "2026-11-20",
+   "value": -0.41,
+   "as_of": "2026-11-27",
    "reading": "looser than average"
   },
   {
    "name": "S&P 500 vs 200-day average",
-   "value": "-0.8%",
-   "as_of": "2026-11-27",
+   "value": "-1.0%",
+   "as_of": "2026-12-04",
    "reading": "below (downtrend)"
   },
   {
    "name": "S&P 500 1-month volatility",
-   "value": "32%",
-   "as_of": "2026-11-27",
+   "value": "31%",
+   "as_of": "2026-12-04",
    "reading": "96th percentile since 1970 (stressed)"
   },
   {
    "name": "Geopolitical Risk Index (30-day avg)",
-   "value": 143.6,
-   "as_of": "2026-11-23",
-   "reading": "89th percentile since 1985 (elevated)"
+   "value": 158.3,
+   "as_of": "2026-12-01",
+   "reading": "93th percentile since 1985 (elevated)"
   },
   {
    "name": "Economic policy uncertainty (30-day avg)",
-   "value": 284.2,
-   "as_of": "2026-11-26",
-   "reading": "95th percentile since 1985 (elevated)"
+   "value": 492.6,
+   "as_of": "2026-12-03",
+   "reading": "99th percentile since 1985 (elevated)"
   },
   {
    "name": "Trade policy uncertainty (monthly)",
-   "value": 1400.8,
-   "as_of": "2026-09-01",
-   "reading": "96th percentile since 1985 (elevated)"
+   "value": 1273.8,
+   "as_of": "2026-10-01",
+   "reading": "95th percentile since 1985 (elevated)"
   },
   {
    "name": "Oil volatility (OVX)",
-   "value": 48.0,
-   "as_of": "2026-11-25",
-   "reading": "82th percentile since 2007 (elevated)"
+   "value": 41.8,
+   "as_of": "2026-12-03",
+   "reading": "68th percentile since 2007"
   },
   {
    "name": "Oil futures curve (front vs ~6 months out)",
-   "value": "+7.4%",
-   "as_of": "2026-11-27",
+   "value": "+9.0%",
+   "as_of": "2026-12-04",
    "reading": "steep backwardation: oil is scarce NOW (real supply squeeze)"
   },
   {
    "name": "Jobless claims, 6-month change",
-   "value": "-7%",
-   "as_of": "2026-11-21",
+   "value": "-8%",
+   "as_of": "2026-11-28",
    "reading": "stable"
   }
  ],
- "summary": "Recession within 12 months: 24% (normal; typical 23%). S&P 500 10%+ pullback within 3 months: 15% (normal; typical 13%)."
+ "summary": "Recession within 12 months: 21% (normal; typical 23%). S&P 500 10%+ pullback within 3 months: 14% (normal; typical 13%)."
 }
