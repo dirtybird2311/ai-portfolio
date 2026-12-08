@@ -7544,3 +7544,6 @@ macro_reason_4,xai:grok-4.3,9295,1330,0,0,0,False,False,0.01494,2026-12-04,macro
 macro_reason_1,claude-sonnet-5,782,11647,12113,0,0,True,False,0.07416,2026-12-04,macro
 macro_reason_2,claude-opus-5-5,784,11283,12113,0,0,True,False,0.14468,2026-12-04,macro
 macro_critic,claude-sonnet-5-5,12102,3895,11258,0,0,False,False,0.0913,2026-12-04,macro
+watch_news,claude-haiku-4-5-20251001,3526,944,0,0,0,False,False,0.00825,2026-12-08,watch
+watch_news,gemma-4-31b-it,3204,2044,0,0,0,False,False,0.0,2026-12-08,watch
+watch_escalation,claude-sonnet-5-5,4885,483,0,0,0,False,False,0.0146,2026-12-08,watch

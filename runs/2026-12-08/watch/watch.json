@@ -1,0 +1,65 @@
+{
+ "date": "2026-12-08",
+ "price_flags": {
+  "SNDK": {
+   "move": -11.35,
+   "flags": [
+    "down -11.4% today (-1.3x its usual daily move)"
+   ]
+  }
+ },
+ "triggers": [],
+ "news_screen": {
+  "ADM": {
+   "status": "ok",
+   "why": "Headlines about Nvidia, REX, and dividend stocks are not directly related to ADM's guidance or credit spread assumptions. No signal of an FY2026 adjusted EPS guidance cut below $5.50."
+  },
+  "ALL": {
+   "status": "watch",
+   "why": "The cyberattack/tech outage disclosure and mention of rising claims costs are operationally relevant but do not directly signal catastrophe losses exceeding $2.5B in a single quarter. Multiple analyst upgrades (Cantor Fitzgerald, Rambus mention) support the thesis. Monitor for catastrophe loss developments, but current headlines are not decisive."
+  },
+  "APA": {
+   "status": "ok",
+   "why": "Headline about APA's gas trading business and cash flow is positive and supports the thesis. No signal that oil is falling below $55/bbl. The article reinforces strong cash flow and improving outlook aligned with the reflationary thesis."
+  },
+  "DLTR": {
+   "status": "ok",
+   "why": "Headlines discuss dollar store strength, strong consumables sales, online grocery growth, and freight cost pressures. No indication of Q3 EPS guidance being cut below $0.80. Freight costs may be a headwind but do not trigger the exit condition."
+  },
+  "DXCM": {
+   "status": "ok",
+   "why": "Broad S&P 500 market mover headlines do not contain material DXCM-specific news. No disclosure of operating margin guidance cuts or refinancing difficulty. No signal of exit condition breach."
+  },
+  "HALO": {
+   "status": "watch",
+   "why": "The AbbVie collaboration and license agreement for ENHANZE subcutaneous formulations is a positive development for the thesis, suggesting strong partnership momentum and technology validation. However, the headline is truncated and lacks detail on financial implications. This supports the raised guidance thesis but requires monitoring for revenue impact materialization."
+  },
+  "PGNY": {
+   "status": "ok",
+   "why": "Headline about hitting 52-week high is bullish sentiment and consistent with the repurchase and EPS growth thesis. No indication that analyst consensus EPS estimate for the current fiscal year has fallen below $2.10."
+  },
+  "REGN": {
+   "status": "ok",
+   "why": "Headlines about Sanofi R&D reshaping and Alvotech biosimilar approvals are industry-relevant but do not directly signal an FDA complete response letter for EYLEA HD pre-filled syringe. No direct threat to the regulatory decision thesis."
+  },
+  "RS": {
+   "status": "ok",
+   "why": "BHP's Vicuna copper-gold project commitment and LyondellBasell refinery sale are positive for the metals and industrial sector but do not constitute a year-over-year decline in Metals Service Centers revenue. No signal of exit condition; commodity and infrastructure developments support sector strength."
+  },
+  "SNDK": {
+   "status": "possible_break",
+   "why": "Multiple headlines signal severe headwinds: Bernstein memory price warning, fears of pricing peaks, analyst downgrades on Micron citing memory price decline risks, and direct warnings that SNDK's growth was price-driven rather than volume-driven. The sharp 11.35% single-day plunge and widespread analyst concerns about memory/storage price declines over the next 6-12 months plausibly signal risk to Q2 FY2027 revenue guidance of $12.2B, potentially triggering the exit condition."
+  },
+  "STBA": {
+   "status": "ok",
+   "why": "Headline placing STBA as a 2027 top stock bet in banking supports the thesis of deposit-funded margin expansion and improving estimates. No indication of sequential net interest margin decline of 10+ basis points in the next quarterly filing."
+  }
+ },
+ "reviews": {
+  "SNDK": {
+   "verdict": "at_risk",
+   "action": "review",
+   "why": "No guidance cut has been reported, so the exit condition (Q2 FY2027 revenue guidance below $12.2B) has not occurred; the 11% drop stems from Bernstein's memory-price-peak warning and a weak Nasdaq. However, fears of falling memory prices undermine the upward-estimate-revision leg of the thesis, which was already described as a narrow edge, so the position merits review."
+  }
+ }
+}
