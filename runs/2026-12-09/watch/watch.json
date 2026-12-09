@@ -1,0 +1,58 @@
+{
+ "date": "2026-12-09",
+ "price_flags": {},
+ "triggers": [],
+ "news_screen": {
+  "ADM": {
+   "status": "watch",
+   "why": "Barclays lowered price target from $90 to $80 and maintained Equal-Weight, suggesting reduced near-term upside. However, this is an analyst opinion adjustment rather than company guidance cut. The exit condition requires FY2026 adjusted EPS guidance lower bound to fall below $5.50, which has not been announced. Warrants monitoring but does not trigger the exit."
+  },
+  "ALL": {
+   "status": "watch",
+   "why": "Article mentions 'storm losses that nearly tripled' and another notes reserve-fueled rally won't last, with reported 90% combined ratio deteriorating ex-reserves. These suggest underwriting income challenges, but no disclosure of catastrophe losses exceeding $2.5B in a single quarter has been confirmed. Requires close monitoring for quarterly cat loss disclosure."
+  },
+  "APA": {
+   "status": "ok",
+   "why": "Multiple positive analyst calls (Strong Buy ratings, momentum and income stock lists) reinforce the bullish thesis. No headline indicates WTI has fallen below $55/bbl, so the reflationary oil tailwind assumption remains intact. Headlines are supportive of the thesis."
+  },
+  "DLTR": {
+   "status": "ok",
+   "why": "Headlines discuss pricing strategy caution and sector comparison but contain no Q3 EPS guidance cut below $0.80. The article about tariff reinvestment and price hike hesitancy is consistent with the thesis that management is managing through near-term headwinds without cutting guidance materially."
+  },
+  "DXCM": {
+   "status": "ok",
+   "why": "Announced expanded Asia Pacific product launches showing growth momentum. While one headline notes underperformance vs. healthcare stocks, no disclosure of operating margin guidance cut below 20% or refinancing difficulty tied to October 2026 maturity has been announced. Headlines are constructive on the growth thesis."
+  },
+  "EVRG": {
+   "status": "watch",
+   "why": "Article mentions data center commitments supporting power demand growth, which is positive for the thesis. However, no MPSC rate case order has been disclosed yet. The pending regulatory decision remains a key catalyst, and the lack of news on the outcome keeps this in watch status rather than confirming exit or thesis."
+  },
+  "HALO": {
+   "status": "ok",
+   "why": "ENHANZE licensing deal with AbbVie announced, representing positive partnership development aligned with the thesis. No FY2026 revenue guidance cut below $1.860B has been disclosed. This headline is constructive for the raised guidance narrative."
+  },
+  "REGN": {
+   "status": "ok",
+   "why": "Eupraxia headline concerns EP-104GI in eosinophilic esophagitis (not Regeneron). No FDA complete response letter for EYLEA HD pre-filled syringe has been disclosed. The headline is irrelevant to REGN's specific exit condition."
+  },
+  "RS": {
+   "status": "watch",
+   "why": "Articles discuss steel industry dividend and capex confidence (KOP buyback, Nucor dividend streak) but do not directly address RS's Q3 earnings or Metals Service Centers revenue trends. RS's earnings remain scheduled; the actual October 21 report (now in the past relative to the Dec 8 date) outcome is not disclosed in these headlines."
+  },
+  "SNDK": {
+   "status": "possible_break",
+   "why": "Multiple headlines signal severe stress: stock dropped 11.35% with Bernstein warning NAND prices peak within six months; five executives sold stock at 11% higher prices; stock fell 15% over two days from $102.46 to $87.42. While no Q2 FY2027 revenue guidance cut below $12.2B has been formally announced, the analyst warning on NAND price deterioration and insider selling suggest deteriorating fundamentals that plausibly foreshadow guidance cuts. This warrants treating as possible exit signal."
+  },
+  "STBA": {
+   "status": "ok",
+   "why": "No headline discloses next quarterly filing results or net interest margin data. The Zacks Bull/Bear mention is generic sector commentary. No NIM decline of 10+ basis points sequentially has been reported, so the exit condition remains unmet."
+  }
+ },
+ "reviews": {
+  "SNDK": {
+   "verdict": "at_risk",
+   "action": "review",
+   "why": "No Q2 FY2027 guidance cut below $12.2B has been announced, so the exit condition has not occurred; the 15% two-day drop stems from a Bernstein NAND-peak call and executive selling, which are opinions and signals rather than company actions. However, the peak-pricing warning threatens the upward-revision basis of the thesis, so the position needs review and close monitoring for estimate cuts or guidance changes."
+  }
+ }
+}
