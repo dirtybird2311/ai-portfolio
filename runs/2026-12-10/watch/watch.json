@@ -1,0 +1,52 @@
+{
+ "date": "2026-12-10",
+ "price_flags": {},
+ "triggers": [],
+ "news_screen": {
+  "ADM": {
+   "status": "watch",
+   "why": "The SEC enforcement case headline is relevant to investor communications and financial reporting alignment but does not directly signal an EPS guidance cut below $5.50. The precision fermentation innovation is positive for the thesis. Monitoring SEC case details warranted but no immediate exit trigger met."
+  },
+  "ALL": {
+   "status": "ok",
+   "why": "Headlines confirm strong profitability and analyst optimism, supporting the thesis of improving underwriting income. No evidence of catastrophe losses exceeding $2.5B in a single quarter. Analyst sentiment remains positive."
+  },
+  "APA": {
+   "status": "watch",
+   "why": "No direct oil price data in headlines, but industry outlooks and peer commentary on dividends and cash returns are relevant to reflationary positioning. Headlines do not indicate WTI below $55/bbl. Continue monitoring oil price movements over the next 4 weeks."
+  },
+  "DLTR": {
+   "status": "ok",
+   "why": "Article on consumables strength and multi-price strategy supports the thesis that tariff headwinds are offset by fundamentals and buyback authorization. No guidance cut below $0.80 signaled. Positive commentary on traffic and sales growth."
+  },
+  "EVRG": {
+   "status": "ok",
+   "why": "No headline directly addresses the pending MPSC rate case decision or authorization below the company's request. The fund performance commentary is not specific to Evergy's rate case outcome. Exit condition not triggered."
+  },
+  "HALO": {
+   "status": "ok",
+   "why": "No headline on HALO specifically. The AbbVie speculation regarding VKTX is unrelated to HALO's FY2026 revenue guidance. No signal of a revenue guidance cut below $1.860B."
+  },
+  "LPG": {
+   "status": "watch",
+   "why": "Shipping sector webinar reminders and dividend safety discussion are relevant to LPG freight market conditions and investor sentiment, but do not contain specific quarterly revenue data. Q2 FY2027 earnings have not yet been released. Continued monitoring of VLGC rates warranted."
+  },
+  "PBF": {
+   "status": "ok",
+   "why": "No headline indicates WTI crude oil falling below $70/bbl. The Delek headline on balance sheet and cash flow is tangentially related to refining sector dynamics but does not undermine the macro reflationary thesis or signal an oil price collapse."
+  },
+  "REGN": {
+   "status": "watch",
+   "why": "Sanofi's pipeline cuts and the Dupixent profit-share change are relevant to Regeneron's near-term earnings trajectory and partnership value. The Sanofi overhaul could affect collaboration dynamics. However, no FDA complete response letter for EYLEA HD pre-filled syringe has been announced. Monitor for regulatory updates."
+  },
+  "RS": {
+   "status": "ok",
+   "why": "Rio Tinto and DuPont headlines discuss sector-related trends (commodities, industrial products) but do not specifically address Reliance Steel's Q3 earnings or Metals Service Centers revenue decline. The October 21 earnings test has likely already occurred; headlines do not report a YoY revenue decline."
+  },
+  "SNDK": {
+   "status": "watch",
+   "why": "Multiple positive headlines on Sandisk's valuation, data center exposure, AI memory demand, and analyst upgrades support the thesis. However, Bernstein's December 7 downgrade citing peak memory prices and Micron downgrade warrant caution. No Q2 FY2027 guidance cut below $12.2B announced, but memory cycle risk is elevated. Monitor for guidance updates."
+  }
+ },
+ "reviews": {}
+}
