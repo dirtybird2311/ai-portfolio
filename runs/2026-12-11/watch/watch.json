@@ -1,0 +1,82 @@
+{
+ "date": "2026-12-11",
+ "price_flags": {
+  "EVRG": {
+   "move": -2.22,
+   "flags": [
+    "down -2.2% today (-3.0x its usual daily move)"
+   ]
+  },
+  "SNDK": {
+   "move": -8.55,
+   "flags": [
+    "down -8.6% today (-1.0x its usual daily move)"
+   ]
+  },
+  "PBF": {
+   "move": 0.0,
+   "flags": [
+    "-29% below cost"
+   ]
+  }
+ },
+ "triggers": [],
+ "news_screen": {
+  "ADM": {
+   "status": "ok",
+   "why": "Headlines discuss tariff benefits, mixed stock performance, Broadwing Energy project approval (positive), and alternative proteins technology\u2014none signals cuts to FY2026 adjusted EPS guidance below $5.50. The Broadwing project actually supports thesis by improving cash conversion."
+  },
+  "ALL": {
+   "status": "watch",
+   "why": "Website outages and agent software issues are operational problems but do not directly indicate catastrophe losses exceeding $2.5B in a single quarter. However, persistent tech problems could signal broader operational challenges worth monitoring for impacts on underwriting income."
+  },
+  "APA": {
+   "status": "ok",
+   "why": "Headlines confirm Strong Buy ratings and U.S. oil output strength, supporting the reflationary thesis. No indication that WTI has fallen below $55/bbl or will do so in the next 4 weeks. The cautionary note about 'crude prices face pressure' is general macro commentary, not a signal of imminent sharp decline."
+  },
+  "DLTR": {
+   "status": "ok",
+   "why": "Article mentions store closures and inflation resilience but contains no Q3 EPS guidance cut below $0.80. Store closures are part of normal operations, not an earnings guidance miss."
+  },
+  "EVRG": {
+   "status": "ok",
+   "why": "Article about Alliant Energy (LNT) is a peer company reference, not Evergy-specific news. No information about the pending MPSC rate case order for Evergy Metro or authorization below the company's request."
+  },
+  "HALO": {
+   "status": "ok",
+   "why": "Articles discuss the AbbVie ENHANZE collaboration (positive for HALO) and unrelated Viking Therapeutics news. No indication of FY2026 revenue guidance being cut below $1.860B lower bound."
+  },
+  "LPG": {
+   "status": "watch",
+   "why": "Forward chartering estimate announcement is relevant to Q2 FY2027 revenue outlook but provides no specific financial numbers. This is relevant data to monitor as it precedes the earnings release, but is not yet decisive regarding the $120M revenue exit threshold."
+  },
+  "REGN": {
+   "status": "ok",
+   "why": "Articles discuss market growth forecasts, Dupixent partnership with Sanofi, R&D strategy focus, and EYLEA sales trends. No FDA complete response letter for EYLEA HD pre-filled syringe has been announced. EYLEA erosion is acknowledged but no regulatory rejection signaled."
+  },
+  "RS": {
+   "status": "ok",
+   "why": "Article about Albemarle (ALB) abandoning lithium restart is a peer/input cost story, not specific to RS metals service center revenues. No indication of year-over-year Metals Service Centers revenue decline in an upcoming earnings report."
+  },
+  "SNDK": {
+   "status": "possible_break",
+   "why": "Multiple headlines signal sharply cautious demand and consumer outlook for NAND flash and storage: Qualcomm exec cites 'some demand reduction' ahead, SanDisk CEO says growth 'turned around,' and storage stocks (including SNDK) are falling 4-7% on hawkish Fed and AI financing fears. This materially undermines near-term demand assumptions underlying the guidance level, raising material risk to Q2 FY2027 revenue guidance of $12.2B."
+  },
+  "STBA": {
+   "status": "ok",
+   "why": "Article mentions STBA as a dividend stock with sustainable payout but provides no quarterly filing data on net interest margin trends. No evidence of sequential NIM decline of 10+ basis points."
+  }
+ },
+ "reviews": {
+  "PBF": {
+   "verdict": "at_risk",
+   "action": "review",
+   "why": "The position is 29% below cost, and with no headlines or WTI data I cannot confirm the exit condition (WTI below $70) has been hit or that the thesis pillars of rising oil and upward earnings revisions still hold. A price drop alone doesn't mean the thesis is broken, but a drawdown this size without supporting evidence warrants checking current WTI levels and estimate revisions."
+  },
+  "SNDK": {
+   "verdict": "at_risk",
+   "action": "review",
+   "why": "The exit condition (a Q2 FY2027 revenue guidance cut below $12.2B) has not occurred; the CEO only flagged softer consumer exabyte demand while saying the overall impact is limited by multi-year customer agreements. However, the weaker consumer outlook, NAND price-decline forecasts and sector selloff threaten the estimate-revision leg of the narrow thesis, so check whether revisions are still rising."
+  }
+ }
+}
