@@ -1,0 +1,91 @@
+{
+ "date": "2026-12-12",
+ "price_flags": {
+  "ALL": {
+   "move": -3.64,
+   "flags": [
+    "down -3.6% today (-3.0x its usual daily move)"
+   ]
+  },
+  "APA": {
+   "move": -8.26,
+   "flags": [
+    "down -8.3% today (-3.8x its usual daily move)"
+   ]
+  },
+  "EVRG": {
+   "move": -2.49,
+   "flags": [
+    "down -2.5% today (-2.9x its usual daily move)"
+   ]
+  },
+  "LPG": {
+   "move": -5.79,
+   "flags": [
+    "down -5.8% today (-2.6x its usual daily move)"
+   ]
+  }
+ },
+ "triggers": [],
+ "news_screen": {
+  "ADM": {
+   "status": "ok",
+   "why": "Poultry feed market growth forecast is positive for ADM's feed business but does not directly address FY2026 adjusted EPS guidance or suggest a cut below $5.50. This is supportive sector context, not a threat to the thesis."
+  },
+  "ALL": {
+   "status": "ok",
+   "why": "Headlines cover a community service award, a buyback authorization signal, and routine stock price movement. None indicate quarterly catastrophe losses exceeding $2.5B or reversal of underwriting income improvement. Recent stock performance is within normal range."
+  },
+  "APA": {
+   "status": "watch",
+   "why": "Multiple headlines show APA declining amid broader energy sector weakness on December 11, 2026. While the stock is falling and energy names are listed as decliners, the headlines do not confirm that WTI has fallen below $55/bbl or provide oil price data. The weakness warrants monitoring for the specific $55/bbl exit trigger."
+  },
+  "DAR": {
+   "status": "ok",
+   "why": "The headline is bullish, highlighting feed margin expansion and shift to higher-margin collagen products, with support from 2026-2027 biofuel mandates. This aligns with the thesis and does not signal an EPA reduction or delay in RIN mandates."
+  },
+  "DLTR": {
+   "status": "watch",
+   "why": "The headline reveals a 'troubling shift' in consumer shopping behavior tied to higher gas prices and inflation. While this could signal demand headwinds for DLTR, it does not explicitly state that Q3 EPS guidance will fall below $0.80. This warrants monitoring for concrete guidance cuts."
+  },
+  "DXCM": {
+   "status": "ok",
+   "why": "The Nasdaq reconstitution and index inclusion news is neutral to positive for DXCM (not mentioned as excluded). The article on DexCom being 'fairly priced' reflects valuation debate but does not signal operating margin guidance cuts below 20% or refinancing difficulty."
+  },
+  "EVRG": {
+   "status": "ok",
+   "why": "The dividend roundup headline is routine and does not address the pending MPSC rate case decision or its outcome. No new information on the regulatory ruling has been disclosed."
+  },
+  "HALO": {
+   "status": "ok",
+   "why": "The Liberty All-Star Growth Fund monthly update is a generic portfolio report and provides no information on HALO's FY2026 revenue guidance or any cut below $1.860 billion."
+  },
+  "LPG": {
+   "status": "watch",
+   "why": "LPG announces forward chartering estimates for Q2 fiscal 2027, which could contain material data on VLGC rates and revenue outlook. The headline suggests data is available but does not explicitly disclose whether Q2 FY2027 revenue will fall below $120 million."
+  },
+  "PGNY": {
+   "status": "ok",
+   "why": "Headlines praise PGNY's quality metrics (high ROIC, strong cash conversion, no debt) and note it passes quality screens. While one article mentions analyst caution and high short interest, neither headline reports a consensus EPS estimate cut below $2.10 for the current fiscal year."
+  },
+  "REGN": {
+   "status": "ok",
+   "why": "The CHMP positive opinion for Pasatru and EU recommendation for approval are favorable developments, supporting the pipeline and regulatory outlook. This does not trigger the exit condition of an FDA complete response letter for EYLEA HD pre-filled syringe."
+  },
+  "RS": {
+   "status": "watch",
+   "why": "Articles discuss tariff-driven manufacturing concerns and industrial disruption, with emphasis on how tariffs can reroute profit pools. While RS operates in metals service centers potentially exposed to tariff impacts, the headlines do not confirm a year-over-year decline in Metals Service Centers revenue from an earnings report."
+  },
+  "SNDK": {
+   "status": "watch",
+   "why": "Multiple headlines document significant NAND price weakness, analyst downgrades, and a sharp 71% stock decline from June highs. Bernstein warned of memory price peaks, and TrendForce forecasts falling NAND prices in 2027. While the CFO cited contractual price floors supporting 80% gross margin, the persistent weakness and analyst downgrades warrant close monitoring for Q2 FY2027 revenue guidance below $12.2B."
+  }
+ },
+ "reviews": {
+  "APA": {
+   "verdict": "at_risk",
+   "action": "review",
+   "why": "APA dropped 8.3% in a sector-wide energy selloff with airlines rallying, which suggests a falling oil price that directly pressures the thesis, but no headline shows WTI below the $55 exit trigger and forward estimate momentum (Zacks Rank #1) remains positive. Check the actual WTI level and trend against $55 before deciding; the thesis is not broken on price action alone."
+  }
+ }
+}

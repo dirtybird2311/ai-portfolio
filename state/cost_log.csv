@@ -7556,3 +7556,6 @@ watch_news,claude-haiku-4-5-20251001,3848,917,0,0,0,False,False,0.00843,2026-12-
 watch_news,gemma-4-31b-it,3467,1952,0,0,0,False,False,0.0,2026-12-11,watch
 watch_escalation,claude-sonnet-5-5,419,523,0,0,0,False,False,0.00607,2026-12-11,watch
 watch_escalation,claude-sonnet-5-5,4733,571,0,0,0,False,False,0.01518,2026-12-11,watch
+watch_news,claude-haiku-4-5-20251001,4301,1103,0,0,0,False,False,0.00982,2026-12-12,watch
+watch_news,gemma-4-31b-it,3863,2044,0,0,0,False,False,0.0,2026-12-12,watch
+watch_escalation,claude-sonnet-5-5,1962,523,0,0,0,False,False,0.00915,2026-12-12,watch
