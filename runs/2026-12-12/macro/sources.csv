@@ -1,0 +1,62 @@
+agent,url,title,status,snippet_kind,snippets,page_age
+macro_gather,https://www.cnbc.com/2026/12/08/trump-iran-war-hormuz-oil.html,LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operations’ against Iran,cited,source_text,"An outbound liquefied natural gas tanker caught fire after being struck in the Strait of Hormuz by an ""unknown projectile' on Monday, as hostilities e...",
+macro_gather,https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html,U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall,cited,source_text,"Iran's Revolutionary Guard Navy said Saturday that **five oil tankers caught fire after explosions in the eastern Strait of Hormuz** while carrying ou... | The U.S. military said Sunday that it disabled a commercial tanker in the Gulf of Oman for trying to breach its blockade of Iranian ports, as Gulf med...",
+macro_gather,https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html,U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue,cited,source_text,"Iran has escalated its attacks on commercial shipping since the start of October: At least 66 vessels, mostly oil tankers, have been hit, killing at l...",
+macro_gather,https://www.cnbc.com/2026/12/08/oil-wti-brent-hormuz-shipping.html,Oil extends decline as surplus concern outweighs Hormuz shipping risk,cited,source_text,"The United States issued sanctions on Tuesday targeting a shipping network that has transported millions of dollars' worth of oil for Iran, the Treasu...",
+macro_gather,https://www.cnbc.com/2026/12/03/iran-war-trump-hormuz-oil-.html,Iran threatens to retaliate regionwide if its energy sites are hit,cited,source_text,"**The prolonged conflict has disrupted commercial shipping through the Strait of Hormuz**, a critical maritime choke point that carried one-fifth of t...",
+macro_gather,https://www.drewry.co.uk/supply-chain-advisors/supply-chain-expertise/world-container-index-assessed-by-drewry,Drewry - Service Expertise - World Container Index - 10 Dec,cited,source_text,"10 Dec 2026: **Drewry’s World Container Index (WCI) edged up 1% to $4,358 per 40ft container**.
+
+",
+macro_gather,https://www.drewry.co.uk/trackers-and-indices/latest-trackers-and-indices/world-container-index-assessed-by-drewry,Drewry - Latest Trackers and Indices - World Container Index - 03 Dec,cited,source_text,"03 Dec 2026: **Drewry’s World Container Index (WCI) rose 7% to $4,308 per 40ft container**.
+
+",
+macro_gather,https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html,Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving,cited,source_text,OPEC on Sunday delayed a decision on production levels until June 2027. ,
+macro_gather,https://www.opec.org/pr-detail/620-1-november-2026.html,Organization of the Petroleum Exporting Countries,cited,source_text,"The seven participating countries decided to maintain September 2026 **required production for December 2026** as detailed in the table below.
+
+ | The next meeting will be held on 29 November 2026.",
+macro_gather,https://www.cnbc.com/2026/12/11/iea-oil-supply-demand-iran-russia-prices.html,IEA dims hopes for a 2027 oil supply rebound as tanker attacks threaten recovery,cited,source_text,"IEA: Still expect 2027 oil surplus but significantly lower than before
+
+""The renewed attacks on infrastructure in the Middle East, both on tankers and...",
+macro_gather,https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-of-state-marco-rubio-remarks-to-the-press-26,Secretary of State Marco Rubio Remarks to the Press - United States Department of State,cited,source_text,"And this administration has **proactively relaxed some key export control rules on semiconductor chips or scrapped them entirely**.
+
+",
+macro_gather,https://www.cfr.org/articles/after-jensen-huangs-testimony-can-washington-stop-ai-chip-smuggling,"After Jensen Huang’s Testimony, Can Washington Stop AI Chip Smuggling?",cited,source_text,"On November 16, the administration issued new export control rules that require a license for AI chip exports to Singapore, Malaysia, Thailand, Indone...",
+macro_gather,https://ofac.treasury.gov/recent-actions/sanctions-list-updates,Sanctions List Updates,cited,source_text,"Iran-related Designations; Counter Terrorism Designations and Designation Removal; **Counter Narcotics and Russia-related Designations Removals**
+
+# R...",
+macro_gather,https://www.whitehouse.gov/fact-sheets/2025/11/fact-sheet-president-donald-j-trump-strikes-deal-on-economic-and-trade-relations-with-china/,Fact Sheet: President Donald J. Trump Strikes Deal on Economic and Trade Relations with China,cited,source_text,- China will suspend the global implementation of the expansive new export controls on rare earths and related measures that it announced on October 9...,
+macro_gather,https://www.cnbc.com/amp/2026/12/09/oil-wti-brent-prices-hormuz.html,"Oil prices inch up amid shipping risks, even as U.S. crude stocks rise",consulted,source_text,,3 days ago
+macro_gather,https://www.cnbc.com/amp/2026/12/01/oil-mideast-disruptions-supply-wti-brent-hormuz.html,Oil rises as Mideast disruptions counter supply glut concern,consulted,source_text,,11 days ago
+macro_gather,https://www.cnbc.com/2026/12/01/iran-trump-war-hormuz-oil-.html,"Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says, as fighting escalates",consulted,source_text,,11 days ago
+macro_gather,https://www.cnbc.com/2026/12/01/oil-mideast-disruptions-supply-wti-brent-hormuz.html,"Oil rises nearly 5% as demand rebounds, Middle East supply disrupted",consulted,source_text,,10 days ago
+macro_gather,https://www.ismworld.org/supply-management-news-and-reports/news-publications/inside-supply-management-magazine/blog/2026/2026-03/the-impacts-of-the-iran-attack-on-supply-chains-and-global-business/,The Impacts of the Iran Attack on Supply Chains and Global Business,consulted,source_text,,284 days ago
+macro_gather,https://www.drewry.co.uk/maritime-research-opinion-browser/maritime-research-opinions/red-sea-ceasefire-a-wait-and-watch-moment-for-breakbulk-shipping,Drewry - Maritime Research Opinions - Red Sea ceasefire: A wait-and-watch moment for breakbulk shipping,consulted,source_text,,375 days ago
+macro_gather,https://www.cnbc.com/2026/03/02/strait-of-hormuz-crisis-us-iran-israel-war-shipping-trade-oil.html,The Strait of Hormuz crisis explained: What it means for global shipping,consulted,source_text,,284 days ago
+macro_gather,https://portwatch.imf.org/pages/cc317ba850e34c4dadbead6f7b336fb1/,eventc10000004 - IMF PortWatch - International Monetary Fund,consulted,source_text,,18 days ago
+macro_gather,https://www.cnbc.com/amp/2026/07/24/oil-tanker-red-sea-hormuz-black-sea-iran-ukraine.html,"Oil shipments are under attack on multiple fronts as fighting escalates in Red Sea, Hormuz and Black Sea",consulted,source_text,,140 days ago
+macro_gather,https://www.oecd.org/en/publications/risks-and-resilience-in-global-trade_1c66c439-en/full-report/component-6.html,Maritime transportation disruptions and international trade: Risks and Resilience in Global Trade,consulted,source_text,,731 days ago
+macro_gather,https://www.cnbc.com/2026/12/07/wti-brent-oil-prices.html,"Oil slips for third session on concerns about rising supplies, U.S. economy",consulted,source_text,,5 days ago
+macro_gather,https://cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html,U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue,consulted,source_text,,0 days ago
+macro_gather,https://www.drewry.co.uk/maritime-research-opinion-browser/maritime-research-opinions/easing-red-sea-crisis-might-squeeze-lr-rates-amid-ballooning-fleet,Drewry - Maritime Research Opinions - Easing Red Sea crisis might squeeze LR rates amid ballooning fleet,consulted,source_text,,383 days ago
+macro_gather,https://www.drewry.co.uk/,"Drewry - Maritime Research, Consulting and Financial Advisory Services",consulted,source_text,,551 days ago
+macro_gather,https://www.drewry.co.uk/trackers-and-indices/latest-trackers-and-indices/port-throughput-indices,Drewry - Latest Trackers and Indices - Port Throughput Indices,consulted,source_text,,
+macro_gather,https://www.drewry.co.uk/trackers-and-indices/latest-trackers-and-indices,Drewry - Latest Trackers and Indices,consulted,source_text,,
+macro_gather,https://www.drewry.co.uk/supply-chain-advisors/world-container-index-weekly-update/container-shipping1,Drewry - World Container Index Weekly Update,consulted,source_text,,
+macro_gather,https://www.drewry.co.uk/supply-chain-advisors/supply-chain-expertise/cancelled-sailings-tracker,Drewry - Service Expertise - Cancelled Sailings Tracker - 04 Dec,consulted,source_text,,4 days ago
+macro_gather,https://www.drewry.co.uk/trackers-and-indices/trackers-and-indices-hub-section,Drewry - Trackers and Indices Hub Section,consulted,source_text,,
+macro_gather,https://www.drewry.co.uk/maritime-research-opinion-browser/world-container-index-assessed-by-drewry,Drewry - Browse Recent Opinion Articles - World Container Index - 29 Oct,consulted,source_text,,42 days ago
+macro_gather,https://www.drewry.co.uk/news/global-spot-container-rates-hit-record-lows,Drewry - News - Global spot container rates hit record lows,consulted,source_text,,
+macro_gather,https://www.cnbc.com/2026/10/31/opec-oil-output-targets-december.html,OPEC+ keeps December oil output targets steady ahead of tougher call for 2027,consulted,source_text,,40 days ago
+macro_gather,https://www.opec.org/pr-detail/243582-30-november-2025.html,40th OPEC and non-OPEC Ministerial Meeting,consulted,source_text,,377 days ago
+macro_gather,https://www.opec.org/press-releases.html,Organization of the Petroleum Exporting Countries,consulted,source_text,,12 days ago
+macro_gather,https://www.cnbc.com/amp/2026/10/31/opec-oil-output-targets-december.html,"OPEC+ agrees in principle to keep oil output targets steady in December, sources say",consulted,source_text,,41 days ago
+macro_gather,https://www.cnbc.com/2025/11/02/opec-reportedly-set-to-agree-another-modest-oil-output-increase.html,OPEC+ pauses oil output hikes beyond December amid glut fears,consulted,source_text,,404 days ago
+macro_gather,https://www.opec.org/assets/assetdb/bulletin-2025-12.pdf,Opec,consulted,source_text,,372 days ago
+macro_gather,https://www.opec.org/assets/assetdb/bulletin-2024-12.pdf,Opec,consulted,source_text,,737 days ago
+macro_gather,https://www.opec.org/pr-detail/28-05-dec-2024.html,Organization of the Petroleum Exporting Countries,consulted,source_text,,0 days ago
+macro_gather,https://ofac.treasury.gov/sanctions-programs-and-country-information,Sanctions Programs and Country Information,consulted,source_text,,19 days ago
+macro_gather,https://www.cfr.org/articles/a-guide-to-major-u-s-sanctions-imposed-during-trumps-second-term,A Guide to Trump’s Second-Term Sanctions,consulted,source_text,,14 days ago
+macro_gather,https://www.cfr.org/reports/dismantling-chinas-supply-chain-weapon,Dismantling China’s Supply-Chain Weapon,consulted,source_text,,82 days ago
+macro_gather,https://www.cnbc.com/2026/12/09/chip-export-controls-defense-bill-congress.html,AI chip export controls added to defense bill with days before possible shutdown; lawmakers whack Trump equity deals,consulted,source_text,,2 days ago
+macro_gather,https://www.cfr.org/articles/six-experts-on-what-trump-xi-and-putins-first-trilateral-means,"The Significance of Trump, Xi, and Putin’s First Trilateral Meeting",consulted,source_text,,22 days ago
+macro_gather,https://ofac.treasury.gov/faqs/topic/6626,Russian Harmful Foreign Activities Sanctions,consulted,source_text,,58 days ago

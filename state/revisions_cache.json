@@ -1,147 +1,147 @@
 {
  "AAMI": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.6666666666666666,
+  "fetched": "2026-12-12"
  },
  "ABNB": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.1450549450549451,
+  "fetched": "2026-12-12"
  },
  "ACA": {
   "net": 0.0,
   "fetched": "2026-10-23"
  },
  "ACMR": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "ADAM": {
   "net": null,
   "fetched": "2026-11-27"
  },
  "ADM": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.5,
+  "fetched": "2026-12-12"
  },
  "AGNC": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.9090909090909092,
+  "fetched": "2026-12-12"
  },
  "AGX": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "AHR": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.33333333333333337,
+  "fetched": "2026-12-12"
  },
  "AIZ": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "ALB": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": -0.7840909090909092,
+  "fetched": "2026-12-12"
  },
  "ALL": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "ALSN": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.2777777777777778,
+  "fetched": "2026-12-12"
  },
  "AMG": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.8,
+  "fetched": "2026-12-12"
  },
  "AMGN": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": 0.24,
+  "fetched": "2026-12-12"
  },
  "AMN": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.25,
+  "fetched": "2026-12-12"
  },
  "AMP": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.4015151515151515,
+  "fetched": "2026-12-12"
  },
  "ANDE": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "ANET": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "ANF": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.14285714285714285,
+  "fetched": "2026-12-12"
  },
  "APLE": {
   "net": null,
   "fetched": "2026-11-27"
  },
  "ARCB": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "ARW": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "ARWR": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.75,
+  "fetched": "2026-12-12"
  },
  "ATI": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.8333333333333333,
+  "fetched": "2026-12-12"
  },
  "AVA": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.3333333333333333,
+  "fetched": "2026-12-12"
  },
  "AVNT": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "AWR": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "AXTA": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "BC": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.05833333333333335,
+  "fetched": "2026-12-12"
  },
  "BE": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "BEN": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.6753246753246753,
+  "fetched": "2026-12-12"
  },
  "BFH": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.5,
+  "fetched": "2026-12-12"
  },
  "BIIB": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.2486559139784946,
+  "fetched": "2026-12-12"
  },
  "BJRI": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "BKE": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.0,
+  "fetched": "2026-12-12"
  },
  "BKH": {
   "net": -0.16666666666666666,
@@ -152,124 +152,124 @@
   "fetched": "2026-11-27"
  },
  "BMY": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.4,
+  "fetched": "2026-12-12"
  },
  "BNL": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "BNY": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.6666666666666666,
+  "fetched": "2026-12-12"
  },
  "BURL": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.9411764705882353,
+  "fetched": "2026-12-12"
  },
  "CACC": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "CACI": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.2333333333333333,
+  "fetched": "2026-12-12"
  },
  "CAKE": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.29411764705882354,
+  "fetched": "2026-12-12"
  },
  "CALY": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.25,
+  "fetched": "2026-12-12"
  },
  "CATY": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.25,
+  "fetched": "2026-12-12"
  },
  "CBRL": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "CDE": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "CENX": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.6666666666666666,
+  "fetched": "2026-12-12"
  },
  "CF": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.2222222222222222,
+  "fetched": "2026-12-12"
  },
  "CHEF": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.11904761904761904,
+  "fetched": "2026-12-12"
  },
  "CHRD": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "CIEN": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "CNC": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "CNS": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "COCO": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": 0.0,
+  "fetched": "2026-12-12"
  },
  "COF": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.5384615384615384,
+  "fetched": "2026-12-12"
  },
  "COKE": {
   "net": null,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "COLM": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.25,
+  "fetched": "2026-12-12"
  },
  "CON": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "CORT": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "CRGY": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.023809523809523836,
+  "fetched": "2026-12-12"
  },
  "CRI": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.6666666666666666,
+  "fetched": "2026-12-12"
  },
  "CRL": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.2727272727272727,
+  "fetched": "2026-12-12"
  },
  "CROX": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "CRSR": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.14285714285714288,
+  "fetched": "2026-12-12"
  },
  "CSX": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.8605769230769231,
+  "fetched": "2026-12-12"
  },
  "CWT": {
   "net": null,
@@ -280,124 +280,124 @@
   "fetched": "2026-11-27"
  },
  "DAR": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.07142857142857142,
+  "fetched": "2026-12-12"
  },
  "DAVE": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.9,
+  "fetched": "2026-12-12"
  },
  "DD": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.7777777777777778,
+  "fetched": "2026-12-12"
  },
  "DELL": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "DG": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.0,
+  "fetched": "2026-12-12"
  },
  "DGII": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.3333333333333333,
+  "fetched": "2026-12-12"
  },
  "DINO": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "DLTR": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.2545454545454545,
+  "fetched": "2026-12-12"
  },
  "DLX": {
   "net": 0.5,
-  "fetched": "2026-11-20"
+  "fetched": "2026-12-12"
  },
  "DOC": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.75,
+  "fetched": "2026-12-12"
  },
  "DRH": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "EAT": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.5555555555555556,
+  "fetched": "2026-12-12"
  },
  "ECG": {
   "net": null,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "ECPG": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "EG": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.25,
+  "fetched": "2026-12-12"
  },
  "EIX": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": -0.8,
+  "fetched": "2026-12-12"
  },
  "EL": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.4853479853479854,
+  "fetched": "2026-12-12"
  },
  "ENS": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.25,
+  "fetched": "2026-12-12"
  },
  "ENVA": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.0,
+  "fetched": "2026-12-12"
  },
  "EXEL": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "EXPD": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "EXPE": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.02020202020202022,
+  "fetched": "2026-12-12"
  },
  "EZPW": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.75,
+  "fetched": "2026-12-12"
  },
  "F": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.4230769230769231,
+  "fetched": "2026-12-12"
  },
  "FAF": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "FBP": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.25,
+  "fetched": "2026-12-12"
  },
  "FCFS": {
   "net": null,
   "fetched": "2026-11-27"
  },
  "FCX": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.027777777777777776,
+  "fetched": "2026-12-12"
  },
  "FDX": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.0714285714285714,
+  "fetched": "2026-12-12"
  },
  "FFIV": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.03787878787878787,
+  "fetched": "2026-12-12"
  },
  "FHI": {
   "net": null,
@@ -408,8 +408,8 @@
   "fetched": "2026-11-27"
  },
  "FIX": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.7638888888888888,
+  "fetched": "2026-12-12"
  },
  "FORM": {
   "net": null,
@@ -417,119 +417,119 @@
  },
  "FOX": {
   "net": null,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "FOXA": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.6666666666666666,
+  "fetched": "2026-12-12"
  },
  "FR": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.33333333333333337,
+  "fetched": "2026-12-12"
  },
  "FRT": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "FTI": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.36363636363636365,
+  "fetched": "2026-12-12"
  },
  "FTNT": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.975,
+  "fetched": "2026-12-12"
  },
  "FTRE": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.25,
+  "fetched": "2026-12-12"
  },
  "GAP": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.9230769230769231,
+  "fetched": "2026-12-12"
  },
  "GEF": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "GIII": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.0,
+  "fetched": "2026-12-12"
  },
  "GKOS": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "GM": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.5520361990950227,
+  "fetched": "2026-12-12"
  },
  "GMED": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "GRMN": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "H": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.33223684210526316,
+  "fetched": "2026-12-12"
  },
  "HAE": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.3,
+  "fetched": "2026-12-12"
  },
  "HALO": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.2333333333333333,
+  "fetched": "2026-12-12"
  },
  "HAS": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.125,
+  "fetched": "2026-12-12"
  },
  "HASI": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.4,
+  "fetched": "2026-12-12"
  },
  "HCC": {
   "net": null,
   "fetched": "2026-11-27"
  },
  "HCSG": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.8571428571428572,
+  "fetched": "2026-12-12"
  },
  "HL": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "HLNE": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": 0.33333333333333337,
+  "fetched": "2026-12-12"
  },
  "HPE": {
   "net": 1.0,
-  "fetched": "2026-11-20"
+  "fetched": "2026-12-12"
  },
  "HPQ": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": 0.17094017094017094,
+  "fetched": "2026-12-12"
  },
  "HRB": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": -0.5,
+  "fetched": "2026-12-12"
  },
  "HRMY": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.5,
+  "fetched": "2026-12-12"
  },
  "HST": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "HTLD": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.6666666666666666,
+  "fetched": "2026-12-12"
  },
  "HTO": {
   "net": null,
@@ -540,16 +540,16 @@
   "fetched": "2026-11-27"
  },
  "IBKR": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "IDCC": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "IESC": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "IIPR": {
   "net": null,
@@ -560,272 +560,272 @@
   "fetched": "2026-12-04"
  },
  "INCY": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.08169934640522875,
+  "fetched": "2026-12-12"
  },
  "INSW": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "INVX": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.3333333333333333,
+  "fetched": "2026-12-12"
  },
  "IOSP": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.0,
+  "fetched": "2026-12-12"
  },
  "IRDM": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "IVZ": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.36923076923076925,
+  "fetched": "2026-12-12"
  },
  "JAZZ": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.29166666666666663,
+  "fetched": "2026-12-12"
  },
  "JBHT": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.6516290726817042,
+  "fetched": "2026-12-12"
  },
  "JLL": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.12222222222222223,
+  "fetched": "2026-12-12"
  },
  "JOE": {
   "net": null,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "KALU": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "KEX": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.6,
+  "fetched": "2026-12-12"
  },
  "KMT": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.16666666666666669,
+  "fetched": "2026-12-12"
  },
  "KOP": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.16666666666666666,
+  "fetched": "2026-12-12"
  },
  "KRG": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "KRYS": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.4666666666666667,
+  "fetched": "2026-12-12"
  },
  "LAMR": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "LFST": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "LITE": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "LNTH": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "LPG": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "LQDA": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "LQDT": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "LTC": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "LYB": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": 0.03333333333333333,
+  "fetched": "2026-12-12"
  },
  "M": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.0,
+  "fetched": "2026-12-12"
  },
  "MAR": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "MATX": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "MBIN": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": 0.0,
+  "fetched": "2026-12-12"
  },
  "MCY": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "MD": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.5,
+  "fetched": "2026-12-12"
  },
  "MEDP": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.875,
+  "fetched": "2026-12-12"
  },
  "MLI": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.0,
+  "fetched": "2026-12-12"
  },
  "MLKN": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.16666666666666666,
+  "fetched": "2026-12-12"
  },
  "MNST": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.875,
+  "fetched": "2026-12-12"
  },
  "MOG.A": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.0,
+  "fetched": "2026-12-12"
  },
  "MPC": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "MRK": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.04545454545454547,
+  "fetched": "2026-12-12"
  },
  "MRNA": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.226890756302521,
+  "fetched": "2026-12-12"
  },
  "MSA": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.17142857142857143,
+  "fetched": "2026-12-12"
  },
  "MSEX": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.5,
+  "fetched": "2026-12-12"
  },
  "MTB": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.16666666666666666,
+  "fetched": "2026-12-12"
  },
  "MTG": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.5,
+  "fetched": "2026-12-12"
  },
  "MTRN": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "MU": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": 0.33333333333333337,
+  "fetched": "2026-12-12"
  },
  "MUSA": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "MYRG": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.3333333333333333,
+  "fetched": "2026-12-12"
  },
  "NBIX": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.1875,
+  "fetched": "2026-12-12"
  },
  "NEM": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.25,
+  "fetched": "2026-12-12"
  },
  "NGVT": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.0,
+  "fetched": "2026-12-12"
  },
  "NJR": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.33333333333333337,
+  "fetched": "2026-12-12"
  },
  "NLY": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.9090909090909092,
+  "fetched": "2026-12-12"
  },
  "NSIT": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "NTAP": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "NTCT": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.0,
+  "fetched": "2026-12-12"
  },
  "NTRS": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "NUE": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "NVST": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.1111111111111111,
+  "fetched": "2026-12-12"
  },
  "NVT": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "NWE": {
   "net": 0.0,
   "fetched": "2026-11-13"
  },
  "NWN": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.0,
+  "fetched": "2026-12-12"
  },
  "NWS": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.08333333333333334,
+  "fetched": "2026-12-12"
  },
  "NWSA": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "NX": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "NXT": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.09090909090909088,
+  "fetched": "2026-12-12"
  },
  "NYT": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.08333333333333334,
+  "fetched": "2026-12-12"
  },
  "ODFL": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.9411764705882353,
+  "fetched": "2026-12-12"
  },
  "OFG": {
   "net": null,
@@ -836,124 +836,124 @@
   "fetched": "2026-12-04"
  },
  "OUT": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.6666666666666666,
+  "fetched": "2026-12-12"
  },
  "PARR": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.55,
+  "fetched": "2026-12-12"
  },
  "PBF": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.32727272727272727,
+  "fetched": "2026-12-12"
  },
  "PBI": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.5,
+  "fetched": "2026-12-12"
  },
  "PCAR": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.5,
+  "fetched": "2026-12-12"
  },
  "PCG": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.3333333333333333,
+  "fetched": "2026-12-12"
  },
  "PEB": {
   "net": null,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "PFS": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.2,
+  "fetched": "2026-12-12"
  },
  "PK": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.0,
+  "fetched": "2026-12-12"
  },
  "PNW": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.0,
+  "fetched": "2026-12-12"
  },
  "PR": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.8333333333333334,
+  "fetched": "2026-12-12"
  },
  "PRG": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "PRLB": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "PSX": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.3803921568627451,
+  "fetched": "2026-12-12"
  },
  "PTEN": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": 0.8,
+  "fetched": "2026-12-12"
  },
  "PTGX": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.23809523809523808,
+  "fetched": "2026-12-12"
  },
  "QLYS": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "QNST": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "R": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.8181818181818182,
+  "fetched": "2026-12-12"
  },
  "REGN": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "RELY": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "RGA": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "RGLD": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": 0.1,
+  "fetched": "2026-12-12"
  },
  "RHP": {
   "net": null,
-  "fetched": "2026-11-27"
+  "fetched": "2026-12-12"
  },
  "RNR": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.8125,
+  "fetched": "2026-12-12"
  },
  "ROKU": {
   "net": null,
   "fetched": "2026-11-06"
  },
  "ROST": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.2857142857142857,
+  "fetched": "2026-12-12"
  },
  "RS": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "RSI": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.8333333333333333,
+  "fetched": "2026-12-12"
  },
  "SAIC": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.4285714285714286,
+  "fetched": "2026-12-12"
  },
  "SBH": {
   "net": 0.0,
@@ -961,59 +961,59 @@
  },
  "SBUX": {
   "net": 0.16666666666666666,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "SEIC": {
   "net": -1.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "SEZL": {
   "net": 1.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "SHO": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": 0.0,
+  "fetched": "2026-12-12"
  },
  "SHOO": {
   "net": 0.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "SM": {
-  "net": -0.125,
-  "fetched": "2026-12-04"
+  "net": -0.375,
+  "fetched": "2026-12-12"
  },
  "SN": {
   "net": 0.0,
   "fetched": "2026-12-04"
  },
  "SNDK": {
-  "net": 0.8375,
-  "fetched": "2026-12-04"
+  "net": 0.775,
+  "fetched": "2026-12-12"
  },
  "SNDR": {
   "net": -0.32967032967032966,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "SONO": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "SPHR": {
   "net": -1.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "SPNT": {
-  "net": 0.33333333333333337,
-  "fetched": "2026-12-04"
+  "net": 0.5,
+  "fetched": "2026-12-12"
  },
  "STBA": {
   "net": 1.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "STT": {
   "net": 0.4722222222222222,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "STX": {
   "net": 0.8375,
@@ -1021,59 +1021,59 @@
  },
  "SWK": {
   "net": 0.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "SWX": {
   "net": -0.6,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "SXT": {
   "net": -0.5,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "SYF": {
   "net": 0.09090909090909094,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "TALO": {
-  "net": 0.35,
-  "fetched": "2026-12-04"
+  "net": 0.16666666666666666,
+  "fetched": "2026-12-12"
  },
  "TER": {
   "net": 0.7692307692307692,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "TGT": {
   "net": 0.56,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "THC": {
   "net": 0.1111111111111111,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "THG": {
   "net": 0.8,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "TILE": {
-  "net": -0.3333333333333333,
-  "fetched": "2026-12-04"
+  "net": -0.6666666666666666,
+  "fetched": "2026-12-12"
  },
  "TMP": {
   "net": 1.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "TPC": {
   "net": 1.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "TRNO": {
   "net": 1.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "TROW": {
   "net": -0.175,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "TRV": {
   "net": 0.8636363636363636,
@@ -1081,67 +1081,67 @@
  },
  "UBSI": {
   "net": 1.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "UFCS": {
   "net": -1.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "UMBF": {
   "net": 0.5,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "UNFI": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "UNP": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": 0.4387254901960784,
+  "fetched": "2026-12-12"
  },
  "UPS": {
   "net": 0.48888888888888893,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "URBN": {
   "net": -0.5,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "VAC": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": -0.1111111111111111,
+  "fetched": "2026-12-12"
  },
  "VCEL": {
   "net": 1.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "VCTR": {
-  "net": -0.75,
-  "fetched": "2026-12-04"
+  "net": -0.8,
+  "fetched": "2026-12-12"
  },
  "VICR": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "VIRT": {
   "net": 0.5,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "VLO": {
   "net": -0.23809523809523808,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "VRT": {
   "net": 1.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "VSTS": {
   "net": 1.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "VSXY": {
-  "net": 0.7142857142857143,
-  "fetched": "2026-12-04"
+  "net": 0.75,
+  "fetched": "2026-12-12"
  },
  "WBD": {
   "net": 0.0692307692307692,
@@ -1152,24 +1152,24 @@
   "fetched": "2026-12-04"
  },
  "WELL": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": -0.33333333333333337,
+  "fetched": "2026-12-12"
  },
  "WEN": {
   "net": 0.3214285714285714,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "WERN": {
   "net": -1.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "WHD": {
-  "net": 0.8,
-  "fetched": "2026-12-04"
+  "net": 0.8333333333333333,
+  "fetched": "2026-12-12"
  },
  "WLY": {
   "net": 0.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "WRLD": {
   "net": null,
@@ -1177,11 +1177,11 @@
  },
  "WSBC": {
   "net": -0.8,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "WSFS": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "WT": {
   "net": -0.5,
@@ -1189,107 +1189,107 @@
  },
  "WTRG": {
   "net": 0.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "YETI": {
   "net": -0.9375,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "ZION": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": 0.6153846153846154,
+  "fetched": "2026-12-12"
  },
  "ACAD": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.75,
+  "fetched": "2026-12-12"
  },
  "ADT": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": -0.5,
+  "fetched": "2026-12-12"
  },
  "AGYS": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.125,
+  "fetched": "2026-12-12"
  },
  "AKR": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.0,
+  "fetched": "2026-12-12"
  },
  "APA": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.9166666666666667,
+  "fetched": "2026-12-12"
  },
  "AX": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.6666666666666666,
+  "fetched": "2026-12-12"
  },
  "AYI": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.3142857142857143,
+  "fetched": "2026-12-12"
  },
  "BKNG": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "BWA": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.09090909090909088,
+  "fetched": "2026-12-12"
  },
  "BX": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.12698412698412698,
+  "fetched": "2026-12-12"
  },
  "BXP": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "CART": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.3055555555555556,
+  "fetched": "2026-12-12"
  },
  "CAVA": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "CMG": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "CSL": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "CSW": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.6333333333333333,
+  "fetched": "2026-12-12"
  },
  "DIS": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.6166666666666667,
+  "fetched": "2026-12-12"
  },
  "DLR": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.0,
+  "fetched": "2026-12-12"
  },
  "DXCM": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": 0.09090909090909094,
+  "fetched": "2026-12-12"
  },
  "EFC": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "EME": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "EMN": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.8321678321678322,
+  "fetched": "2026-12-12"
  },
  "FSLR": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.4444444444444444,
+  "fetched": "2026-12-12"
  },
  "FTDR": {
   "net": null,
@@ -1297,51 +1297,51 @@
  },
  "GNL": {
   "net": null,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "GVA": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "HCI": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "HLIT": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "HP": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "ICUI": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.0,
+  "fetched": "2026-12-12"
  },
  "JKHY": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.0,
+  "fetched": "2026-12-12"
  },
  "LCII": {
   "net": null,
   "fetched": "2026-11-27"
  },
  "LDOS": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.0,
+  "fetched": "2026-12-12"
  },
  "LRCX": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "MAN": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "MANH": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.5,
+  "fetched": "2026-12-12"
  },
  "MDU": {
   "net": null,
@@ -1356,40 +1356,40 @@
   "fetched": "2026-12-04"
  },
  "NEOG": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.0,
+  "fetched": "2026-12-12"
  },
  "NEU": {
   "net": null,
-  "fetched": "2026-11-27"
+  "fetched": "2026-12-12"
  },
  "NFG": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.0,
+  "fetched": "2026-12-12"
  },
  "NSC": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.6190476190476191,
+  "fetched": "2026-12-12"
  },
  "NWL": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": -0.5,
+  "fetched": "2026-12-12"
  },
  "OGS": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.5416666666666666,
+  "fetched": "2026-12-12"
  },
  "ONTO": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "ORA": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.2857142857142857,
+  "fetched": "2026-12-12"
  },
  "OTTR": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.5,
+  "fetched": "2026-12-12"
  },
  "PAYC": {
   "net": null,
@@ -1400,40 +1400,40 @@
   "fetched": "2026-12-04"
  },
  "PWR": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": 0.9444444444444444,
+  "fetched": "2026-12-12"
  },
  "RES": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.5,
+  "fetched": "2026-12-12"
  },
  "RITM": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": 0.0,
+  "fetched": "2026-12-12"
  },
  "ROAD": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "RTX": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.0,
+  "fetched": "2026-12-12"
  },
  "RUSHA": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "RXO": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.8194444444444444,
+  "fetched": "2026-12-12"
  },
  "SF": {
   "net": -1.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "SIG": {
-  "net": -0.3333333333333333,
-  "fetched": "2026-12-04"
+  "net": -0.16666666666666666,
+  "fetched": "2026-12-12"
  },
  "SLB": {
   "net": -0.5050505050505051,
@@ -1441,19 +1441,19 @@
  },
  "SMCI": {
   "net": 1.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "TFIN": {
   "net": 0.5,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "TNL": {
   "net": 0.6363636363636364,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "TOST": {
   "net": 0.6931818181818181,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "TXRH": {
   "net": -0.8076923076923077,
@@ -1461,15 +1461,15 @@
  },
  "USFD": {
   "net": -1.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "UTHR": {
   "net": -0.2692307692307692,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "VRSN": {
   "net": -0.5,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "VRTS": {
   "net": null,
@@ -1477,527 +1477,527 @@
  },
  "WAB": {
   "net": 0.5166666666666667,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "WKC": {
   "net": 0.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "XPEL": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "ZBRA": {
   "net": 0.6666666666666666,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "A": {
   "net": null,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "AA": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "AAL": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.4647058823529412,
+  "fetched": "2026-12-12"
  },
  "AAON": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "AAP": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.6602870813397129,
+  "fetched": "2026-12-12"
  },
  "AAPL": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": -0.04193548387096774,
+  "fetched": "2026-12-12"
  },
  "AAT": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "ABBV": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": 0.037500000000000006,
+  "fetched": "2026-12-12"
  },
  "ABCB": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.2571428571428571,
+  "fetched": "2026-12-12"
  },
  "ABG": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "ABM": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.4285714285714286,
+  "fetched": "2026-12-12"
  },
  "ABT": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.0625,
+  "fetched": "2026-12-12"
  },
  "ACGL": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.6470588235294118,
+  "fetched": "2026-12-12"
  },
  "ACHC": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.7412587412587412,
+  "fetched": "2026-12-12"
  },
  "ACI": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.625,
+  "fetched": "2026-12-12"
  },
  "ACIW": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "ACLS": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "ACM": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.05454545454545455,
+  "fetched": "2026-12-12"
  },
  "ACN": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.1,
+  "fetched": "2026-12-12"
  },
  "ACT": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "ADBE": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "ADC": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "ADEA": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "ADI": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.33409610983981697,
+  "fetched": "2026-12-12"
  },
  "ADMA": {
   "net": null,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "ADNT": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.9,
+  "fetched": "2026-12-12"
  },
  "ADP": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.6363636363636364,
+  "fetched": "2026-12-12"
  },
  "ADSK": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.88,
+  "fetched": "2026-12-12"
  },
  "ADUS": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.1813186813186813,
+  "fetched": "2026-12-12"
  },
  "AEE": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.0,
+  "fetched": "2026-12-12"
  },
  "AEIS": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "AEO": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "AEP": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.16666666666666669,
+  "fetched": "2026-12-12"
  },
  "AES": {
   "net": null,
   "fetched": "2026-11-20"
  },
  "AESI": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "AFG": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "AFL": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.8181818181818181,
+  "fetched": "2026-12-12"
  },
  "AGCO": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": -0.8666666666666667,
+  "fetched": "2026-12-12"
  },
  "AGO": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.0,
+  "fetched": "2026-12-12"
  },
  "AHCO": {
   "net": null,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "AIG": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.047619047619047616,
+  "fetched": "2026-12-12"
  },
  "AIN": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.5,
+  "fetched": "2026-12-12"
  },
  "AIR": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "AIT": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.7142857142857143,
+  "fetched": "2026-12-12"
  },
  "AJG": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.4236111111111111,
+  "fetched": "2026-12-12"
  },
  "AKAM": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.6947368421052631,
+  "fetched": "2026-12-12"
  },
  "ALG": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "ALGM": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.34265734265734266,
+  "fetched": "2026-12-12"
  },
  "ALGN": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.6730769230769231,
+  "fetched": "2026-12-12"
  },
  "ALGT": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": 0.8181818181818181,
+  "fetched": "2026-12-12"
  },
  "ALHC": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "ALK": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "ALKS": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.5,
+  "fetched": "2026-12-12"
  },
  "ALLE": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.7777777777777778,
+  "fetched": "2026-12-12"
  },
  "ALLY": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.9375,
+  "fetched": "2026-12-12"
  },
  "ALRM": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.0,
+  "fetched": "2026-12-12"
  },
  "ALV": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.047619047619047616,
+  "fetched": "2026-12-12"
  },
  "AM": {
   "net": null,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "AMAT": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.5852272727272727,
+  "fetched": "2026-12-12"
  },
  "AMCR": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "AMD": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": 0.8668918918918919,
+  "fetched": "2026-12-12"
  },
  "AME": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "AMH": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "AMKR": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "AMPH": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "AMR": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "AMRX": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.8,
+  "fetched": "2026-12-12"
  },
  "AMSF": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "AMT": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.16666666666666666,
+  "fetched": "2026-12-12"
  },
  "AMTM": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.14285714285714285,
+  "fetched": "2026-12-12"
  },
  "AMZN": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": -0.47675675675675677,
+  "fetched": "2026-12-12"
  },
  "AN": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "ANIP": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.0,
+  "fetched": "2026-12-12"
  },
  "AON": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "AORT": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "AOS": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "AOSL": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.0,
+  "fetched": "2026-12-12"
  },
  "APAM": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.25,
+  "fetched": "2026-12-12"
  },
  "APD": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": -0.6118421052631579,
+  "fetched": "2026-12-12"
  },
  "APG": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": -0.33333333333333337,
+  "fetched": "2026-12-12"
  },
  "APH": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "APO": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.6298076923076923,
+  "fetched": "2026-12-12"
  },
  "APOG": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.0,
+  "fetched": "2026-12-12"
  },
  "APP": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.9411764705882353,
+  "fetched": "2026-12-12"
  },
  "APPF": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.7142857142857143,
+  "fetched": "2026-12-12"
  },
  "APTV": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.4117647058823529,
+  "fetched": "2026-12-12"
  },
  "AR": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.4,
+  "fetched": "2026-12-12"
  },
  "ARE": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "ARES": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.9333333333333333,
+  "fetched": "2026-12-12"
  },
  "ARLO": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "ARMK": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.5809523809523809,
+  "fetched": "2026-12-12"
  },
  "AROC": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.6666666666666666,
+  "fetched": "2026-12-12"
  },
  "ARR": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.75,
+  "fetched": "2026-12-12"
  },
  "ASB": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.125,
+  "fetched": "2026-12-12"
  },
  "ASH": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.125,
+  "fetched": "2026-12-12"
  },
  "ASO": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.30952380952380953,
+  "fetched": "2026-12-12"
  },
  "ASTE": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.6666666666666666,
+  "fetched": "2026-12-12"
  },
  "ASTH": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "ATEN": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "ATMU": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.4,
+  "fetched": "2026-12-12"
  },
  "ATO": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.3333333333333333,
+  "fetched": "2026-12-12"
  },
  "ATR": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "AUB": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.19642857142857142,
+  "fetched": "2026-12-12"
  },
  "AVAV": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.12637362637362637,
+  "fetched": "2026-12-12"
  },
  "AVGO": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": 0.5,
+  "fetched": "2026-12-12"
  },
  "AVT": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "AVTR": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": 0.06818181818181818,
+  "fetched": "2026-12-12"
  },
  "AVY": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.2857142857142857,
+  "fetched": "2026-12-12"
  },
  "AWI": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.2727272727272727,
+  "fetched": "2026-12-12"
  },
  "AWK": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.75,
+  "fetched": "2026-12-12"
  },
  "AXON": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.7712418300653594,
+  "fetched": "2026-12-12"
  },
  "AXP": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.4666666666666667,
+  "fetched": "2026-12-12"
  },
  "AZO": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.0,
+  "fetched": "2026-12-12"
  },
  "AZTA": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "AZZ": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.5555555555555556,
+  "fetched": "2026-12-12"
  },
  "BA": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "BAC": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.9230769230769231,
+  "fetched": "2026-12-12"
  },
  "BAH": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "BALL": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.8571428571428572,
+  "fetched": "2026-12-12"
  },
  "BANC": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.5,
+  "fetched": "2026-12-12"
  },
  "BANF": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.6666666666666666,
+  "fetched": "2026-12-12"
  },
  "BANR": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.6333333333333333,
+  "fetched": "2026-12-12"
  },
  "BAX": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.36363636363636365,
+  "fetched": "2026-12-12"
  },
  "BBT": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "BBWI": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.5714285714285714,
+  "fetched": "2026-12-12"
  },
  "BBY": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.875,
+  "fetched": "2026-12-12"
  },
  "BCC": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "BCO": {
   "net": null,
@@ -2008,228 +2008,228 @@
   "fetched": "2026-12-04"
  },
  "BDC": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.16666666666666666,
+  "fetched": "2026-12-12"
  },
  "BDX": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "BF.B": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": -0.6666666666666666,
+  "fetched": "2026-12-12"
  },
  "BFAM": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "BFS": {
   "net": null,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "BG": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.4,
+  "fetched": "2026-12-12"
  },
  "BGC": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "BHE": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "BHF": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": -0.25,
+  "fetched": "2026-12-12"
  },
  "BILL": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.9375,
+  "fetched": "2026-12-12"
  },
  "BIO": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "BJ": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.6695906432748537,
+  "fetched": "2026-12-12"
  },
  "BKR": {
   "net": null,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "BKU": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.1904761904761905,
+  "fetched": "2026-12-12"
  },
  "BL": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.5757575757575758,
+  "fetched": "2026-12-12"
  },
  "BLFS": {
   "net": -1.0,
   "fetched": "2026-09-27"
  },
  "BLKB": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.33333333333333337,
+  "fetched": "2026-12-12"
  },
  "BMI": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "BMRN": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "BOH": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.7142857142857143,
+  "fetched": "2026-12-12"
  },
  "BOOT": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.8888888888888888,
+  "fetched": "2026-12-12"
  },
  "BOX": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "BR": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.023809523809523836,
+  "fetched": "2026-12-12"
  },
  "BRC": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "BRK.B": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": 0.6666666666666666,
+  "fetched": "2026-12-12"
  },
  "BRKR": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.09999999999999998,
+  "fetched": "2026-12-12"
  },
  "BRO": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.6875,
+  "fetched": "2026-12-12"
  },
  "BROS": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "BRX": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "BSX": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.75,
+  "fetched": "2026-12-12"
  },
  "BSY": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.39010989010989006,
+  "fetched": "2026-12-12"
  },
  "BTSG": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.7619047619047619,
+  "fetched": "2026-12-12"
  },
  "BTU": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "BWXT": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.04195804195804195,
+  "fetched": "2026-12-12"
  },
  "BXMT": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": 0.16666666666666666,
+  "fetched": "2026-12-12"
  },
  "BYD": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.16666666666666666,
+  "fetched": "2026-12-12"
  },
  "C": {
   "net": 0.5,
-  "fetched": "2026-11-20"
+  "fetched": "2026-12-12"
  },
  "CAG": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.125,
+  "fetched": "2026-12-12"
  },
  "CAH": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.2727272727272727,
+  "fetched": "2026-12-12"
  },
  "CALM": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "CALX": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.4,
+  "fetched": "2026-12-12"
  },
  "CAR": {
   "net": null,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "CARG": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "CARR": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.7826086956521738,
+  "fetched": "2026-12-12"
  },
  "CASH": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "CASY": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.5,
+  "fetched": "2026-12-12"
  },
  "CAT": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.5447368421052632,
+  "fetched": "2026-12-12"
  },
  "CB": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.8571428571428572,
+  "fetched": "2026-12-12"
  },
  "CBOE": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "CBRE": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "CBSH": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": -0.3,
+  "fetched": "2026-12-12"
  },
  "CBT": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.5,
+  "fetched": "2026-12-12"
  },
  "CBU": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.08333333333333334,
+  "fetched": "2026-12-12"
  },
  "CC": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "CCI": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.6666666666666666,
+  "fetched": "2026-12-12"
  },
  "CCK": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": -0.2727272727272727,
+  "fetched": "2026-12-12"
  },
  "CCL": {
   "net": null,
@@ -2240,116 +2240,116 @@
   "fetched": "2026-10-23"
  },
  "CCS": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "CDNS": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.9,
+  "fetched": "2026-12-12"
  },
  "CDP": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.0,
+  "fetched": "2026-12-12"
  },
  "CDW": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.8,
+  "fetched": "2026-12-12"
  },
  "CE": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.6948529411764706,
+  "fetched": "2026-12-12"
  },
  "CEG": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.0,
+  "fetched": "2026-12-12"
  },
  "CELH": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.3888888888888889,
+  "fetched": "2026-12-12"
  },
  "CENT": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "CENTA": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "CERT": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.375,
+  "fetched": "2026-12-12"
  },
  "CFFN": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.5,
+  "fetched": "2026-12-12"
  },
  "CFG": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.5272727272727272,
+  "fetched": "2026-12-12"
  },
  "CFR": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.6161616161616161,
+  "fetched": "2026-12-12"
  },
  "CG": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.1858974358974359,
+  "fetched": "2026-12-12"
  },
  "CGNX": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.2899159663865546,
+  "fetched": "2026-12-12"
  },
  "CHCO": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "CHD": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.24675324675324675,
+  "fetched": "2026-12-12"
  },
  "CHDN": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.5892857142857143,
+  "fetched": "2026-12-12"
  },
  "CHE": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.5,
+  "fetched": "2026-12-12"
  },
  "CHH": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.2222222222222222,
+  "fetched": "2026-12-12"
  },
  "CHRW": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.2857142857142857,
+  "fetched": "2026-12-12"
  },
  "CHTR": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "CHWY": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.16666666666666666,
+  "fetched": "2026-12-12"
  },
  "CI": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.0,
+  "fetched": "2026-12-12"
  },
  "CINF": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.75,
+  "fetched": "2026-12-12"
  },
  "CL": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.6666666666666666,
+  "fetched": "2026-12-12"
  },
  "CLF": {
   "net": null,
-  "fetched": "2026-11-27"
+  "fetched": "2026-12-12"
  },
  "CLH": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.46153846153846156,
+  "fetched": "2026-12-12"
  },
  "CLSK": {
   "net": null,
@@ -2360,244 +2360,244 @@
   "fetched": "2026-12-04"
  },
  "CMC": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.4,
+  "fetched": "2026-12-12"
  },
  "CMCSA": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.6666666666666666,
+  "fetched": "2026-12-12"
  },
  "CME": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.6461538461538461,
+  "fetched": "2026-12-12"
  },
  "CMI": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "CMS": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.16666666666666669,
+  "fetched": "2026-12-12"
  },
  "CNH": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.07142857142857145,
+  "fetched": "2026-12-12"
  },
  "CNK": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.33333333333333337,
+  "fetched": "2026-12-12"
  },
  "CNM": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.25,
+  "fetched": "2026-12-12"
  },
  "CNMD": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.0,
+  "fetched": "2026-12-12"
  },
  "CNO": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "CNP": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.2222222222222222,
+  "fetched": "2026-12-12"
  },
  "CNR": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.5,
+  "fetched": "2026-12-12"
  },
  "CNX": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.07142857142857142,
+  "fetched": "2026-12-12"
  },
  "CNXC": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.0,
+  "fetched": "2026-12-12"
  },
  "CNXN": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "COHR": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "COHU": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.8333333333333333,
+  "fetched": "2026-12-12"
  },
  "COIN": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.09999999999999998,
+  "fetched": "2026-12-12"
  },
  "COLB": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.875,
+  "fetched": "2026-12-12"
  },
  "COLL": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.2857142857142857,
+  "fetched": "2026-12-12"
  },
  "COO": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.8333333333333333,
+  "fetched": "2026-12-12"
  },
  "COP": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "COR": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.11428571428571427,
+  "fetched": "2026-12-12"
  },
  "COST": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "CPAY": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "CPB": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.3333333333333333,
+  "fetched": "2026-12-12"
  },
  "CPF": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.75,
+  "fetched": "2026-12-12"
  },
  "CPK": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.16666666666666666,
+  "fetched": "2026-12-12"
  },
  "CPRT": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "CPT": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "CR": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "CRBG": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": -0.6571428571428571,
+  "fetched": "2026-12-12"
  },
  "CRC": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.5138888888888888,
+  "fetched": "2026-12-12"
  },
  "CRH": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.8571428571428572,
+  "fetched": "2026-12-12"
  },
  "CRK": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.375,
+  "fetched": "2026-12-12"
  },
  "CRM": {
   "net": null,
   "fetched": "2026-11-27"
  },
  "CRS": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.25,
+  "fetched": "2026-12-12"
  },
  "CRUS": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "CRVL": {
   "net": null,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "CRWD": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "CSCO": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.8754578754578755,
+  "fetched": "2026-12-12"
  },
  "CSGP": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.0,
+  "fetched": "2026-12-12"
  },
  "CSR": {
   "net": null,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "CTAS": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.75,
+  "fetched": "2026-12-12"
  },
  "CTRE": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.5,
+  "fetched": "2026-12-12"
  },
  "CTS": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "CTSH": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.19696969696969696,
+  "fetched": "2026-12-12"
  },
  "CTVA": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": -0.5,
+  "fetched": "2026-12-12"
  },
  "CUBE": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "CUBI": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.75,
+  "fetched": "2026-12-12"
  },
  "CURB": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.5,
+  "fetched": "2026-12-12"
  },
  "CUZ": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "CVBF": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.16666666666666666,
+  "fetched": "2026-12-12"
  },
  "CVCO": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "CVI": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": 0.5,
+  "fetched": "2026-12-12"
  },
  "CVLT": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.7058823529411764,
+  "fetched": "2026-12-12"
  },
  "CVNA": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.15555555555555556,
+  "fetched": "2026-12-12"
  },
  "CVS": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.0,
+  "fetched": "2026-12-12"
  },
  "CVSA": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.0,
+  "fetched": "2026-12-12"
  },
  "CVX": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.44999999999999996,
+  "fetched": "2026-12-12"
  },
  "CW": {
   "net": null,
@@ -2608,324 +2608,324 @@
   "fetched": "2026-12-04"
  },
  "CWK": {
-  "net": -1.0,
-  "fetched": "2026-11-20"
+  "net": -0.625,
+  "fetched": "2026-12-12"
  },
  "CWST": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.3888888888888889,
+  "fetched": "2026-12-12"
  },
  "CXM": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "CXT": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.14285714285714288,
+  "fetched": "2026-12-12"
  },
  "CXW": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "CYTK": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.4375,
+  "fetched": "2026-12-12"
  },
  "CZR": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "DAL": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.22857142857142856,
+  "fetched": "2026-12-12"
  },
  "DAN": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": 0.3,
+  "fetched": "2026-12-12"
  },
  "DASH": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "DBD": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.33333333333333337,
+  "fetched": "2026-12-12"
  },
  "DBX": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.0,
+  "fetched": "2026-12-12"
  },
  "DCH": {
   "net": -0.8,
   "fetched": "2026-10-16"
  },
  "DCI": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "DCOM": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": 0.25,
+  "fetched": "2026-12-12"
  },
  "DDOG": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.972972972972973,
+  "fetched": "2026-12-12"
  },
  "DE": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "DEA": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "DECK": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.09473684210526317,
+  "fetched": "2026-12-12"
  },
  "DEI": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "DFH": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "DFIN": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "DGX": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.6375,
+  "fetched": "2026-12-12"
  },
  "DHI": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "DHR": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.0,
+  "fetched": "2026-12-12"
  },
  "DIOD": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "DKS": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.5555555555555556,
+  "fetched": "2026-12-12"
  },
  "DLB": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "DMC": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.0,
+  "fetched": "2026-12-12"
  },
  "DNOW": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "DOCN": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": 0.6153846153846154,
+  "fetched": "2026-12-12"
  },
  "DOCS": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "DOCU": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "DORM": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.6666666666666666,
+  "fetched": "2026-12-12"
  },
  "DOV": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.024999999999999994,
+  "fetched": "2026-12-12"
  },
  "DOW": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.6523809523809523,
+  "fetched": "2026-12-12"
  },
  "DPZ": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.1043478260869565,
+  "fetched": "2026-12-12"
  },
  "DRI": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.5,
+  "fetched": "2026-12-12"
  },
  "DT": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": -0.5,
+  "fetched": "2026-12-12"
  },
  "DTE": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.06666666666666665,
+  "fetched": "2026-12-12"
  },
  "DTM": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.16666666666666666,
+  "fetched": "2026-12-12"
  },
  "DUK": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.2222222222222222,
+  "fetched": "2026-12-12"
  },
  "DUOL": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.16666666666666666,
+  "fetched": "2026-12-12"
  },
  "DV": {
   "net": null,
   "fetched": "2026-11-27"
  },
  "DVA": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.6666666666666666,
+  "fetched": "2026-12-12"
  },
  "DVN": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.3508771929824561,
+  "fetched": "2026-12-12"
  },
  "DXC": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "DXPE": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "DY": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.5,
+  "fetched": "2026-12-12"
  },
  "EBAY": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.9523809523809523,
+  "fetched": "2026-12-12"
  },
  "EBC": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.8333333333333333,
+  "fetched": "2026-12-12"
  },
  "ECHO": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "ECL": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.13445378151260504,
+  "fetched": "2026-12-12"
  },
  "ED": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.04999999999999999,
+  "fetched": "2026-12-12"
  },
  "EEFT": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.33333333333333337,
+  "fetched": "2026-12-12"
  },
  "EFOR": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.5714285714285714,
+  "fetched": "2026-12-12"
  },
  "EFX": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.8823529411764706,
+  "fetched": "2026-12-12"
  },
  "EGBN": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "EGP": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "EHC": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.4444444444444444,
+  "fetched": "2026-12-12"
  },
  "EIG": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "ELAN": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.034090909090909116,
+  "fetched": "2026-12-12"
  },
  "ELF": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.26315789473684215,
+  "fetched": "2026-12-12"
  },
  "ELS": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.33333333333333337,
+  "fetched": "2026-12-12"
  },
  "ELV": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.05263157894736842,
+  "fetched": "2026-12-12"
  },
  "EMR": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": -0.16727272727272727,
+  "fetched": "2026-12-12"
  },
  "ENOV": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.16666666666666669,
+  "fetched": "2026-12-12"
  },
  "ENPH": {
   "net": null,
   "fetched": "2026-11-27"
  },
  "ENR": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "ENSG": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "ENTG": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "EOG": {
   "net": null,
   "fetched": "2026-11-27"
  },
  "EPAC": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.75,
+  "fetched": "2026-12-12"
  },
  "EPAM": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.7708978328173375,
+  "fetched": "2026-12-12"
  },
  "EPC": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.6,
+  "fetched": "2026-12-12"
  },
  "EPR": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.75,
+  "fetched": "2026-12-12"
  },
  "EPRT": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.0,
+  "fetched": "2026-12-12"
  },
  "EQH": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.4464285714285714,
+  "fetched": "2026-12-12"
  },
  "EQIX": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.6666666666666666,
+  "fetched": "2026-12-12"
  },
  "EQT": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.4602272727272727,
+  "fetched": "2026-12-12"
  },
  "ERIE": {
   "net": null,
@@ -2936,364 +2936,364 @@
   "fetched": "2026-12-04"
  },
  "ESAB": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.7222222222222222,
+  "fetched": "2026-12-12"
  },
  "ESE": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "ESI": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.8571428571428572,
+  "fetched": "2026-12-12"
  },
  "ESNT": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.2,
+  "fetched": "2026-12-12"
  },
  "ESS": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "ETN": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.8333333333333333,
+  "fetched": "2026-12-12"
  },
  "ETR": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.375,
+  "fetched": "2026-12-12"
  },
  "ETSY": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.6319444444444444,
+  "fetched": "2026-12-12"
  },
  "EVR": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.625,
+  "fetched": "2026-12-12"
  },
  "EVRG": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.25,
+  "fetched": "2026-12-12"
  },
  "EVTC": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "EW": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.14285714285714285,
+  "fetched": "2026-12-12"
  },
  "EWBC": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.6523809523809523,
+  "fetched": "2026-12-12"
  },
  "EXC": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "EXE": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.1,
+  "fetched": "2026-12-12"
  },
  "EXLS": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.8333333333333333,
+  "fetched": "2026-12-12"
  },
  "EXP": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "EXPO": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "EXR": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.6666666666666666,
+  "fetched": "2026-12-12"
  },
  "EXTR": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "EYE": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "FA": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": 0.16666666666666669,
+  "fetched": "2026-12-12"
  },
  "FANG": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.5066666666666667,
+  "fetched": "2026-12-12"
  },
  "FAST": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "FBIN": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.8888888888888888,
+  "fetched": "2026-12-12"
  },
  "FBK": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.5,
+  "fetched": "2026-12-12"
  },
  "FBNC": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "FBRT": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "FCF": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.5,
+  "fetched": "2026-12-12"
  },
  "FCN": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.0,
+  "fetched": "2026-12-12"
  },
  "FCPT": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "FDS": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": 0.3333333333333333,
+  "fetched": "2026-12-12"
  },
  "FDXF": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "FE": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.0,
+  "fetched": "2026-12-12"
  },
  "FELE": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.5,
+  "fetched": "2026-12-12"
  },
  "FERG": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.44047619047619047,
+  "fetched": "2026-12-12"
  },
  "FFBC": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.3333333333333333,
+  "fetched": "2026-12-12"
  },
  "FFIN": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "FG": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "FHB": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.4444444444444444,
+  "fetched": "2026-12-12"
  },
  "FHN": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": 0.07692307692307693,
+  "fetched": "2026-12-12"
  },
  "FIBK": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.09523809523809523,
+  "fetched": "2026-12-12"
  },
  "FICO": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.7598684210526316,
+  "fetched": "2026-12-12"
  },
  "FIS": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "FISV": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.1499250374812594,
+  "fetched": "2026-12-12"
  },
  "FITB": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.3333333333333333,
+  "fetched": "2026-12-12"
  },
  "FIVN": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.9473684210526316,
+  "fetched": "2026-12-12"
  },
  "FIZZ": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "FLEX": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "FLG": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "FLO": {
   "net": null,
   "fetched": "2026-11-27"
  },
  "FLR": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.22857142857142856,
+  "fetched": "2026-12-12"
  },
  "FLS": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.0,
+  "fetched": "2026-12-12"
  },
  "FMC": {
   "net": -1.0,
   "fetched": "2026-11-13"
  },
  "FN": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "FNB": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.4666666666666667,
+  "fetched": "2026-12-12"
  },
  "FND": {
   "net": -0.9047619047619048,
-  "fetched": "2026-11-20"
+  "fetched": "2026-12-12"
  },
  "FNF": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "FOUR": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.9565217391304348,
+  "fetched": "2026-12-12"
  },
  "FOXF": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "FRPT": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.0,
+  "fetched": "2026-12-12"
  },
  "FSS": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "FTV": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.9166666666666667,
+  "fetched": "2026-12-12"
  },
  "FUL": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.2857142857142857,
+  "fetched": "2026-12-12"
  },
  "FULT": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.8571428571428572,
+  "fetched": "2026-12-12"
  },
  "FUN": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "G": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.24242424242424246,
+  "fetched": "2026-12-12"
  },
  "GATX": {
   "net": null,
   "fetched": "2026-11-27"
  },
  "GBCI": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.3333333333333333,
+  "fetched": "2026-12-12"
  },
  "GBX": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "GD": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "GDDY": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.7166666666666667,
+  "fetched": "2026-12-12"
  },
  "GE": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.7142857142857143,
+  "fetched": "2026-12-12"
  },
  "GEHC": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.07692307692307693,
+  "fetched": "2026-12-12"
  },
  "GEN": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.8,
+  "fetched": "2026-12-12"
  },
  "GEO": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "GEV": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.7090909090909091,
+  "fetched": "2026-12-12"
  },
  "GFF": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.38095238095238093,
+  "fetched": "2026-12-12"
  },
  "GGG": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "GHC": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "GILD": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "GIS": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.6666666666666666,
+  "fetched": "2026-12-12"
  },
  "GL": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "GLPI": {
   "net": null,
   "fetched": "2026-11-27"
  },
  "GLW": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.7375,
+  "fetched": "2026-12-12"
  },
  "GME": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "GNRC": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.4285714285714286,
+  "fetched": "2026-12-12"
  },
  "GNTX": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "GNW": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "GO": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.3939393939393939,
+  "fetched": "2026-12-12"
  },
  "GOLF": {
   "net": null,
@@ -3304,196 +3304,196 @@
   "fetched": "2026-12-04"
  },
  "GOOGL": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.7368421052631579,
+  "fetched": "2026-12-12"
  },
  "GPC": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "GPI": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.42727272727272725,
+  "fetched": "2026-12-12"
  },
  "GPK": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.625,
+  "fetched": "2026-12-12"
  },
  "GPN": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.09401709401709402,
+  "fetched": "2026-12-12"
  },
  "GPOR": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.047619047619047616,
+  "fetched": "2026-12-12"
  },
  "GRBK": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "GS": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.638095238095238,
+  "fetched": "2026-12-12"
  },
  "GSHD": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.6904761904761905,
+  "fetched": "2026-12-12"
  },
  "GT": {
   "net": -0.1904761904761905,
   "fetched": "2026-09-27"
  },
  "GTES": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.25,
+  "fetched": "2026-12-12"
  },
  "GTY": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "GWRE": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "GWW": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "GXO": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": 0.48214285714285715,
+  "fetched": "2026-12-12"
  },
  "HAFC": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "HAL": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.019607843137254888,
+  "fetched": "2026-12-12"
  },
  "HAYW": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.125,
+  "fetched": "2026-12-12"
  },
  "HBAN": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "HCA": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.5789473684210527,
+  "fetched": "2026-12-12"
  },
  "HD": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.7023809523809523,
+  "fetched": "2026-12-12"
  },
  "HE": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "HFWA": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.16666666666666666,
+  "fetched": "2026-12-12"
  },
  "HGV": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.10000000000000003,
+  "fetched": "2026-12-12"
  },
  "HIG": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.14615384615384613,
+  "fetched": "2026-12-12"
  },
  "HII": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.6666666666666666,
+  "fetched": "2026-12-12"
  },
  "HIMS": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "HIW": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "HLI": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": 0.65,
+  "fetched": "2026-12-12"
  },
  "HLT": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.5789473684210527,
+  "fetched": "2026-12-12"
  },
  "HMN": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.0,
+  "fetched": "2026-12-12"
  },
  "HNI": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.0,
+  "fetched": "2026-12-12"
  },
  "HOG": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.7424242424242424,
+  "fetched": "2026-12-12"
  },
  "HOMB": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "HON": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.7619047619047619,
+  "fetched": "2026-12-12"
  },
  "HONA": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.09999999999999998,
+  "fetched": "2026-12-12"
  },
  "HOOD": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.6111111111111112,
+  "fetched": "2026-12-12"
  },
  "HOPE": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.6,
+  "fetched": "2026-12-12"
  },
  "HQY": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.07142857142857145,
+  "fetched": "2026-12-12"
  },
  "HR": {
   "net": -1.0,
-  "fetched": "2026-11-20"
+  "fetched": "2026-12-12"
  },
  "HRL": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.0,
+  "fetched": "2026-12-12"
  },
  "HSIC": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.18181818181818182,
+  "fetched": "2026-12-12"
  },
  "HSTM": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.0,
+  "fetched": "2026-12-12"
  },
  "HSY": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.0,
+  "fetched": "2026-12-12"
  },
  "HTH": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.5,
+  "fetched": "2026-12-12"
  },
  "HUBB": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.14743589743589747,
+  "fetched": "2026-12-12"
  },
  "HUBG": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "HUBS": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.041666666666666685,
+  "fetched": "2026-12-12"
  },
  "HUM": {
   "net": null,
@@ -3504,140 +3504,140 @@
   "fetched": "2026-12-04"
  },
  "HWKN": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "HWM": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "HXL": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.16666666666666666,
+  "fetched": "2026-12-12"
  },
  "IART": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "IBM": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.28484848484848485,
+  "fetched": "2026-12-12"
  },
  "IBOC": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.0,
+  "fetched": "2026-12-12"
  },
  "IBP": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": -0.8090909090909091,
+  "fetched": "2026-12-12"
  },
  "ICE": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.08333333333333334,
+  "fetched": "2026-12-12"
  },
  "ICHR": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "IDA": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.0,
+  "fetched": "2026-12-12"
  },
  "IDXX": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.0,
+  "fetched": "2026-12-12"
  },
  "IEX": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "IFF": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.5734265734265734,
+  "fetched": "2026-12-12"
  },
  "INDB": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.7142857142857143,
+  "fetched": "2026-12-12"
  },
  "INDV": {
   "net": 1.0,
   "fetched": "2026-10-23"
  },
  "INGR": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "INSP": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.4444444444444444,
+  "fetched": "2026-12-12"
  },
  "INTC": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": -0.8333333333333333,
+  "fetched": "2026-12-12"
  },
  "INTU": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.35,
+  "fetched": "2026-12-12"
  },
  "INVA": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.8,
+  "fetched": "2026-12-12"
  },
  "INVH": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.5,
+  "fetched": "2026-12-12"
  },
  "IP": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "IPAR": {
-  "net": -0.6666666666666666,
-  "fetched": "2026-11-20"
+  "net": -0.5,
+  "fetched": "2026-12-12"
  },
  "IPGP": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.0,
+  "fetched": "2026-12-12"
  },
  "IQV": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.33333333333333337,
+  "fetched": "2026-12-12"
  },
  "IR": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "IRM": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.3333333333333333,
+  "fetched": "2026-12-12"
  },
  "IRT": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "ISRG": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.9166666666666667,
+  "fetched": "2026-12-12"
  },
  "IT": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.23076923076923078,
+  "fetched": "2026-12-12"
  },
  "ITGR": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "ITRI": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.0,
+  "fetched": "2026-12-12"
  },
  "ITT": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "ITW": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.788888888888889,
+  "fetched": "2026-12-12"
  },
  "IVT": {
   "net": null,
@@ -3652,76 +3652,76 @@
   "fetched": "2026-12-04"
  },
  "JBL": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "JBSS": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "JBTM": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "JCI": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.7946428571428572,
+  "fetched": "2026-12-12"
  },
  "JEF": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.0,
+  "fetched": "2026-12-12"
  },
  "JJSF": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "JNJ": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.16666666666666666,
+  "fetched": "2026-12-12"
  },
  "JPM": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.4777777777777778,
+  "fetched": "2026-12-12"
  },
  "JXN": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "KAI": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": 0.0,
+  "fetched": "2026-12-12"
  },
  "KBH": {
   "net": null,
   "fetched": "2026-11-27"
  },
  "KBR": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.14285714285714288,
+  "fetched": "2026-12-12"
  },
  "KD": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.43333333333333335,
+  "fetched": "2026-12-12"
  },
  "KDP": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.2666666666666667,
+  "fetched": "2026-12-12"
  },
  "KEY": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.75,
+  "fetched": "2026-12-12"
  },
  "KEYS": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": 0.9166666666666667,
+  "fetched": "2026-12-12"
  },
  "KFY": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "KGS": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.33333333333333337,
+  "fetched": "2026-12-12"
  },
  "KHC": {
   "net": null,
@@ -3729,199 +3729,199 @@
  },
  "KIM": {
   "net": null,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "KKR": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.6396761133603239,
+  "fetched": "2026-12-12"
  },
  "KLAC": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "KLIC": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "KMB": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.8571428571428572,
+  "fetched": "2026-12-12"
  },
  "KMI": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.19999999999999998,
+  "fetched": "2026-12-12"
  },
  "KMPR": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.33333333333333337,
+  "fetched": "2026-12-12"
  },
  "KMX": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.4583333333333333,
+  "fetched": "2026-12-12"
  },
  "KN": {
   "net": null,
   "fetched": "2026-11-27"
  },
  "KNF": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "KNSL": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.45454545454545453,
+  "fetched": "2026-12-12"
  },
  "KNTK": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "KNX": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.3391812865497076,
+  "fetched": "2026-12-12"
  },
  "KO": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.75,
+  "fetched": "2026-12-12"
  },
  "KR": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.2,
+  "fetched": "2026-12-12"
  },
  "KRC": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "KRMN": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "KSS": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": 0.8090909090909091,
+  "fetched": "2026-12-12"
  },
  "KTB": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "KTOS": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.04887218045112782,
+  "fetched": "2026-12-12"
  },
  "KVUE": {
   "net": -0.3333333333333333,
   "fetched": "2026-10-23"
  },
  "KWR": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.16666666666666666,
+  "fetched": "2026-12-12"
  },
  "L": {
   "net": null,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "LAD": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "LAUR": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.5,
+  "fetched": "2026-12-12"
  },
  "LAZ": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.3333333333333333,
+  "fetched": "2026-12-12"
  },
  "LBRT": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.75,
+  "fetched": "2026-12-12"
  },
  "LEA": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.0641025641025641,
+  "fetched": "2026-12-12"
  },
  "LECO": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "LEN": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "LEU": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "LFUS": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "LGIH": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "LGND": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": 0.5555555555555556,
+  "fetched": "2026-12-12"
  },
  "LH": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.6458333333333333,
+  "fetched": "2026-12-12"
  },
  "LHX": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.7424242424242424,
+  "fetched": "2026-12-12"
  },
  "LIF": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.0,
+  "fetched": "2026-12-12"
  },
  "LII": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "LIN": {
-  "net": -0.05882352941176472,
-  "fetched": "2026-11-20"
+  "net": -0.014005602240896364,
+  "fetched": "2026-12-12"
  },
  "LIVN": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.0,
+  "fetched": "2026-12-12"
  },
  "LKFN": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "LKQ": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "LLY": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.6956521739130435,
+  "fetched": "2026-12-12"
  },
  "LMAT": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "LMT": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": 0.01568627450980392,
+  "fetched": "2026-12-12"
  },
  "LNC": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "LNN": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": -0.5,
+  "fetched": "2026-12-12"
  },
  "LNT": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.25,
+  "fetched": "2026-12-12"
  },
  "LOPE": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "LOW": {
   "net": null,
@@ -3932,20 +3932,20 @@
   "fetched": "2026-11-27"
  },
  "LRN": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.0,
+  "fetched": "2026-12-12"
  },
  "LSCC": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "LSTR": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.2777777777777778,
+  "fetched": "2026-12-12"
  },
  "LTH": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": 0.40476190476190477,
+  "fetched": "2026-12-12"
  },
  "LULU": {
   "net": null,
@@ -3964,40 +3964,40 @@
   "fetched": "2026-11-27"
  },
  "LW": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "LXP": {
   "net": null,
   "fetched": "2026-10-23"
  },
  "LYFT": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": -0.7083333333333333,
+  "fetched": "2026-12-12"
  },
  "LYV": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.4166666666666667,
+  "fetched": "2026-12-12"
  },
  "LZ": {
   "net": null,
   "fetched": "2026-11-06"
  },
  "LZB": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "MA": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.04375000000000001,
+  "fetched": "2026-12-12"
  },
  "MAA": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.33333333333333337,
+  "fetched": "2026-12-12"
  },
  "MAC": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "MARA": {
   "net": null,
@@ -4008,248 +4008,248 @@
   "fetched": "2026-12-04"
  },
  "MAT": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.09090909090909088,
+  "fetched": "2026-12-12"
  },
  "MATW": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.0,
+  "fetched": "2026-12-12"
  },
  "MBC": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.5,
+  "fetched": "2026-12-12"
  },
  "MC": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.7777777777777778,
+  "fetched": "2026-12-12"
  },
  "MCD": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.3214285714285714,
+  "fetched": "2026-12-12"
  },
  "MCHP": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.5021739130434782,
+  "fetched": "2026-12-12"
  },
  "MCK": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": 0.7272727272727273,
+  "fetched": "2026-12-12"
  },
  "MCO": {
   "net": null,
   "fetched": "2026-11-27"
  },
  "MCRI": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "MDLZ": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.1517857142857143,
+  "fetched": "2026-12-12"
  },
  "MDT": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "MET": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.28205128205128205,
+  "fetched": "2026-12-12"
  },
  "META": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": 0.06666666666666665,
+  "fetched": "2026-12-12"
  },
  "MGM": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.5666666666666667,
+  "fetched": "2026-12-12"
  },
  "MGY": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.6025641025641025,
+  "fetched": "2026-12-12"
  },
  "MHK": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.6470588235294117,
+  "fetched": "2026-12-12"
  },
  "MHO": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "MIDD": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.9,
+  "fetched": "2026-12-12"
  },
  "MIR": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.4285714285714286,
+  "fetched": "2026-12-12"
  },
  "MKC": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "MKSI": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "MKTX": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.35,
+  "fetched": "2026-12-12"
  },
  "MLM": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.9,
+  "fetched": "2026-12-12"
  },
  "MMI": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "MMM": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.33333333333333337,
+  "fetched": "2026-12-12"
  },
  "MMS": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "MMSI": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.0,
+  "fetched": "2026-12-12"
  },
  "MO": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.5555555555555556,
+  "fetched": "2026-12-12"
  },
  "MOH": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.18269230769230768,
+  "fetched": "2026-12-12"
  },
  "MORN": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "MOS": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "MP": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.5714285714285714,
+  "fetched": "2026-12-12"
  },
  "MPWR": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "MRCY": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "MRP": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.33333333333333337,
+  "fetched": "2026-12-12"
  },
  "MRSH": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.24999999999999997,
+  "fetched": "2026-12-12"
  },
  "MRTN": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "MRVL": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.3,
+  "fetched": "2026-12-12"
  },
  "MS": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.07142857142857142,
+  "fetched": "2026-12-12"
  },
  "MSCI": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.11904761904761904,
+  "fetched": "2026-12-12"
  },
  "MSFT": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.6584564860426929,
+  "fetched": "2026-12-12"
  },
  "MSGS": {
   "net": null,
   "fetched": "2026-11-06"
  },
  "MSM": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.4126984126984127,
+  "fetched": "2026-12-12"
  },
  "MTCH": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.1,
+  "fetched": "2026-12-12"
  },
  "MTD": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.6666666666666666,
+  "fetched": "2026-12-12"
  },
  "MTDR": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.5789473684210527,
+  "fetched": "2026-12-12"
  },
  "MTH": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "MTN": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.5,
+  "fetched": "2026-12-12"
  },
  "MTSI": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "MTUS": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.0,
+  "fetched": "2026-12-12"
  },
  "MTX": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "MTZ": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.45555555555555555,
+  "fetched": "2026-12-12"
  },
  "MUR": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.46153846153846156,
+  "fetched": "2026-12-12"
  },
  "MWA": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.33333333333333337,
+  "fetched": "2026-12-12"
  },
  "MXL": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "MZTI": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "NATL": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "NAVI": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "NBHC": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "NBTB": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.15,
+  "fetched": "2026-12-12"
  },
  "NCLH": {
-  "net": 0.4,
-  "fetched": "2026-11-20"
+  "net": 0.47058823529411764,
+  "fetched": "2026-12-12"
  },
  "NDAQ": {
   "net": null,
@@ -4260,132 +4260,132 @@
   "fetched": "2026-12-04"
  },
  "NE": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.33333333333333337,
+  "fetched": "2026-12-12"
  },
  "NEE": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.5,
+  "fetched": "2026-12-12"
  },
  "NEO": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.25,
+  "fetched": "2026-12-12"
  },
  "NFLX": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.4,
+  "fetched": "2026-12-12"
  },
  "NHC": {
   "net": null,
-  "fetched": "2026-11-27"
+  "fetched": "2026-12-12"
  },
  "NHI": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "NI": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "NIC": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "NKE": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.26666666666666666,
+  "fetched": "2026-12-12"
  },
  "NMIH": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "NNN": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.5,
+  "fetched": "2026-12-12"
  },
  "NOC": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.4444444444444444,
+  "fetched": "2026-12-12"
  },
  "NOG": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.7321428571428572,
+  "fetched": "2026-12-12"
  },
  "NOV": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.4583333333333333,
+  "fetched": "2026-12-12"
  },
  "NOVT": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "NOW": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.8446969696969697,
+  "fetched": "2026-12-12"
  },
  "NPK": {
   "net": null,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "NPO": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "NRG": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.4666666666666667,
+  "fetched": "2026-12-12"
  },
  "NSP": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.4,
+  "fetched": "2026-12-12"
  },
  "NSSC": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "NTNX": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.9285714285714286,
+  "fetched": "2026-12-12"
  },
  "NTST": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.33333333333333337,
+  "fetched": "2026-12-12"
  },
  "NVDA": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": 0.8456937799043063,
+  "fetched": "2026-12-12"
  },
  "NVR": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "NWBI": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.3333333333333333,
+  "fetched": "2026-12-12"
  },
  "NXPI": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.4759725400457666,
+  "fetched": "2026-12-12"
  },
  "NXRT": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "NXST": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "O": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "OC": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "OGE": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.75,
+  "fetched": "2026-12-12"
  },
  "OGN": {
   "net": null,
@@ -4404,8 +4404,8 @@
   "fetched": "2026-12-04"
  },
  "OKTA": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.4054054054054054,
+  "fetched": "2026-12-12"
  },
  "OLED": {
   "net": null,
@@ -4420,84 +4420,84 @@
   "fetched": "2026-09-27"
  },
  "OMC": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.9,
+  "fetched": "2026-12-12"
  },
  "OMCL": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.8571428571428572,
+  "fetched": "2026-12-12"
  },
  "ON": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.9444444444444444,
+  "fetched": "2026-12-12"
  },
  "ONB": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "OPCH": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "OPLN": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": -0.25,
+  "fetched": "2026-12-12"
  },
  "ORCL": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": -0.3384615384615385,
+  "fetched": "2026-12-12"
  },
  "ORI": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.6666666666666666,
+  "fetched": "2026-12-12"
  },
  "ORLY": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.7142857142857143,
+  "fetched": "2026-12-12"
  },
  "OSIS": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.0,
+  "fetched": "2026-12-12"
  },
  "OSK": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "OSW": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.75,
+  "fetched": "2026-12-12"
  },
  "OTIS": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": -0.45454545454545453,
+  "fetched": "2026-12-12"
  },
  "OVV": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "OXY": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.4887218045112782,
+  "fetched": "2026-12-12"
  },
  "OZK": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.625,
+  "fetched": "2026-12-12"
  },
  "P": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.9444444444444444,
+  "fetched": "2026-12-12"
  },
  "PAG": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.55,
+  "fetched": "2026-12-12"
  },
  "PAHC": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "PANW": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.8918918918918919,
+  "fetched": "2026-12-12"
  },
  "PATH": {
   "net": null,
@@ -4508,292 +4508,292 @@
   "fetched": "2026-12-04"
  },
  "PAYO": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "PAYX": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.5833333333333334,
+  "fetched": "2026-12-12"
  },
  "PB": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.48351648351648346,
+  "fetched": "2026-12-12"
  },
  "PBH": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.875,
+  "fetched": "2026-12-12"
  },
  "PCRX": {
   "net": 0.0,
   "fetched": "2026-11-13"
  },
  "PCTY": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.9333333333333333,
+  "fetched": "2026-12-12"
  },
  "PDFS": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "PECO": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "PEG": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.6,
+  "fetched": "2026-12-12"
  },
  "PEGA": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "PEN": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.5142857142857142,
+  "fetched": "2026-12-12"
  },
  "PENG": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "PENN": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.04999999999999999,
+  "fetched": "2026-12-12"
  },
  "PEP": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "PFBC": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "PFE": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.4666666666666667,
+  "fetched": "2026-12-12"
  },
  "PFG": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "PFGC": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.6071428571428572,
+  "fetched": "2026-12-12"
  },
  "PG": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": -0.5,
+  "fetched": "2026-12-12"
  },
  "PGNY": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.75,
+  "fetched": "2026-12-12"
  },
  "PGR": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.10476190476190475,
+  "fetched": "2026-12-12"
  },
  "PH": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "PHIN": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.6,
+  "fetched": "2026-12-12"
  },
  "PHM": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "PI": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "PII": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.08333333333333331,
+  "fetched": "2026-12-12"
  },
  "PINS": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.9444444444444444,
+  "fetched": "2026-12-12"
  },
  "PIPR": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "PJT": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.0,
+  "fetched": "2026-12-12"
  },
  "PKG": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.6904761904761905,
+  "fetched": "2026-12-12"
  },
  "PLAB": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "PLD": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "PLMR": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": 0.16666666666666669,
+  "fetched": "2026-12-12"
  },
  "PLNT": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.6948051948051948,
+  "fetched": "2026-12-12"
  },
  "PLTR": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.9444444444444444,
+  "fetched": "2026-12-12"
  },
  "PLUS": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "PLXS": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "PM": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.75,
+  "fetched": "2026-12-12"
  },
  "PMT": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.4,
+  "fetched": "2026-12-12"
  },
  "PNC": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.36607142857142855,
+  "fetched": "2026-12-12"
  },
  "PNFP": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.36904761904761907,
+  "fetched": "2026-12-12"
  },
  "PNR": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.0,
+  "fetched": "2026-12-12"
  },
  "PODD": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": 0.14285714285714285,
+  "fetched": "2026-12-12"
  },
  "POOL": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.5897435897435898,
+  "fetched": "2026-12-12"
  },
  "POR": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.5,
+  "fetched": "2026-12-12"
  },
  "POST": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.8333333333333333,
+  "fetched": "2026-12-12"
  },
  "POWI": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.5,
+  "fetched": "2026-12-12"
  },
  "POWL": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "PPC": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.55,
+  "fetched": "2026-12-12"
  },
  "PPG": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.14285714285714285,
+  "fetched": "2026-12-12"
  },
  "PPL": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.125,
+  "fetched": "2026-12-12"
  },
  "PPLI": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.5,
+  "fetched": "2026-12-12"
  },
  "PRDO": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": 0.0,
+  "fetched": "2026-12-12"
  },
  "PRGO": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "PRGS": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.0,
+  "fetched": "2026-12-12"
  },
  "PRI": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.6,
+  "fetched": "2026-12-12"
  },
  "PRIM": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.16666666666666669,
+  "fetched": "2026-12-12"
  },
  "PRKS": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "PRSU": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "PRU": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.045454545454545456,
+  "fetched": "2026-12-12"
  },
  "PRVA": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.5142857142857142,
+  "fetched": "2026-12-12"
  },
  "PSA": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "PSKY": {
   "net": -0.5048076923076923,
   "fetched": "2026-09-27"
  },
  "PSMT": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "PSN": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.19696969696969696,
+  "fetched": "2026-12-12"
  },
  "PTC": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.5833333333333333,
+  "fetched": "2026-12-12"
  },
  "PTCT": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "PVH": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "PYPL": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.9473684210526316,
+  "fetched": "2026-12-12"
  },
  "PZZA": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "Q": {
   "net": null,
   "fetched": "2026-12-04"
  },
  "QCOM": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.20977011494252873,
+  "fetched": "2026-12-12"
  },
  "QDEL": {
   "net": null,
@@ -4808,96 +4808,96 @@
   "fetched": "2026-12-04"
  },
  "RAL": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "RAMP": {
   "net": -1.0,
   "fetched": "2026-10-23"
  },
  "RBA": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.25,
+  "fetched": "2026-12-12"
  },
  "RBC": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": 0.6666666666666666,
+  "fetched": "2026-12-12"
  },
  "RCL": {
-  "net": 0.05980861244019137,
-  "fetched": "2026-11-20"
+  "net": 0.18055555555555552,
+  "fetched": "2026-12-12"
  },
  "RCUS": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.3333333333333333,
+  "fetched": "2026-12-12"
  },
  "RDDT": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.04363636363636364,
+  "fetched": "2026-12-12"
  },
  "RDN": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.33333333333333337,
+  "fetched": "2026-12-12"
  },
  "RDNT": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.2571428571428571,
+  "fetched": "2026-12-12"
  },
  "REG": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.5,
+  "fetched": "2026-12-12"
  },
  "REX": {
   "net": null,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "REXR": {
   "net": null,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "REYN": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.4,
+  "fetched": "2026-12-12"
  },
  "REZI": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.0,
+  "fetched": "2026-12-12"
  },
  "RF": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.75,
+  "fetched": "2026-12-12"
  },
  "RGEN": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.14285714285714285,
+  "fetched": "2026-12-12"
  },
  "RH": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.13333333333333333,
+  "fetched": "2026-12-12"
  },
  "RHI": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.14285714285714285,
+  "fetched": "2026-12-12"
  },
  "RJF": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.015384615384615385,
+  "fetched": "2026-12-12"
  },
  "RL": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.4285714285714286,
+  "fetched": "2026-12-12"
  },
  "RLI": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.8333333333333333,
+  "fetched": "2026-12-12"
  },
  "RMBS": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.8571428571428572,
+  "fetched": "2026-12-12"
  },
  "RMD": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.05668016194331982,
+  "fetched": "2026-12-12"
  },
  "RNG": {
   "net": null,
@@ -4908,64 +4908,64 @@
   "fetched": "2026-12-04"
  },
  "ROCK": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.5,
+  "fetched": "2026-12-12"
  },
  "ROG": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "ROIV": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "ROK": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.0692307692307692,
+  "fetched": "2026-12-12"
  },
  "ROL": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "ROP": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": 0.9333333333333333,
+  "fetched": "2026-12-12"
  },
  "RPM": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.8461538461538461,
+  "fetched": "2026-12-12"
  },
  "RRC": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.6444444444444444,
+  "fetched": "2026-12-12"
  },
  "RRR": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "RRX": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.125,
+  "fetched": "2026-12-12"
  },
  "RSG": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.023715415019762848,
+  "fetched": "2026-12-12"
  },
  "RUN": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.75,
+  "fetched": "2026-12-12"
  },
  "RVTY": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.33333333333333337,
+  "fetched": "2026-12-12"
  },
  "RYAN": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.16964285714285715,
+  "fetched": "2026-12-12"
  },
  "RYN": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.0,
+  "fetched": "2026-12-12"
  },
  "SAFE": {
   "net": null,
@@ -4973,23 +4973,23 @@
  },
  "SAFT": {
   "net": null,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "SAH": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.8888888888888888,
+  "fetched": "2026-12-12"
  },
  "SAIA": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.37543859649122807,
+  "fetched": "2026-12-12"
  },
  "SANM": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "SARO": {
   "net": 0.5571428571428572,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "SBAC": {
   "net": 0.6,
@@ -4997,11 +4997,11 @@
  },
  "SBCF": {
   "net": -0.6666666666666666,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "SBRA": {
   "net": -1.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "SBSI": {
   "net": 1.0,
@@ -5009,43 +5009,43 @@
  },
  "SCHL": {
   "net": -0.5,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "SCHW": {
-  "net": -0.4901960784313726,
-  "fetched": "2026-12-04"
+  "net": -0.6666666666666666,
+  "fetched": "2026-12-12"
  },
  "SCI": {
   "net": -1.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "SCL": {
   "net": null,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "SCSC": {
   "net": 0.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "SDGR": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "SEDG": {
   "net": -1.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "SEI": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": -0.02857142857142858,
+  "fetched": "2026-12-12"
  },
  "SFBS": {
   "net": -1.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "SFM": {
   "net": -1.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "SFNC": {
   "net": 0.8,
@@ -5053,63 +5053,63 @@
  },
  "SGI": {
   "net": -1.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "SHAK": {
   "net": 0.8045454545454545,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "SHC": {
   "net": -0.6666666666666666,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "SHEN": {
   "net": -0.5,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "SHW": {
   "net": -0.5961538461538461,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "SIGI": {
   "net": 0.4285714285714286,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "SIRI": {
   "net": -0.4,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "SITM": {
   "net": 1.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "SJM": {
   "net": 0.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "SKT": {
   "net": 0.5,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "SKY": {
-  "net": -0.5833333333333333,
-  "fetched": "2026-12-04"
+  "net": -0.6333333333333333,
+  "fetched": "2026-12-12"
  },
  "SKYW": {
   "net": -0.25,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "SLAB": {
   "net": 1.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "SLG": {
   "net": null,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "SLGN": {
   "net": 0.5,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "SLM": {
   "net": -1.0,
@@ -5117,11 +5117,11 @@
  },
  "SLVM": {
   "net": -0.16666666666666666,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "SMG": {
   "net": -0.4,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "SMP": {
   "net": 0.33333333333333337,
@@ -5133,95 +5133,95 @@
  },
  "SMTC": {
   "net": 0.6794871794871795,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "SNA": {
   "net": -0.875,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "SNEX": {
-  "net": 1.0,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "SNPS": {
   "net": 1.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "SNX": {
   "net": 1.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "SO": {
   "net": -0.06666666666666665,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "SOLS": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": 0.0,
+  "fetched": "2026-12-12"
  },
  "SOLV": {
   "net": 0.5,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "SON": {
   "net": -0.75,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "SPG": {
   "net": 0.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "SPGI": {
   "net": 0.16013071895424835,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "SPSC": {
   "net": 1.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "SPXC": {
-  "net": -0.17857142857142858,
-  "fetched": "2026-12-04"
+  "net": -0.20634920634920637,
+  "fetched": "2026-12-12"
  },
  "SR": {
-  "net": -0.10000000000000003,
-  "fetched": "2026-12-04"
+  "net": -0.0888888888888889,
+  "fetched": "2026-12-12"
  },
  "SRE": {
-  "net": -0.2,
-  "fetched": "2026-12-04"
+  "net": -0.09090909090909088,
+  "fetched": "2026-12-12"
  },
  "SRPT": {
-  "net": -0.6888888888888889,
-  "fetched": "2026-12-04"
+  "net": -0.6,
+  "fetched": "2026-12-12"
  },
  "SSB": {
   "net": -0.6923076923076923,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "SSD": {
   "net": 0.5,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "ST": {
   "net": 0.22222222222222224,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "STAA": {
   "net": 0.4285714285714286,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "STAG": {
   "net": -0.33333333333333337,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "STC": {
   "net": -1.0,
   "fetched": "2026-12-04"
  },
  "STE": {
-  "net": 0.25,
-  "fetched": "2026-12-04"
+  "net": 0.4,
+  "fetched": "2026-12-12"
  },
  "STEP": {
   "net": -0.125,
@@ -5229,31 +5229,31 @@
  },
  "STLD": {
   "net": 0.4,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "STRA": {
   "net": -1.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "STRL": {
   "net": 1.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "STWD": {
   "net": -0.3333333333333333,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "STZ": {
   "net": -0.25,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "SUI": {
   "net": 0.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "SUPN": {
   "net": null,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "SW": {
   "net": -1.0,
@@ -5261,31 +5261,31 @@
  },
  "SWKS": {
   "net": -0.5,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "SXI": {
   "net": -0.2,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "SYK": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": -0.9285714285714286,
+  "fetched": "2026-12-12"
  },
  "SYNA": {
   "net": -1.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "SYY": {
   "net": -0.625,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "T": {
   "net": 0.7523809523809524,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "TBBK": {
   "net": -0.6666666666666666,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "TCBI": {
   "net": null,
@@ -5293,23 +5293,23 @@
  },
  "TDC": {
   "net": 1.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "TDG": {
-  "net": -0.7222222222222222,
-  "fetched": "2026-12-04"
+  "net": -0.5793650793650793,
+  "fetched": "2026-12-12"
  },
  "TDS": {
   "net": 0.33333333333333337,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "TDW": {
-  "net": -1.0,
-  "fetched": "2026-12-04"
+  "net": -0.6666666666666666,
+  "fetched": "2026-12-12"
  },
  "TDY": {
   "net": 0.9090909090909092,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "TECH": {
   "net": null,
@@ -5317,27 +5317,27 @@
  },
  "TEL": {
   "net": 1.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "TEX": {
-  "net": -0.8461538461538461,
-  "fetched": "2026-12-04"
+  "net": -0.7692307692307692,
+  "fetched": "2026-12-12"
  },
  "TFC": {
   "net": -0.15000000000000002,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "TFX": {
   "net": 0.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "TGTX": {
   "net": 0.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "THO": {
   "net": -0.9166666666666667,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "THRM": {
   "net": -1.0,
@@ -5345,27 +5345,27 @@
  },
  "TJX": {
   "net": -0.7032967032967032,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "TKO": {
-  "net": 0.21428571428571427,
-  "fetched": "2026-12-04"
+  "net": 0.5714285714285714,
+  "fetched": "2026-12-12"
  },
  "TKR": {
   "net": 0.625,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "TLN": {
   "net": 1.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "TMDX": {
   "net": 0.12222222222222223,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "TMO": {
   "net": -0.22222222222222224,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "TMUS": {
   "net": 0.2180451127819549,
@@ -5373,27 +5373,27 @@
  },
  "TNC": {
   "net": 0.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "TNDM": {
   "net": -0.3157894736842105,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "TOL": {
   "net": -0.6666666666666666,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "TPL": {
-  "net": -0.5,
-  "fetched": "2026-12-04"
+  "net": 0.0,
+  "fetched": "2026-12-12"
  },
  "TPR": {
   "net": 0.875,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "TR": {
   "net": null,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "TREX": {
   "net": 1.0,
@@ -5401,63 +5401,63 @@
  },
  "TRGP": {
   "net": 0.6666666666666666,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "TRIP": {
   "net": -1.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "TRMB": {
   "net": 0.2222222222222222,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "TRMK": {
   "net": -1.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "TRN": {
   "net": 1.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "TRST": {
   "net": null,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "TRU": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": 0.3194444444444444,
+  "fetched": "2026-12-12"
  },
  "TRUP": {
   "net": 1.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "TSCO": {
   "net": 0.25,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "TSLA": {
-  "net": -0.021428571428571422,
-  "fetched": "2026-11-20"
+  "net": 0.41666666666666663,
+  "fetched": "2026-12-12"
  },
  "TSN": {
-  "net": -0.35,
-  "fetched": "2026-12-04"
+  "net": -0.4,
+  "fetched": "2026-12-12"
  },
  "TT": {
   "net": -0.375,
   "fetched": "2026-12-04"
  },
  "TTC": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "TTEK": {
-  "net": -0.8,
-  "fetched": "2026-12-04"
+  "net": -0.7142857142857143,
+  "fetched": "2026-12-12"
  },
  "TTMI": {
   "net": 0.33333333333333337,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "TTWO": {
   "net": 0.6666666666666667,
@@ -5465,59 +5465,59 @@
  },
  "TWLO": {
   "net": 1.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "TXN": {
   "net": 1.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "TXNM": {
   "net": -1.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "TXT": {
-  "net": -0.9166666666666667,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "TYL": {
   "net": -0.16428571428571426,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "UAL": {
   "net": -0.5396825396825398,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "UBER": {
   "net": -0.625,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "UCB": {
   "net": 1.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "UCTT": {
   "net": 1.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "UDR": {
   "net": 1.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "UE": {
   "net": 0.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "UFPI": {
   "net": -1.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "UFPT": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": 0.5,
+  "fetched": "2026-12-12"
  },
  "UGI": {
   "net": -1.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "UHS": {
   "net": -0.4358974358974359,
@@ -5525,19 +5525,19 @@
  },
  "ULS": {
   "net": 0.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "ULTA": {
   "net": 1.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "UNF": {
   "net": 1.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "UNH": {
-  "net": 0.7272727272727273,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "UNIT": {
   "net": null,
@@ -5545,15 +5545,15 @@
  },
  "UNM": {
   "net": -1.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "UPBD": {
   "net": 0.75,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "UPWK": {
   "net": 0.33333333333333337,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "URI": {
   "net": 0.9375,
@@ -5561,31 +5561,31 @@
  },
  "USB": {
   "net": 0.6547619047619048,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "USLM": {
   "net": 1.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "USPH": {
   "net": -0.6,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "UTI": {
   "net": -1.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "UTL": {
   "net": -0.5,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "UVV": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "V": {
   "net": 0.21531100478468898,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "VAL": {
   "net": null,
@@ -5593,11 +5593,11 @@
  },
  "VC": {
   "net": -1.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "VCYT": {
   "net": -0.36363636363636365,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "VECO": {
   "net": -0.75,
@@ -5605,43 +5605,43 @@
  },
  "VEEV": {
   "net": 0.6666666666666666,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "VFC": {
   "net": 0.04999999999999999,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "VGNT": {
   "net": -0.04166666666666666,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "VIAV": {
   "net": 1.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "VICI": {
   "net": null,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "VIR": {
   "net": 0.8333333333333333,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "VLTO": {
   "net": 1.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "VLY": {
   "net": 0.5,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "VMC": {
   "net": -0.746031746031746,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "VMI": {
   "net": 0.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "VMRK": {
   "net": 0.0,
@@ -5649,19 +5649,19 @@
  },
  "VNO": {
   "net": -1.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "VNOM": {
   "net": 0.15476190476190477,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "VNT": {
   "net": 1.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "VOYA": {
   "net": 0.41666666666666663,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "VRSK": {
   "net": -0.49107142857142855,
@@ -5669,67 +5669,67 @@
  },
  "VRTX": {
   "net": -0.6888888888888889,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "VSAT": {
   "net": -1.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "VSEC": {
   "net": 0.3888888888888889,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "VSH": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": 0.8333333333333333,
+  "fetched": "2026-12-12"
  },
  "VSNT": {
   "net": 0.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "VST": {
   "net": -0.16666666666666666,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "VTOL": {
   "net": -1.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "VTR": {
   "net": null,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "VTRS": {
-  "net": 0.6666666666666666,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "VVV": {
-  "net": 0.1282051282051282,
-  "fetched": "2026-12-04"
+  "net": 0.09523809523809523,
+  "fetched": "2026-12-12"
  },
  "VVX": {
-  "net": 0.7166666666666667,
-  "fetched": "2026-12-04"
+  "net": 0.7348484848484849,
+  "fetched": "2026-12-12"
  },
  "VYX": {
   "net": 0.25,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "VZ": {
   "net": 0.5714285714285714,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "WABC": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "WAFD": {
   "net": -0.6666666666666666,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "WAL": {
   "net": -0.5384615384615384,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "WAT": {
   "net": 0.3125,
@@ -5737,147 +5737,147 @@
  },
  "WAY": {
   "net": 0.007352941176470562,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "WCC": {
   "net": 1.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "WD": {
   "net": -1.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "WDAY": {
-  "net": -0.16129032258064518,
-  "fetched": "2026-12-04"
+  "net": 0.2831541218637993,
+  "fetched": "2026-12-12"
  },
  "WDFC": {
   "net": 0.5,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "WEC": {
   "net": -0.2,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "WEX": {
   "net": 1.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "WFC": {
   "net": -0.12074303405572756,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "WFRD": {
   "net": 0.5238095238095238,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "WGO": {
-  "net": -0.7412587412587412,
-  "fetched": "2026-12-04"
+  "net": -0.7467532467532467,
+  "fetched": "2026-12-12"
  },
  "WH": {
   "net": 0.29464285714285715,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "WHR": {
   "net": -1.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "WINA": {
   "net": -1.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "WING": {
   "net": -1.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "WLK": {
   "net": -0.7272727272727273,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "WM": {
   "net": -0.3282828282828283,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "WMB": {
   "net": -0.4444444444444444,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "WMG": {
   "net": 0.6666666666666666,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "WMS": {
-  "net": -0.5555555555555556,
-  "fetched": "2026-12-04"
+  "net": -0.6666666666666667,
+  "fetched": "2026-12-12"
  },
  "WMT": {
-  "net": 0.018181818181818188,
-  "fetched": "2026-12-04"
+  "net": 0.033333333333333354,
+  "fetched": "2026-12-12"
  },
  "WOR": {
   "net": 0.25,
   "fetched": "2026-12-04"
  },
  "WPC": {
-  "net": 0.0,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "WRB": {
   "net": -0.12179487179487179,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "WRBY": {
   "net": -0.2,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "WS": {
   "net": null,
   "fetched": "2026-11-27"
  },
  "WSC": {
-  "net": -0.1111111111111111,
-  "fetched": "2026-12-04"
+  "net": -0.04444444444444445,
+  "fetched": "2026-12-12"
  },
  "WSM": {
   "net": 0.1333333333333333,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "WSO": {
   "net": -0.625,
-  "fetched": "2026-11-20"
+  "fetched": "2026-12-12"
  },
  "WST": {
   "net": 0.75,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "WTFC": {
   "net": 0.8666666666666667,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "WTS": {
   "net": 1.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "WTW": {
   "net": -0.34191176470588236,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "WU": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": 0.17857142857142855,
+  "fetched": "2026-12-12"
  },
  "WWD": {
   "net": -0.125,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "WWW": {
   "net": 0.8,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "WY": {
   "net": -0.6666666666666666,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "WYNN": {
   "net": -0.9285714285714286,
@@ -5885,27 +5885,27 @@
  },
  "XEL": {
   "net": -0.08333333333333331,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "XHR": {
   "net": null,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "XNCR": {
-  "net": 0.45454545454545453,
-  "fetched": "2026-12-04"
+  "net": 0.3712121212121212,
+  "fetched": "2026-12-12"
  },
  "XOM": {
-  "net": 0.5384615384615384,
-  "fetched": "2026-12-04"
+  "net": 0.6153846153846154,
+  "fetched": "2026-12-12"
  },
  "XPO": {
   "net": 1.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "XRAY": {
   "net": -1.0,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "XYL": {
   "net": -1.0,
@@ -5913,7 +5913,7 @@
  },
  "XYZ": {
   "net": 0.5106837606837606,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "YELP": {
   "net": 0.5,
@@ -5921,47 +5921,47 @@
  },
  "YOU": {
   "net": 0.5,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "YUM": {
   "net": 0.08333333333333334,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "ZBH": {
-  "net": null,
-  "fetched": "2026-11-27"
+  "net": 0.4791666666666667,
+  "fetched": "2026-12-12"
  },
  "ZD": {
-  "net": -0.35,
-  "fetched": "2026-12-04"
+  "net": -0.4,
+  "fetched": "2026-12-12"
  },
  "ZTS": {
-  "net": -0.1111111111111111,
-  "fetched": "2026-12-04"
+  "net": 0.0,
+  "fetched": "2026-12-12"
  },
  "ZWS": {
   "net": 0.5138888888888888,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "MBGL": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.4642857142857143,
+  "fetched": "2026-12-12"
  },
  "MFP": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.0,
+  "fetched": "2026-12-12"
  },
  "PTON": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.6785714285714286,
+  "fetched": "2026-12-12"
  },
  "SKYD": {
   "net": -0.08333333333333334,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "ADIG": {
   "net": null,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
  },
  "UA": {
   "net": null,
@@ -5972,23 +5972,39 @@
   "fetched": "2026-11-06"
  },
  "JHX": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -0.40476190476190477,
+  "fetched": "2026-12-12"
  },
  "MSGK": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 0.0,
+  "fetched": "2026-12-12"
  },
  "CHYM": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": 1.0,
+  "fetched": "2026-12-12"
  },
  "HZN": {
-  "net": null,
-  "fetched": "2026-12-04"
+  "net": -1.0,
+  "fetched": "2026-12-12"
  },
  "NABL": {
+  "net": 0.6666666666666666,
+  "fetched": "2026-12-12"
+ },
+ "FRSH": {
+  "net": 1.0,
+  "fetched": "2026-12-12"
+ },
+ "RKT": {
+  "net": -0.75,
+  "fetched": "2026-12-12"
+ },
+ "RUSHB": {
   "net": null,
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-12"
+ },
+ "TENB": {
+  "net": 1.0,
+  "fetched": "2026-12-12"
  }
 }

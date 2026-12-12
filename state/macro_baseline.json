@@ -1,38 +1,38 @@
 {
- "date": "2026-12-04",
+ "date": "2026-12-12",
  "facts": {
   "SEP_FEDTARMD_2026": 4.1,
-  "SEP_FEDTARMD_2027": 4.1,
-  "SEP_FEDTARMD_2028": 3.9,
+  "SEP_FEDTARMD_2027": 4.6,
+  "SEP_FEDTARMD_2028": 4.1,
   "SEP_FEDTARMD_2029": 3.6,
   "SEP_FEDTARMDLR_2025": 3.0,
-  "SEP_FEDTARMDLR_2026": 3.2,
-  "SEP_JCXFEMD_2026": 3.4,
-  "SEP_JCXFEMD_2027": 2.5,
-  "SEP_JCXFEMD_2028": 2.2,
+  "SEP_FEDTARMDLR_2026": 3.4,
+  "SEP_JCXFEMD_2026": 3.3,
+  "SEP_JCXFEMD_2027": 2.7,
+  "SEP_JCXFEMD_2028": 2.3,
   "SEP_JCXFEMD_2029": 2.0,
   "SEP_UNRATEMD_2026": 4.1,
-  "SEP_UNRATEMD_2027": 4.1,
-  "SEP_UNRATEMD_2028": 4.1,
-  "SEP_UNRATEMD_2029": 4.1,
-  "SEP_GDPC1MD_2026": 2.3,
-  "SEP_GDPC1MD_2027": 2.4,
+  "SEP_UNRATEMD_2027": 4.2,
+  "SEP_UNRATEMD_2028": 4.2,
+  "SEP_UNRATEMD_2029": 4.2,
+  "SEP_GDPC1MD_2026": 2.9,
+  "SEP_GDPC1MD_2027": 2.5,
   "SEP_GDPC1MD_2028": 2.2,
-  "SEP_GDPC1MD_2029": 2.1
+  "SEP_GDPC1MD_2029": 2.3
  },
- "dff": 3.89,
+ "dff": 4.14,
  "fred": {
   "PCEPILFE": {
    "latest": 3.26,
    "z": -0.47
   },
   "CPIAUCSL": {
-   "latest": 4.08,
-   "z": -0.15
+   "latest": 3.73,
+   "z": -0.29
   },
   "CPILFESL": {
-   "latest": 2.87,
-   "z": -0.89
+   "latest": 2.93,
+   "z": -0.82
   },
   "CES0500000003": {
    "latest": 2.97,
@@ -47,68 +47,68 @@
    "z": -0.94
   },
   "IC4WSA": {
-   "latest": 194000.0,
-   "z": -2.03
+   "latest": 191750.0,
+   "z": -2.1
   },
   "DFF": {
-   "latest": 3.89,
-   "z": -0.02
+   "latest": 4.14,
+   "z": 0.15
   },
   "DGS2": {
-   "latest": 4.86,
-   "z": 1.01
+   "latest": 4.78,
+   "z": 0.92
   },
   "DGS10": {
-   "latest": 5.08,
-   "z": 1.43
+   "latest": 4.93,
+   "z": 1.24
   },
   "T10Y2Y": {
-   "latest": 0.22,
-   "z": 0.39
+   "latest": 0.14,
+   "z": 0.23
   },
   "BAMLH0A0HYM2": {
-   "latest": 3.48,
-   "z": 1.28
+   "latest": 3.76,
+   "z": 2.08
   },
   "NFCI": {
-   "latest": -0.41,
-   "z": -0.11
+   "latest": -0.42,
+   "z": -0.25
   },
   "DCOILWTICO": {
-   "latest": 86.72,
-   "z": 0.49
+   "latest": 84.21,
+   "z": 0.31
   },
   "DCOILBRENTEU": {
-   "latest": 98.28,
-   "z": 0.74
+   "latest": 101.36,
+   "z": 0.92
   },
   "DTWEXBGS": {
-   "latest": 123.99,
-   "z": 0.85
+   "latest": 124.59,
+   "z": 1.0
   },
   "MORTGAGE30US": {
-   "latest": 7.21,
-   "z": 0.93
+   "latest": 7.23,
+   "z": 0.95
   },
   "PERMIT": {
    "latest": 1297.0,
    "z": -1.53
   },
   "TOTLL": {
-   "latest": 7.66,
-   "z": 0.58
+   "latest": 7.33,
+   "z": 0.45
   },
   "DHHNGSP": {
-   "latest": 3.14,
-   "z": -0.25
+   "latest": 3.09,
+   "z": -0.27
   },
   "PCOPPUSDM": {
    "latest": 14507.97,
    "z": 2.52
   },
   "GASREGW": {
-   "latest": 3.5,
-   "z": -0.06
+   "latest": 3.46,
+   "z": -0.14
   },
   "PFOODINDEXM": {
    "latest": 138.71,
@@ -131,16 +131,16 @@
    "z": 1.87
   },
   "T10YIE": {
-   "latest": 2.11,
-   "z": -1.57
+   "latest": 2.09,
+   "z": -1.7
   },
   "A191RL1Q225SBEA": {
    "latest": 4.3,
    "z": 0.96
   },
   "GDPNOW": {
-   "latest": 3.1,
-   "z": 0.35
+   "latest": 1.51,
+   "z": -0.43
   },
   "INDPRO": {
    "latest": 1.66,
@@ -151,20 +151,20 @@
    "z": -1.63
   },
   "VIXCLS": {
-   "latest": 18.46,
-   "z": -0.05
+   "latest": 26.23,
+   "z": 1.49
   },
   "OVXCLS": {
-   "latest": 41.76,
-   "z": -0.05
+   "latest": 36.71,
+   "z": -0.46
   },
   "EPUTRADE": {
    "latest": 1273.75,
    "z": 0.09
   },
   "USEPUINDXD": {
-   "latest": 162.43,
-   "z": -0.38
+   "latest": 641.91,
+   "z": 3.11
   },
   "SAHMREALTIME": {
    "latest": -0.03,
@@ -183,8 +183,8 @@
    "z": -0.53
   },
   "DTB3": {
-   "latest": 4.22,
-   "z": 0.21
+   "latest": 4.25,
+   "z": 0.23
   },
   "DRTSCILM": {
    "latest": 1.7,
@@ -195,20 +195,20 @@
    "z": 1.69
   },
   "BOPGSTB": {
-   "latest": -105047.0,
-   "z": -1.86
+   "latest": -120267.0,
+   "z": -2.56
   },
   "MTSDS133FMS": {
-   "latest": -2112241.66,
-   "z": -0.86
+   "latest": -2121542.19,
+   "z": -0.94
   },
   "B235RC1Q027SBEA": {
    "latest": -17.51,
    "z": -0.7
   },
   "CLVMNACSCAB1GQEA19": {
-   "latest": 1.28,
-   "z": -0.39
+   "latest": 1.27,
+   "z": -0.4
   }
  }
 }

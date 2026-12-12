@@ -1,226 +1,212 @@
 {
- "date": "2026-12-04",
- "view_date": "2026-11-27",
+ "date": "2026-12-12",
+ "view_date": "2026-12-04",
  "regime": "Reflation (growth up, inflation up)",
  "fed": "on hold",
  "triggers": [],
  "tripwires": [
-  "Initial jobless claims, 4-wk avg is newly unusual (z -1.9 -> -2.0)"
+  "High-yield credit spread is newly unusual (z +1.3 -> +2.1)",
+  "Fed funds rate changed (3.89 -> 4.14)",
+  "New Fed projections (dot plot) since the last full run"
  ],
- "market_risk": "Recession within 12 months: 21% (normal; typical 23%). S&P 500 10%+ pullback within 3 months: 14% (normal; typical 13%).",
+ "market_risk": "Recession within 12 months: 29% (normal; typical 23%). S&P 500 10%+ pullback within 3 months: 17% (normal; typical 13%).",
  "changes_since_view": [
   {
-   "id": "PAYEMS",
-   "label": "Payrolls monthly change (thousands)",
-   "tier": "core",
-   "at_view": 165.0,
-   "now": -6.0,
-   "as_of": "2026-11-30",
-   "z_change": -0.82,
-   "flags": []
+   "id": "USEPUINDXD",
+   "label": "Economic policy uncertainty index (daily news)",
+   "tier": "watch",
+   "at_view": 162.43,
+   "now": 641.91,
+   "as_of": "2026-12-10",
+   "z_change": 3.49,
+   "flags": [
+    "UNUSUAL (z=+3.1 vs 5-yr history)"
+   ]
   },
   {
    "id": "BAMLH0A0HYM2",
    "label": "High-yield credit spread",
    "tier": "core",
-   "at_view": 3.77,
-   "now": 3.48,
-   "as_of": "2026-12-03",
-   "z_change": -0.73,
-   "flags": []
+   "at_view": 3.48,
+   "now": 3.76,
+   "as_of": "2026-12-10",
+   "z_change": 0.8,
+   "flags": [
+    "UNUSUAL (z=+2.1 vs 5-yr history)"
+   ]
+  },
+  {
+   "id": "BOPGSTB",
+   "label": "U.S. trade balance ($M)",
+   "tier": "watch",
+   "at_view": -105047.0,
+   "now": -120267.0,
+   "as_of": "2026-10-01",
+   "z_change": -0.7,
+   "flags": [
+    "UNUSUAL (z=-2.6 vs 5-yr history)"
+   ]
   },
   {
    "id": "OVXCLS",
    "label": "Oil volatility index (OVX)",
    "tier": "driver",
-   "at_view": 48.04,
-   "now": 41.76,
-   "as_of": "2026-12-03",
-   "z_change": -0.43,
-   "flags": []
-  },
-  {
-   "id": "DCOILBRENTEU",
-   "label": "Brent crude oil $/bbl",
-   "tier": "core",
-   "at_view": 91.8,
-   "now": 98.28,
-   "as_of": "2026-12-01",
-   "z_change": 0.36,
-   "flags": []
-  },
-  {
-   "id": "NFCI",
-   "label": "Chicago Fed financial conditions (negative = loose)",
-   "tier": "core",
-   "at_view": -0.44,
-   "now": -0.41,
-   "as_of": "2026-11-27",
-   "z_change": 0.32,
-   "flags": []
-  },
-  {
-   "id": "DCOILWTICO",
-   "label": "WTI crude oil $/bbl",
-   "tier": "core",
-   "at_view": 82.24,
-   "now": 86.72,
-   "as_of": "2026-12-01",
-   "z_change": 0.31,
-   "flags": []
-  },
-  {
-   "id": "UNRATE",
-   "label": "Unemployment rate %",
-   "tier": "core",
-   "at_view": 4.1,
-   "now": 4.0,
-   "as_of": "2026-11-01",
-   "z_change": -0.29,
+   "at_view": 41.76,
+   "now": 36.71,
+   "as_of": "2026-12-10",
+   "z_change": -0.41,
    "flags": []
   },
   {
    "id": "DGS10",
    "label": "10-yr Treasury yield %",
    "tier": "core",
-   "at_view": 4.85,
-   "now": 5.08,
-   "as_of": "2026-12-03",
-   "z_change": 0.29,
+   "at_view": 5.08,
+   "now": 4.93,
+   "as_of": "2026-12-10",
+   "z_change": -0.19,
    "flags": []
   },
   {
-   "id": "GASREGW",
-   "label": "Regular gasoline $/gal",
-   "tier": "driver",
-   "at_view": 3.64,
-   "now": 3.5,
-   "as_of": "2026-11-30",
-   "z_change": -0.29,
-   "flags": []
-  },
-  {
-   "id": "DGS2",
-   "label": "2-yr Treasury yield %",
+   "id": "DCOILWTICO",
+   "label": "WTI crude oil $/bbl",
    "tier": "core",
-   "at_view": 4.61,
-   "now": 4.86,
-   "as_of": "2026-12-03",
-   "z_change": 0.27,
-   "flags": []
-  },
-  {
-   "id": "PCOPPUSDM",
-   "label": "Copper $/metric ton",
-   "tier": "driver",
-   "at_view": 14473.06,
-   "now": 14507.97,
-   "as_of": "2026-10-01",
+   "at_view": 86.72,
+   "now": 84.21,
+   "as_of": "2026-12-08",
    "z_change": -0.18,
-   "flags": [
-    "UNUSUAL (z=+2.5 vs 5-yr history)"
-   ]
-  },
-  {
-   "id": "PFOODINDEXM",
-   "label": "Global food price index",
-   "tier": "driver",
-   "at_view": 137.11,
-   "now": 138.71,
-   "as_of": "2026-10-01",
-   "z_change": 0.16,
    "flags": []
   },
   {
-   "id": "CES0500000003",
-   "label": "Average hourly earnings YoY %",
+   "id": "DCOILBRENTEU",
+   "label": "Brent crude oil $/bbl",
    "tier": "core",
-   "at_view": 3.12,
-   "now": 2.97,
-   "as_of": "2026-11-30",
-   "z_change": -0.15,
-   "flags": []
-  },
-  {
-   "id": "IC4WSA",
-   "label": "Initial jobless claims, 4-wk avg",
-   "tier": "core",
-   "at_view": 196000.0,
-   "now": 194000.0,
-   "as_of": "2026-11-28",
-   "z_change": -0.15,
-   "flags": [
-    "UNUSUAL (z=-2.0 vs 5-yr history)"
-   ]
-  },
-  {
-   "id": "DTWEXBGS",
-   "label": "Trade-weighted dollar index",
-   "tier": "driver",
-   "at_view": 123.6,
-   "now": 123.99,
-   "as_of": "2026-11-27",
-   "z_change": 0.12,
-   "flags": []
-  },
-  {
-   "id": "DHHNGSP",
-   "label": "Henry Hub natural gas $/MMBtu",
-   "tier": "driver",
-   "at_view": 3.3,
-   "now": 3.14,
-   "as_of": "2026-12-01",
-   "z_change": -0.08,
-   "flags": []
-  },
-  {
-   "id": "EPUTRADE",
-   "label": "Trade policy uncertainty index",
-   "tier": "driver",
-   "at_view": 1400.77,
-   "now": 1273.75,
-   "as_of": "2026-10-01",
-   "z_change": -0.08,
-   "flags": []
-  },
-  {
-   "id": "TOTLL",
-   "label": "Bank loans & leases YoY %",
-   "tier": "driver",
-   "at_view": 7.5,
-   "now": 7.66,
-   "as_of": "2026-11-30",
-   "z_change": 0.05,
+   "at_view": 98.28,
+   "now": 101.36,
+   "as_of": "2026-12-08",
+   "z_change": 0.18,
    "flags": []
   },
   {
    "id": "DFF",
    "label": "Fed funds effective rate %",
    "tier": "core",
-   "at_view": 3.88,
-   "now": 3.89,
-   "as_of": "2026-12-03",
-   "z_change": -0.04,
+   "at_view": 3.89,
+   "now": 4.14,
+   "as_of": "2026-12-10",
+   "z_change": 0.17,
    "flags": []
   },
   {
    "id": "T10Y2Y",
    "label": "10-yr minus 2-yr spread",
    "tier": "core",
-   "at_view": 0.25,
-   "now": 0.22,
-   "as_of": "2026-12-04",
-   "z_change": -0.02,
+   "at_view": 0.22,
+   "now": 0.14,
+   "as_of": "2026-12-11",
+   "z_change": -0.16,
    "flags": []
+  },
+  {
+   "id": "DTWEXBGS",
+   "label": "Trade-weighted dollar index",
+   "tier": "driver",
+   "at_view": 123.99,
+   "now": 124.59,
+   "as_of": "2026-12-04",
+   "z_change": 0.15,
+   "flags": []
+  },
+  {
+   "id": "CPIAUCSL",
+   "label": "CPI inflation YoY %",
+   "tier": "core",
+   "at_view": 4.08,
+   "now": 3.73,
+   "as_of": "2026-11-30",
+   "z_change": -0.14,
+   "flags": []
+  },
+  {
+   "id": "NFCI",
+   "label": "Chicago Fed financial conditions (negative = loose)",
+   "tier": "core",
+   "at_view": -0.41,
+   "now": -0.42,
+   "as_of": "2026-12-04",
+   "z_change": -0.14,
+   "flags": []
+  },
+  {
+   "id": "TOTLL",
+   "label": "Bank loans & leases YoY %",
+   "tier": "driver",
+   "at_view": 7.66,
+   "now": 7.33,
+   "as_of": "2026-12-31",
+   "z_change": -0.13,
+   "flags": []
+  },
+  {
+   "id": "DGS2",
+   "label": "2-yr Treasury yield %",
+   "tier": "core",
+   "at_view": 4.86,
+   "now": 4.78,
+   "as_of": "2026-12-10",
+   "z_change": -0.09,
+   "flags": []
+  },
+  {
+   "id": "GASREGW",
+   "label": "Regular gasoline $/gal",
+   "tier": "driver",
+   "at_view": 3.5,
+   "now": 3.46,
+   "as_of": "2026-12-07",
+   "z_change": -0.08,
+   "flags": []
+  },
+  {
+   "id": "CPILFESL",
+   "label": "Core CPI inflation YoY %",
+   "tier": "core",
+   "at_view": 2.87,
+   "now": 2.93,
+   "as_of": "2026-11-30",
+   "z_change": 0.07,
+   "flags": []
+  },
+  {
+   "id": "IC4WSA",
+   "label": "Initial jobless claims, 4-wk avg",
+   "tier": "core",
+   "at_view": 194000.0,
+   "now": 191750.0,
+   "as_of": "2026-12-05",
+   "z_change": -0.07,
+   "flags": [
+    "UNUSUAL (z=-2.1 vs 5-yr history)"
+   ]
   },
   {
    "id": "MORTGAGE30US",
    "label": "30-yr mortgage rate %",
    "tier": "driver",
    "at_view": 7.21,
-   "now": 7.21,
-   "as_of": "2026-12-03",
-   "z_change": 0.01,
+   "now": 7.23,
+   "as_of": "2026-12-10",
+   "z_change": 0.02,
+   "flags": []
+  },
+  {
+   "id": "DHHNGSP",
+   "label": "Henry Hub natural gas $/MMBtu",
+   "tier": "driver",
+   "at_view": 3.14,
+   "now": 3.09,
+   "as_of": "2026-12-08",
+   "z_change": -0.02,
    "flags": []
   },
   {
@@ -234,22 +220,32 @@
    "flags": []
   },
   {
-   "id": "CPIAUCSL",
-   "label": "CPI inflation YoY %",
+   "id": "CES0500000003",
+   "label": "Average hourly earnings YoY %",
    "tier": "core",
-   "at_view": 4.08,
-   "now": 4.08,
-   "as_of": "2026-10-31",
+   "at_view": 2.97,
+   "now": 2.97,
+   "as_of": "2026-11-30",
    "z_change": 0.0,
    "flags": []
   },
   {
-   "id": "CPILFESL",
-   "label": "Core CPI inflation YoY %",
+   "id": "UNRATE",
+   "label": "Unemployment rate %",
    "tier": "core",
-   "at_view": 2.87,
-   "now": 2.87,
-   "as_of": "2026-10-31",
+   "at_view": 4.0,
+   "now": 4.0,
+   "as_of": "2026-11-01",
+   "z_change": 0.0,
+   "flags": []
+  },
+  {
+   "id": "PAYEMS",
+   "label": "Payrolls monthly change (thousands)",
+   "tier": "core",
+   "at_view": -6.0,
+   "now": -6.0,
+   "as_of": "2026-11-30",
    "z_change": 0.0,
    "flags": []
   },
@@ -259,6 +255,28 @@
    "tier": "driver",
    "at_view": 1297.0,
    "now": 1297.0,
+   "as_of": "2026-10-01",
+   "z_change": 0.0,
+   "flags": []
+  },
+  {
+   "id": "PCOPPUSDM",
+   "label": "Copper $/metric ton",
+   "tier": "driver",
+   "at_view": 14507.97,
+   "now": 14507.97,
+   "as_of": "2026-10-01",
+   "z_change": 0.0,
+   "flags": [
+    "UNUSUAL (z=+2.5 vs 5-yr history)"
+   ]
+  },
+  {
+   "id": "PFOODINDEXM",
+   "label": "Global food price index",
+   "tier": "driver",
+   "at_view": 138.71,
+   "now": 138.71,
    "as_of": "2026-10-01",
    "z_change": 0.0,
    "flags": []
@@ -304,16 +322,14 @@
    "flags": []
   },
   {
-   "id": "BOPGSTB",
-   "label": "U.S. trade balance ($M)",
-   "tier": "watch",
-   "at_view": -105047.0,
-   "now": -105047.0,
-   "as_of": "2026-09-01",
+   "id": "EPUTRADE",
+   "label": "Trade policy uncertainty index",
+   "tier": "driver",
+   "at_view": 1273.75,
+   "now": 1273.75,
+   "as_of": "2026-10-01",
    "z_change": 0.0,
-   "flags": [
-    "STALE (94 days old)"
-   ]
+   "flags": []
   }
  ],
  "missing": []
