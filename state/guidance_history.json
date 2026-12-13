@@ -59,6 +59,10 @@
   {
    "date": "2026-08-05",
    "guidance": "raised"
+  },
+  {
+   "date": "2026-11-04",
+   "guidance": "raised"
   }
  ],
  "HLIT": [
@@ -156,6 +160,10 @@
  "HPE": [
   {
    "date": "2026-09-02",
+   "guidance": "raised"
+  },
+  {
+   "date": "2026-11-23",
    "guidance": "raised"
   }
  ],
@@ -384,6 +392,10 @@
  "OGS": [
   {
    "date": "2026-08-04",
+   "guidance": "maintained"
+  },
+  {
+   "date": "2026-11-02",
    "guidance": "maintained"
   }
  ],
@@ -672,6 +684,42 @@
   }
  ],
  "OGE": [
+  {
+   "date": "2026-10-28",
+   "guidance": "raised"
+  }
+ ],
+ "SEZL": [
+  {
+   "date": "2026-11-04",
+   "guidance": "raised"
+  }
+ ],
+ "VCEL": [
+  {
+   "date": "2026-11-05",
+   "guidance": "raised"
+  }
+ ],
+ "ARW": [
+  {
+   "date": "2026-11-05",
+   "guidance": "lowered"
+  }
+ ],
+ "SPG": [
+  {
+   "date": "2026-11-05",
+   "guidance": "raised"
+  }
+ ],
+ "PECO": [
+  {
+   "date": "2026-10-26",
+   "guidance": "raised"
+  }
+ ],
+ "EPR": [
   {
    "date": "2026-10-28",
    "guidance": "raised"
