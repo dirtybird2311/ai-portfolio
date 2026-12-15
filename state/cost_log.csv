@@ -8956,3 +8956,9 @@ judge,gemini-3.1-pro-preview,4426,1046,0,0,0,True,False,0.0107,2026-12-13,rebuil
 judge,gemini-3.1-pro-preview,5003,1166,0,0,0,True,False,0.012,2026-12-13,rebuild
 portfolio_manager,claude-opus-5-5,95,4662,10652,0,0,False,False,0.14688,2026-12-13,rebuild
 portfolio_manager,claude-opus-5-5,169,5236,0,10652,0,False,False,0.10966,2026-12-13,rebuild
+portfolio_manager,claude-opus-5-5,95,5465,10646,0,0,False,False,0.16291,2026-12-15,rebuild
+portfolio_critic,claude-sonnet-5,160,10974,7873,0,0,False,False,0.12974,2026-12-15,rebuild
+portfolio_manager,claude-opus-5-5,1179,7736,0,10646,0,False,False,0.16369,2026-12-15,rebuild
+portfolio_manager,claude-opus-5-5,1253,6318,0,10646,0,False,False,0.13563,2026-12-15,rebuild
+watch_news,claude-haiku-4-5-20251001,4198,1076,0,0,0,False,False,0.00958,2026-12-15,watch
+watch_escalation,claude-sonnet-5-5,3429,519,0,0,0,False,False,0.01205,2026-12-15,watch

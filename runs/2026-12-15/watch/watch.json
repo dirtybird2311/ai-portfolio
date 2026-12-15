@@ -1,0 +1,62 @@
+{
+ "date": "2026-12-15",
+ "price_flags": {},
+ "triggers": [],
+ "news_screen": {
+  "ADM": {
+   "status": "ok",
+   "why": "Headlines discuss dividend yield comparison, analyst uncertainty, and YTD outperformance vs. Dow. None address FY2026 adjusted EPS guidance or suggest the lower bound will fall below $5.50. No thesis threat detected."
+  },
+  "ALL": {
+   "status": "ok",
+   "why": "Headlines discuss competitor catastrophe bonds (Progressive) and Travelers' dividend streak. Neither reports ALL experiencing catastrophe losses exceeding $2.5B in a single quarter. No exit condition triggered."
+  },
+  "APA": {
+   "status": "watch",
+   "why": "Goldman Sachs lowered price target from $47 to $38 and maintains Sell, suggesting analyst skepticism. However, this is a valuation/analyst view call, not a signal that WTI oil has fallen below $55/bbl (the exit condition). Warrants monitoring but does not directly trigger the exit condition yet."
+  },
+  "DAR": {
+   "status": "ok",
+   "why": "Scotiabank initiates Sector Outperform coverage with $78 PT and positive tone on Darling. The Boeing/SAF partnership headline is tangential. No indication of EPA reducing or delaying RIN volume mandates. Thesis remains intact."
+  },
+  "DLTR": {
+   "status": "ok",
+   "why": "Headlines address analyst sentiment and store modernization strategy. Neither reports Q3 EPS guidance cut below $0.80. Thesis around buybacks and upward revisions remains unchallenged."
+  },
+  "DXCM": {
+   "status": "ok",
+   "why": "Morgan Stanley initiates Overweight with $96 PT, BTIG maintains Buy (lowered PT to $94), and positive screens are reported. The Nasdaq-100 rebalancing news is neutral. No operating margin guidance cut below 20% or refinancing difficulty disclosed. Bullish momentum continues."
+  },
+  "HALO": {
+   "status": "ok",
+   "why": "Single headline about Viking Therapeutics and valuation is unrelated to HALO. No guidance cut or revenue-related negative news reported. Thesis stable."
+  },
+  "LPG": {
+   "status": "ok",
+   "why": "Capital Link webinar reminder is promotional/organizational news with no earnings or revenue data. Does not report Q2 FY2027 revenue below $120M. No trigger for exit condition."
+  },
+  "PBF": {
+   "status": "watch",
+   "why": "RBC Capital initiates with Sector Perform (not outperform) and $75 PT, suggesting caution relative to the bullish thesis. Headline about PBF vs. Delek discusses maintenance risks. Oil prices not mentioned as falling below $70/bbl, but analyst skepticism warrants monitoring relative to the strong macro thesis."
+  },
+  "REGN": {
+   "status": "ok",
+   "why": "Multiple positive developments reported: Ordspono Phase 2 ELM-2 strong efficacy results (~3/4 response rate), Pasatru positive CHMP opinion for FOP, Wells Fargo raised PT to $1140. Bristol Myers milvexian failure is competitor news. No FDA complete response letter disclosed for EYLEA HD. Thesis supported by recent pipeline progress."
+  },
+  "RS": {
+   "status": "watch",
+   "why": "Headlines include an unrelated Reliance Global Group news (FDA breakthrough for pediatric cancer imaging). The core RS (Reliance Inc., metals service centers) has no current earnings or revenue data disclosed. Historical 5-year performance mentioned but no Y/Y revenue decline reported for Q3. Monitor upcoming earnings, but no exit trigger yet."
+  },
+  "SNDK": {
+   "status": "possible_break",
+   "why": "JPMorgan warns NAND will 'crack first' and forecasts 23% NAND price decline in 2028. Multiple headlines report SanDisk stock has plunged 71% from 2026 high, significant weakness in AI/chip valuations, and retail traders questioning returns. While no explicit Q2 FY2027 revenue guidance cut below $12.2B is stated, the severe structural downgrades to NAND pricing and demand, combined with stock collapse and analyst pessimism, suggest material risk to revenue guidance in coming guidance updates. Warrants close monitoring as a possible_break."
+  }
+ },
+ "reviews": {
+  "SNDK": {
+   "verdict": "at_risk",
+   "action": "review",
+   "why": "No headline reports a cut to Q2 FY2027 revenue guidance below $12.2B, so the exit condition has not occurred, and the 71% drawdown alone doesn't break the thesis. However, JPMorgan's warning that NAND will 'crack first' and broad AI-valuation weakness erode an already narrow edge, so the position merits review ahead of any guidance update."
+  }
+ }
+}
