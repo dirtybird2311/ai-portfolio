@@ -1,0 +1,63 @@
+{
+ "date": "2026-12-16",
+ "price_flags": {
+  "STBA": {
+   "move": -3.99,
+   "flags": [
+    "down -4.0% today (-5.1x its usual daily move)"
+   ]
+  }
+ },
+ "triggers": [],
+ "news_screen": {
+  "ADM": {
+   "status": "watch",
+   "why": "China trade talks headline is relevant to ADM's export exposure but doesn't signal a guidance cut below $5.50. The innovation/cost discipline piece is supportive. No direct exit condition triggered, but China demand uncertainty warrants monitoring."
+  },
+  "ALL": {
+   "status": "watch",
+   "why": "Cybersecurity incident with AI-driven attacks is disclosed, but ALL states it doesn't expect material financial impact and cat losses remain under the $2.5B quarterly threshold. This is a reputational/operational concern worth monitoring but doesn't meet the exit condition of >$2.5B cat losses in a quarter."
+  },
+  "APA": {
+   "status": "watch",
+   "why": "Goldman Sachs downgrade and price target cut to $38 is relevant headwind but doesn't directly trigger the oil price exit condition. WTI remains above $55/bbl based on context. Analyst downgrade is negative sentiment but not the specified exit event."
+  },
+  "DAR": {
+   "status": "ok",
+   "why": "JV conclusion with Tessenderlo is a corporate development but doesn't directly signal EPA RIN mandate reductions. Fuel Ingredients and oil-sensitive segments remain intact as thesis drivers."
+  },
+  "DLTR": {
+   "status": "watch",
+   "why": "Store closure plan (75 stores in 2026) signals operational headwinds and shifts to higher-priced merchandise, which could impact core discount positioning. However, this doesn't directly cut Q3 EPS guidance below $0.80. Requires monitoring for official guidance revision."
+  },
+  "DXCM": {
+   "status": "ok",
+   "why": "Asia Pacific expansion and positive momentum stories support the bullish revision thesis. No indication of margin guidance cuts below 20% or refinancing difficulty tied to October 2026 maturity. Tailwinds remain intact."
+  },
+  "HALO": {
+   "status": "ok",
+   "why": "New license deal announcement supports the positive filing/partner development backdrop embedded in thesis. No indication of FY2026 revenue guidance cut below $1.860B lower bound."
+  },
+  "LPG": {
+   "status": "ok",
+   "why": "Dividend sustainability story is supportive but doesn't address the upcoming Q2 FY2027 earnings release. No early warning that quarterly revenue will fall below $120M. Monitor for Q2 earnings."
+  },
+  "PBF": {
+   "status": "ok",
+   "why": "RBC initiates with Sector Perform and $75 price target, which is neutral to slightly cautious but doesn't signal WTI crude falling below $70/bbl. Refining macro thesis remains intact; analyst initiation at sector-level rating is not an exit trigger."
+  },
+  "REGN": {
+   "status": "ok",
+   "why": "Insider selling flag and competitive pressure are noted risks but don't trigger an FDA complete response letter for EYLEA HD pre-filled syringe. Positive pipeline commentary in biotech roundup is supportive. No direct exit condition signaled."
+  },
+  "RS": {
+   "status": "watch",
+   "why": "Recent pullback noted and legal settlement mentioned, but the articles discuss valuation and historical performance rather than Q3 earnings results. No confirmation yet that the October 21 Q3 earnings will show YoY decline in Metals Service Centers revenue. This is pre-earnings; needs confirmation."
+  },
+  "SNDK": {
+   "status": "watch",
+   "why": "Mixed activity headlines with SNDK rising on AI data center sentiment but also falling on unspecified news. Micron earnings catalyst on Dec 17 may influence sentiment. No direct signal yet that Q2 FY2027 revenue guidance will drop below $12.2B, but heightened volatility and competitive pressure warrant close monitoring."
+  }
+ },
+ "reviews": {}
+}

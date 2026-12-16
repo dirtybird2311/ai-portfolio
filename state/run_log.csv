@@ -355,3 +355,5 @@ time,stage,status,cost,calls,fallbacks,seconds,paper,code_version,config_hash,er
 2026-12-16 02:12,orders,quiet,0.0,0,0,0,True,935ebe7a952e,20fdd237ac8a,
 2026-12-16 02:24,orders,quiet,0.0,0,0,0,True,2e34bb69e35e,6816d7eb9fc6,
 2026-12-16 03:00,orders,quiet,0.0,0,0,0,True,a28abd6b6ba1,20fdd237ac8a,
+2026-12-16 04:35,rebuild,error,0.3127,2,0,117,True,feea41c1f706,20fdd237ac8a,unsupported operand type(s) for -: 'NoneType' and 'float'
+2026-12-16 04:38,watch,FLAG,0.0083,1,0,198,True,feea41c1f706,20fdd237ac8a,

@@ -8962,3 +8962,6 @@ portfolio_manager,claude-opus-5-5,1179,7736,0,10646,0,False,False,0.16369,2026-1
 portfolio_manager,claude-opus-5-5,1253,6318,0,10646,0,False,False,0.13563,2026-12-15,rebuild
 watch_news,claude-haiku-4-5-20251001,4198,1076,0,0,0,False,False,0.00958,2026-12-15,watch
 watch_escalation,claude-sonnet-5-5,3429,519,0,0,0,False,False,0.01205,2026-12-15,watch
+portfolio_manager,claude-opus-5-5,1179,7476,10545,0,0,False,False,0.20696,2026-12-16,rebuild
+portfolio_manager,claude-opus-5-5,1331,4812,0,10545,0,False,False,0.10578,2026-12-16,rebuild
+watch_news,claude-haiku-4-5-20251001,3544,949,0,0,0,False,False,0.00829,2026-12-16,watch
