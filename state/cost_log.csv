@@ -8965,3 +8965,12 @@ watch_escalation,claude-sonnet-5-5,3429,519,0,0,0,False,False,0.01205,2026-12-15
 portfolio_manager,claude-opus-5-5,1179,7476,10545,0,0,False,False,0.20696,2026-12-16,rebuild
 portfolio_manager,claude-opus-5-5,1331,4812,0,10545,0,False,False,0.10578,2026-12-16,rebuild
 watch_news,claude-haiku-4-5-20251001,3544,949,0,0,0,False,False,0.00829,2026-12-16,watch
+portfolio_manager,claude-opus-5-5,1179,6903,10384,0,0,False,False,0.1947,2026-12-16,rebuild
+portfolio_manager,claude-opus-5-5,1251,5342,0,10384,0,False,False,0.116,2026-12-16,rebuild
+portfolio_critic,claude-sonnet-5,160,12823,7541,0,0,False,False,0.1474,2026-12-16,rebuild
+portfolio_manager,claude-opus-5-5,95,4857,0,10384,0,False,False,0.10167,2026-12-16,rebuild
+portfolio_manager,claude-opus-5-5,95,4993,9907,909,0,False,False,0.15014,2026-12-16,rebuild
+portfolio_manager,claude-opus-5-5,168,4869,0,10816,0,False,False,0.10238,2026-12-16,rebuild
+portfolio_manager,claude-opus-5-5,215,4748,0,10816,0,False,False,0.10015,2026-12-16,rebuild
+watch_news,claude-haiku-4-5-20251001,5037,1085,0,0,0,False,False,0.01046,2026-12-16,watch
+watch_news,gemma-4-31b-it,4507,2095,0,0,0,False,False,0.0,2026-12-16,watch

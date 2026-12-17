@@ -1,70 +1,62 @@
 {
  "ALL": {
-  "date": "2026-11-28",
-  "signal": true
- },
- "VCTR": {
-  "date": "2026-11-28",
+  "date": "2026-12-13",
   "signal": false
  },
  "DLTR": {
-  "date": "2026-11-28",
-  "signal": false
+  "date": "2026-12-13",
+  "signal": true
  },
  "RS": {
-  "date": "2026-11-28",
-  "signal": false
+  "date": "2026-12-13",
+  "signal": true
  },
  "ADM": {
-  "date": "2026-11-28",
+  "date": "2026-12-13",
   "signal": false
  },
  "DXCM": {
-  "date": "2026-11-28",
+  "date": "2026-12-13",
   "signal": false
  },
  "APA": {
-  "date": "2026-11-28",
+  "date": "2026-12-13",
   "signal": false
  },
  "PBF": {
-  "date": "2026-11-28",
-  "signal": false
+  "date": "2026-12-13",
+  "signal": true
  },
  "LPG": {
-  "date": "2026-11-28",
-  "signal": false
- },
- "DRH": {
-  "date": "2026-11-28",
+  "date": "2026-12-13",
   "signal": false
  },
  "DAR": {
-  "date": "2026-11-28",
+  "date": "2026-12-13",
   "signal": false
  },
  "STBA": {
-  "date": "2026-11-28",
+  "date": "2026-12-13",
   "signal": false
  },
  "PGNY": {
-  "date": "2026-11-28",
+  "date": "2026-12-13",
   "signal": false
  },
  "REGN": {
-  "date": "2026-11-28",
+  "date": "2026-12-13",
   "signal": false
  },
- "XOM": {
-  "date": "2026-11-28",
+ "EVRG": {
+  "date": "2026-12-13",
   "signal": false
  },
- "CHRD": {
-  "date": "2026-11-28",
+ "HALO": {
+  "date": "2026-12-13",
   "signal": false
  },
- "OXY": {
-  "date": "2026-11-28",
+ "SNDK": {
+  "date": "2026-12-13",
   "signal": false
  }
 }

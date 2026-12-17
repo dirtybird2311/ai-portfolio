@@ -56,3 +56,18 @@ REGN,kept,,1.7,0.4871,False,2026-11-28
 XOM,sold,removed by rule enforcement,2.3,0.5023,False,2026-11-28
 CHRD,sold,removed by rule enforcement,4.3,0.5404,False,2026-11-28
 OXY,sold,removed by rule enforcement,3.3,0.5266,False,2026-11-28
+ALL,kept,,,,False,2026-12-13
+DLTR,kept,,-2.0,0.4509,False,2026-12-13
+RS,kept,,-0.7,0.4508,False,2026-12-13
+ADM,kept,,2.7,0.4791,False,2026-12-13
+DXCM,kept,,1.7,0.4827,False,2026-12-13
+APA,kept,,4.3,0.5448,False,2026-12-13
+PBF,sold,"Edge −1.7 after EPS cuts; swapped for HST (edge 2.3 meets the 2.3 hurdle), which also shrinks the oil-driven cluster before the Dec 31 Iran binary.",-1.7,0.4611,False,2026-12-13
+LPG,kept,,3.7,0.5382,False,2026-12-13
+DAR,kept,,1.0,0.5246,False,2026-12-13
+STBA,kept,,-1.0,0.4732,False,2026-12-13
+PGNY,kept,,2.0,0.5099,False,2026-12-13
+REGN,kept,,3.0,0.496,False,2026-12-13
+EVRG,kept,,2.0,0.5016,False,2026-12-13
+HALO,kept,,3.0,0.5275,False,2026-12-13
+SNDK,sold,"Edge −1.3 in an underweighted Tech sector with 113% volatility; swapped for NBIX (edge 4.3, clearing the 2.7 hurdle).",-1.3,0.524,False,2026-12-13

@@ -1,62 +1,59 @@
 {
  "date": "2026-12-16",
- "price_flags": {
-  "STBA": {
-   "move": -3.99,
-   "flags": [
-    "down -4.0% today (-5.1x its usual daily move)"
-   ]
-  }
- },
+ "price_flags": {},
  "triggers": [],
  "news_screen": {
   "ADM": {
    "status": "watch",
-   "why": "China trade talks headline is relevant to ADM's export exposure but doesn't signal a guidance cut below $5.50. The innovation/cost discipline piece is supportive. No direct exit condition triggered, but China demand uncertainty warrants monitoring."
+   "why": "Articles discuss ADM's growth prospects, cost discipline, and dividend strategy, but none directly address FY2026 adjusted EPS guidance or suggest a cut below $5.50. China trade talk uncertainty is relevant to ADM's export exposure but not an exit condition trigger yet."
   },
   "ALL": {
    "status": "watch",
-   "why": "Cybersecurity incident with AI-driven attacks is disclosed, but ALL states it doesn't expect material financial impact and cat losses remain under the $2.5B quarterly threshold. This is a reputational/operational concern worth monitoring but doesn't meet the exit condition of >$2.5B cat losses in a quarter."
+   "why": "AI-driven cyberattacks and service disruptions are material operational risks, but Allstate states it doesn't expect material financial impact. Catastrophe losses have not been disclosed as exceeding $2.5B in a single quarter. Requires monitoring but no exit condition met yet."
   },
   "APA": {
    "status": "watch",
-   "why": "Goldman Sachs downgrade and price target cut to $38 is relevant headwind but doesn't directly trigger the oil price exit condition. WTI remains above $55/bbl based on context. Analyst downgrade is negative sentiment but not the specified exit event."
+   "why": "Goldman Sachs lowered price target and maintains Sell rating, reflecting bearish sentiment. However, WTI crude remains above $55/bbl (the exit condition threshold). Article notes technical oversold conditions and positive analyst revisions. Bearish analyst view is concerning but exit condition not triggered."
   },
   "DAR": {
    "status": "ok",
-   "why": "JV conclusion with Tessenderlo is a corporate development but doesn't directly signal EPA RIN mandate reductions. Fuel Ingredients and oil-sensitive segments remain intact as thesis drivers."
+   "why": "Articles discuss flat demand forecasts for Calumet and a concluded joint venture discussion with Tessenderlo. Neither directly signals EPA reduction/delay of RIN volume mandates or reversal of Fuel segment tailwind. No exit condition triggered."
   },
   "DLTR": {
    "status": "watch",
-   "why": "Store closure plan (75 stores in 2026) signals operational headwinds and shifts to higher-priced merchandise, which could impact core discount positioning. However, this doesn't directly cut Q3 EPS guidance below $0.80. Requires monitoring for official guidance revision."
+   "why": "Article on 75 store closures in 2026 and pivot to higher-priced merchandise is relevant but does not indicate Q3 EPS guidance cut below $0.80. Other headlines remain positive on multi-price expansion and traffic. Requires monitoring but no exit condition met."
   },
   "DXCM": {
    "status": "ok",
-   "why": "Asia Pacific expansion and positive momentum stories support the bullish revision thesis. No indication of margin guidance cuts below 20% or refinancing difficulty tied to October 2026 maturity. Tailwinds remain intact."
+   "why": "Headlines highlight sector tailwinds, margin expansion in CGM demand, Asia Pacific growth, and positive stock momentum. No disclosure of operating margin guidance cut below 20% or refinancing difficulty. Articles remain constructive on DXCM's prospects."
   },
   "HALO": {
    "status": "ok",
-   "why": "New license deal announcement supports the positive filing/partner development backdrop embedded in thesis. No indication of FY2026 revenue guidance cut below $1.860B lower bound."
+   "why": "Article mentions a new license deal and implies raised guidance context, supporting the thesis. No indication of FY2026 revenue guidance lower bound falling below $1.860 billion. Headlines align with modest positive edge."
   },
   "LPG": {
    "status": "ok",
-   "why": "Dividend sustainability story is supportive but doesn't address the upcoming Q2 FY2027 earnings release. No early warning that quarterly revenue will fall below $120M. Monitor for Q2 earnings."
+   "why": "Article on Dorian LPG's dividend yield is neutral and focuses on comparison with Chevron. No specific guidance on Q2 FY2027 revenue or indication it will fall below $120 million. Headlines do not contradict the thesis."
   },
   "PBF": {
+   "status": "watch",
+   "why": "Three analyst downgrades with significantly lower price targets (JPMorgan $63, Morgan Stanley $53 vs prior highs) signal reduced confidence despite macro alignment. However, WTI crude remains well above $70/bbl. Exit condition not triggered but analyst sentiment deterioration warrants close monitoring."
+  },
+  "PGNY": {
    "status": "ok",
-   "why": "RBC initiates with Sector Perform and $75 price target, which is neutral to slightly cautious but doesn't signal WTI crude falling below $70/bbl. Refining macro thesis remains intact; analyst initiation at sector-level rating is not an exit trigger."
+   "why": "Articles highlight improving earnings prospects, strong EPS momentum, debt-free financials, and reasonable valuation. No indication that analyst consensus EPS estimate for the current fiscal year has fallen below $2.10. Headlines support the positive thesis."
   },
   "REGN": {
    "status": "ok",
-   "why": "Insider selling flag and competitive pressure are noted risks but don't trigger an FDA complete response letter for EYLEA HD pre-filled syringe. Positive pipeline commentary in biotech roundup is supportive. No direct exit condition signaled."
+   "why": "Articles discuss multiple myeloma treatment opportunity, strong analyst support with Buy ratings and $1,160-$1,240 fair value range, and pipeline progress. Morgan Stanley raised price target. No FDA complete response letter disclosed for EYLEA HD pre-filled syringe. Headlines remain constructive."
   },
   "RS": {
-   "status": "watch",
-   "why": "Recent pullback noted and legal settlement mentioned, but the articles discuss valuation and historical performance rather than Q3 earnings results. No confirmation yet that the October 21 Q3 earnings will show YoY decline in Metals Service Centers revenue. This is pre-earnings; needs confirmation."
+   "status": "ok",
+   "why": "Articles discuss strong 5-year performance, valuation normalization, and positive sector tailwinds from DuPont and specialty materials. The October 21 earnings test has not yet occurred, and no current indication of year-over-year Metals Service Centers revenue decline. Status quo maintained."
   },
   "SNDK": {
    "status": "watch",
-   "why": "Mixed activity headlines with SNDK rising on AI data center sentiment but also falling on unspecified news. Micron earnings catalyst on Dec 17 may influence sentiment. No direct signal yet that Q2 FY2027 revenue guidance will drop below $12.2B, but heightened volatility and competitive pressure warrant close monitoring."
+   "why": "Articles discuss spot price declines and questions about whether contract pricing protections will hold as memory cycle turns. CEO expresses confidence in long-term demand, but falling spot prices and contract pressure pose a risk to margin assumptions. No Q2 FY2027 revenue guidance cut below $12.2B announced, but heightened uncertainty warrants monitoring."
   }
  },
  "reviews": {}
