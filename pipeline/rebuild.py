@@ -349,6 +349,13 @@ def plan_stage(session, team_res, book, macro, bench, holdings_view, dd, univers
     pick = select(session, team_res, holdings_view, macro, corr, dd, digest, info, feedback)
     if exclude_note:
         pick["summary"] = exclude_note + " " + pick.get("summary", "")
+    # a stock the team did not research this run (e.g. it fell out of the universe) has no case and no sector: sell it
+    unresearched = [p["ticker"] for p in pick["portfolio"] if p["ticker"] != "SPY" and p["ticker"] not in team_res["stocks"]]
+    if unresearched:
+        pick["portfolio"] = [p for p in pick["portfolio"] if p["ticker"] not in unresearched]
+        pick["summary"] = (f"Sold {', '.join(unresearched)}: not researched this run (no longer in the screened universe). "
+                           + pick.get("summary", ""))
+        print(f"    dropped {', '.join(unresearched)}: held but not researched this run")
     names = [p["ticker"] for p in pick["portfolio"]]
     vol, sector_of, meta = make_plan_inputs(names, team_res["stocks"], bench)
     strength, mom_top, gains = sizing_extras(names, team_res["stocks"], info, bench)
