@@ -141,3 +141,14 @@ date,ticker,account,action,critic,status
 2026-12-13,NBIX,individual,BUY,PASS,held
 2026-12-13,HST,ira,BUY,PASS,held
 2026-12-13,MATX,ira,BUY,PASS,held
+2026-12-13,ALL,individual,SELL,PASS,approved
+2026-12-13,DXCM,ira,SELL,PASS,approved
+2026-12-13,PBF,ira,SELL,PASS,approved
+2026-12-13,HALO,individual,SELL,PASS,approved
+2026-12-13,SNDK,ira,SELL,PASS,approved
+2026-12-13,REGN,ira,BUY,FLAG,approved
+2026-12-13,ADM,ira,BUY,FLAG,approved
+2026-12-13,DAR,individual,BUY,PASS,approved
+2026-12-13,NBIX,individual,BUY,PASS,approved
+2026-12-13,NBIX,ira,BUY,PASS,approved
+2026-12-13,HST,ira,BUY,FLAG,approved
