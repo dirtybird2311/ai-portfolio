@@ -1,0 +1,56 @@
+{
+ "date": "2026-12-17",
+ "price_flags": {},
+ "triggers": [],
+ "news_screen": {
+  "ADM": {
+   "status": "watch",
+   "why": "Headlines highlight ADM's high dividend payout ratio (291% of FCF) and exposure to China trade policy shifts, which are relevant to the thesis but do not directly trigger the exit condition of guidance cut below $5.50 EPS. No new guidance announced."
+  },
+  "ALL": {
+   "status": "ok",
+   "why": "November catastrophe losses of $40M gross ($32M after-tax) are far below the $2.5B quarterly exit threshold. Recent share repurchase authorization and positive analyst sentiment support the thesis. No exit condition triggered."
+  },
+  "APA": {
+   "status": "watch",
+   "why": "Truist lowered price target to $44 from $50, signaling analyst caution, but this reflects valuation concerns rather than oil price movement. Headlines show mixed sentiment but no indication that WTI has fallen below $55/bbl. Monitor oil prices closely as the exit condition hinges on this macro metric."
+  },
+  "DAR": {
+   "status": "watch",
+   "why": "Abandonment of the collagen spinout due to regulatory conditions is a setback but does not directly undermine the Fuel Ingredients tailwind or trigger the RIN mandate exit condition. Food segment pressures are consistent with existing thesis. No exit condition met."
+  },
+  "DLTR": {
+   "status": "watch",
+   "why": "News of 75 store closures in 2026 and pivot to higher-priced merchandise represent operational restructuring. While this could affect near-term optics, no Q3 EPS guidance cut below $0.80 has been announced. Citi upgrade and positive retail commentary support the thesis, but execution risks warrant monitoring."
+  },
+  "DXCM": {
+   "status": "ok",
+   "why": "Headlines show no disclosure of operating margin guidance cuts or refinancing difficulties related to the October 2026 credit facility maturity. DexCom favorably compared to peers on growth and valuation. No exit condition triggered."
+  },
+  "LPG": {
+   "status": "watch",
+   "why": "The LPG headline about Lennar is unrelated to Golar LPG. No LPG-specific earnings or revenue guidance news provided. Cannot assess against the Q2 FY2027 revenue guidance exit threshold of $120M without direct company news."
+  },
+  "PBF": {
+   "status": "watch",
+   "why": "Evercore ISI lowered price target from $80 to $65, indicating analyst caution, but this reflects valuation compression rather than WTI falling below $70/bbl. No indication that crude prices have collapsed below the $70 exit threshold. Monitor oil price movements carefully."
+  },
+  "PGNY": {
+   "status": "ok",
+   "why": "Recent headlines remain positive on cash generation, buyback strategy, and affordable growth valuation. No indication that analyst consensus EPS estimates have fallen below $2.10 for the current fiscal year. Articles highlight improving earnings prospects."
+  },
+  "REGN": {
+   "status": "ok",
+   "why": "Announced upcoming Q4 2026 earnings and J.P. Morgan Healthcare Conference presentation. UBS commentary on linvoseltamab benefit in multiple myeloma is supportive. No FDA complete response letter for EYLEA HD pre-filled syringe disclosed. Exit condition not triggered."
+  },
+  "RS": {
+   "status": "watch",
+   "why": "News about Reliance joining Venezuelan oil project and mixed comparisons to sector peers are relevant to the commodity cycle but do not directly address the October 21 Q3 earnings revenue test. The Venezuelan oil deal could support longer-term macro tailwinds but outcome of Q3 earnings report remains uncertain."
+  },
+  "SNDK": {
+   "status": "watch",
+   "why": "SanDisk fell 7% after hours amid Micron's earnings miss and broader chip sector weakness. This reflects near-term sentiment headwinds but no Q2 FY2027 revenue guidance below $12.2B has been announced. Renewed US-China chip trade cooperation could be positive longer-term. Monitor for guidance revision."
+  }
+ },
+ "reviews": {}
+}
