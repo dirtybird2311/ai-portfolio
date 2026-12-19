@@ -1,33 +1,14 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-18",
  "accounts": {
   "individual": {
-   "cash": 0.5772322176206899
+   "cash": 2.519182359276442
   },
   "ira": {
-   "cash": 381.8063204909199
+   "cash": 575.1912465307826
   }
  },
  "positions": [
-  {
-   "ticker": "ALL",
-   "account": "individual",
-   "shares": 1.989029563,
-   "cost_basis": 454.29869225170637,
-   "buy_date": "2026-09-28",
-   "lots": [
-    {
-     "date": "2026-09-28",
-     "shares": 1.989029563,
-     "cost": 454.29869225170637
-    }
-   ],
-   "sector": "Financials",
-   "thesis": "ALL's improving underwriting income, strong positive analyst revisions, and cheap relative valuation provide modest upside support, though a sharp next-year EPS decline and weak recent price momentum temper conviction. Net edge is positive but not dramatic given the balanced bull/bear case.",
-   "exit_condition": "Quarterly catastrophe losses exceed $2.5 billion in a single quarter, reversing the recent improvement in underwriting income.",
-   "primary_driver": "credit spreads",
-   "conviction": 4
-  },
   {
    "ticker": "DLTR",
    "account": "individual",
@@ -98,8 +79,8 @@
   {
    "ticker": "ADM",
    "account": "ira",
-   "shares": 8.835217754999999,
-   "cost_basis": 650.6035158554146,
+   "shares": 15.046152726999999,
+   "cost_basis": 1034.5535162191497,
    "buy_date": "2026-10-20",
    "lots": [
     {
@@ -111,25 +92,30 @@
      "date": "2026-11-30",
      "shares": 4.617847613,
      "cost": 311.77999864713473
+    },
+    {
+     "date": "2026-12-18",
+     "shares": 6.210934972,
+     "cost": 383.9500003637351
     }
    ],
    "sector": "Consumer Staples",
-   "thesis": "ADM has a narrow sector-beating edge from improving guidance and expected credit-spread tightening. Weak cash conversion and biofuel-policy exposure keep the four-week forecast close to even.",
-   "exit_condition": "ADM cuts its FY2026 adjusted EPS guidance so that the range's lower bound falls below $5.50.",
+   "thesis": "Guidance, revisions and crushing profits modestly improve ADM's prospects relative to its 45.2% base rate. Policy and sweetener-demand risks leave sector outperformance slightly less likely than not.",
+   "exit_condition": "Exit the bullish case if ADM cuts its FY2026 adjusted EPS guidance floor below $5.50.",
    "primary_driver": "credit spreads",
-   "conviction": 4
+   "conviction": 3
   },
   {
    "ticker": "DXCM",
    "account": "ira",
-   "shares": 7.6122182679999995,
-   "cost_basis": 641.7099999924,
+   "shares": 3.7378641409999993,
+   "cost_basis": 315.10194708629996,
    "buy_date": "2026-10-06",
    "lots": [
     {
      "date": "2026-10-06",
-     "shares": 7.6122182679999995,
-     "cost": 641.7099999924
+     "shares": 3.7378641409999993,
+     "cost": 315.10194708629996
     }
    ],
    "sector": "Health Care",
@@ -177,25 +163,6 @@
    "conviction": 5
   },
   {
-   "ticker": "PBF",
-   "account": "ira",
-   "shares": 4.329957903648853,
-   "cost_basis": 360.90199126913194,
-   "buy_date": "2026-10-20",
-   "lots": [
-    {
-     "date": "2026-10-20",
-     "shares": 4.329957903648853,
-     "cost": 360.90199126913194
-    }
-   ],
-   "sector": "Energy",
-   "thesis": "PBF is strongly positioned due to excellent macro alignment with rising oil prices and massive upward earnings revisions. While one-off insurance gains flatter recent fundamentals and new obligations present risks, the tight fuel market and short-squeeze potential offer near-term upside.",
-   "exit_condition": "WTI crude oil falls below $70/bbl, undermining the reflation trade and refining margins.",
-   "primary_driver": "oil prices",
-   "conviction": 4
-  },
-  {
    "ticker": "LPG",
    "account": "individual",
    "shares": 7.774311182999999,
@@ -236,21 +203,26 @@
   {
    "ticker": "DAR",
    "account": "individual",
-   "shares": 3.644292893,
-   "cost_basis": 203.02000023916642,
+   "shares": 14.901555169999998,
+   "cost_basis": 741.0600064737106,
    "buy_date": "2026-11-16",
    "lots": [
     {
      "date": "2026-11-16",
      "shares": 3.644292893,
      "cost": 203.02000023916642
+    },
+    {
+     "date": "2026-12-18",
+     "shares": 11.257262276999999,
+     "cost": 538.0400062345442
     }
    ],
    "sector": "Consumer Staples",
-   "thesis": "DAR shows a strong fundamental turnaround in Fuel Ingredients and favorable oil-sensitivity alignment with the reflation macro regime, partially offset by Food segment margin pressure and mixed analyst revisions. Net positives modestly tilt the odds above the base rate.",
-   "exit_condition": "EPA reduces or delays RIN volume mandates below current finalized levels, reversing the Fuel segment profit tailwind",
-   "primary_driver": "oil/RINs pricing",
-   "conviction": 4
+   "thesis": "Oil exposure and documented Feed margin improvement give DAR a modest edge over its 51.5% base rate. DGD earnings dependence and tariff-related margin pressure keep the four-week forecast close to even.",
+   "exit_condition": "DAR reports a quarterly DGD joint-venture net loss, versus the latest reported quarterly equity income of $165.6 million.",
+   "primary_driver": "oil prices",
+   "conviction": 3
   },
   {
    "ticker": "STBA",
@@ -317,21 +289,26 @@
   {
    "ticker": "REGN",
    "account": "ira",
-   "shares": 0.31250823,
-   "cost_basis": 301.0454281236,
+   "shares": 0.517106469,
+   "cost_basis": 510.70542755646,
    "buy_date": "2026-11-16",
    "lots": [
     {
      "date": "2026-11-16",
      "shares": 0.31250823,
      "cost": 301.0454281236
+    },
+    {
+     "date": "2026-12-18",
+     "shares": 0.204598239,
+     "cost": 209.65999943286
     }
    ],
    "sector": "Health Care",
-   "thesis": "Starting from the 48.5% base rate, revisions, the Sanofi collaboration, and a possible regulatory decision give REGN a slight edge over its sector. EYLEA erosion, pipeline setbacks, and distributor concentration keep that edge narrow.",
-   "exit_condition": "The FDA issues a complete response letter for the EYLEA HD pre-filled syringe.",
-   "primary_driver": "pipeline execution",
-   "conviction": 3
+   "thesis": "REGN has genuine near-term catalysts (CHMP approval, Sanofi deal, strong estimate revisions) that offset concentration and EYLEA erosion risks, but the stock has already run up significantly, limiting further outperformance potential within the base-rate framework.",
+   "exit_condition": "EYLEA franchise revenue declines further below $1,700M quarterly or a major pipeline trial fails publicly, reversing the positive catalyst narrative",
+   "primary_driver": "Dupixent/pipeline catalysts",
+   "conviction": 4
   },
   {
    "ticker": "EVRG",
@@ -355,14 +332,14 @@
   {
    "ticker": "HALO",
    "account": "individual",
-   "shares": 7.728400208,
-   "cost_basis": 741.5399999576,
+   "shares": 4.9917726479999995,
+   "cost_basis": 478.9605855756,
    "buy_date": "2026-11-30",
    "lots": [
     {
      "date": "2026-11-30",
-     "shares": 7.728400208,
-     "cost": 741.5399999576
+     "shares": 4.9917726479999995,
+     "cost": 478.9605855756
     }
    ],
    "sector": "Health Care",
@@ -372,30 +349,16 @@
    "conviction": 4
   },
   {
-   "ticker": "SPY",
-   "account": "ira",
-   "shares": 1.121023286,
-   "cost_basis": 820.31999976336,
-   "buy_date": "2026-11-30",
-   "lots": [
-    {
-     "date": "2026-11-30",
-     "shares": 1.121023286,
-     "cost": 820.31999976336
-    }
-   ]
-  },
-  {
    "ticker": "SNDK",
    "account": "ira",
-   "shares": 10.987267904,
-   "cost_basis": 1025.3999948240885,
+   "shares": 2.850112770999999,
+   "cost_basis": 265.9902030392384,
    "buy_date": "2026-11-30",
    "lots": [
     {
      "date": "2026-11-30",
-     "shares": 10.987267904,
-     "cost": 1025.3999948240885
+     "shares": 2.850112770999999,
+     "cost": 265.9902030392384
     }
    ],
    "sector": "Technology",
@@ -403,6 +366,63 @@
    "exit_condition": "Company lowers its Q2 fiscal 2027 revenue guidance below $12.2 billion.",
    "primary_driver": "credit spreads",
    "conviction": 4
+  },
+  {
+   "ticker": "NBIX",
+   "account": "individual",
+   "shares": 1.475819899,
+   "cost_basis": 238.94999984709,
+   "buy_date": "2026-12-18",
+   "lots": [
+    {
+     "date": "2026-12-18",
+     "shares": 1.475819899,
+     "cost": 238.94999984709
+    }
+   ],
+   "sector": "Health Care",
+   "thesis": "NBIX shows improving estimate revisions, reasonable valuation on earnings yield, and a near-term R&D Day catalyst, but mixed earnings-reaction history and customer concentration/amortization risk offset much of this, leaving odds only modestly above the base rate.",
+   "exit_condition": "VYKAT XR commercial update at Dec 15 R&D Day shows quarter-over-quarter sales decline or guidance cut below current consensus of $10.59 EPS FY estimate",
+   "primary_driver": "Biotech catalyst/earnings momentum",
+   "conviction": 4
+  },
+  {
+   "ticker": "NBIX",
+   "account": "ira",
+   "shares": 1.892965227,
+   "cost_basis": 306.48999990357,
+   "buy_date": "2026-12-18",
+   "lots": [
+    {
+     "date": "2026-12-18",
+     "shares": 1.892965227,
+     "cost": 306.48999990357
+    }
+   ],
+   "sector": "Health Care",
+   "thesis": "NBIX shows improving estimate revisions, reasonable valuation on earnings yield, and a near-term R&D Day catalyst, but mixed earnings-reaction history and customer concentration/amortization risk offset much of this, leaving odds only modestly above the base rate.",
+   "exit_condition": "VYKAT XR commercial update at Dec 15 R&D Day shows quarter-over-quarter sales decline or guidance cut below current consensus of $10.59 EPS FY estimate",
+   "primary_driver": "Biotech catalyst/earnings momentum",
+   "conviction": 4
+  },
+  {
+   "ticker": "HST",
+   "account": "ira",
+   "shares": 41.240632805,
+   "cost_basis": 991.7400147887286,
+   "buy_date": "2026-12-18",
+   "lots": [
+    {
+     "date": "2026-12-18",
+     "shares": 41.240632805,
+     "cost": 991.7400147887286
+    }
+   ],
+   "sector": "Real Estate",
+   "thesis": "Despite ongoing wage pressures and headwinds from recent property dispositions, HST is seeing strong demand acceleration that allowed management to confidently raise RevPAR guidance. Analyst support and recent EPS estimate revisions slightly tilt the near-term setup in its favor.",
+   "exit_condition": "Management cuts full-year comparable hotel RevPAR growth guidance below 6.0%.",
+   "primary_driver": "transient demand",
+   "conviction": 3
   }
  ],
  "applied": [
@@ -480,6 +500,18 @@
   "f990b44dd124dd6a",
   "5293480f13729af8",
   "86ca45edd80e22ac",
-  "a885eda9dca0dbc6"
+  "a885eda9dca0dbc6",
+  "c94f9f759acd8629",
+  "efd58e1bdfb3b452",
+  "d7ae80b5d205986b",
+  "e87b967e1014af74",
+  "0c3849abbcbc66fb",
+  "babfea9cf8845cd2",
+  "a4bbfb1d345c2436",
+  "8d37332a62de6303",
+  "5ca3cfa523ec6b3b",
+  "7f0a9f758e8f1537",
+  "1eaa6fe5f2e23b47",
+  "e298ce28f0f47f16"
  ]
 }

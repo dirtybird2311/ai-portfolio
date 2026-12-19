@@ -8986,3 +8986,6 @@ portfolio_manager,claude-opus-5-5,95,4873,0,10385,0,False,False,0.10199,2026-12-
 portfolio_manager,claude-opus-5-5,169,5356,0,10385,0,False,False,0.11195,2026-12-18,rebuild
 portfolio_manager,claude-opus-5-5,95,5278,9908,909,0,False,False,0.15584,2026-12-18,rebuild
 portfolio_manager,claude-opus-5-5,169,4401,0,10817,0,False,False,0.09302,2026-12-18,rebuild
+watch_news,claude-haiku-4-5-20251001,4683,1003,0,0,0,False,False,0.0097,2026-12-18,watch
+watch_news,gemma-4-31b-it,4219,2062,0,0,0,False,False,0.0,2026-12-18,watch
+watch_escalation,claude-sonnet-5-5,4751,429,0,0,0,False,False,0.01379,2026-12-18,watch

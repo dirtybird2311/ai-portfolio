@@ -1,0 +1,69 @@
+{
+ "date": "2026-12-18",
+ "price_flags": {
+  "DXCM": {
+   "move": -0.44,
+   "flags": [
+    "volume 7.5x normal"
+   ]
+  }
+ },
+ "triggers": [],
+ "news_screen": {
+  "ADM": {
+   "status": "ok",
+   "why": "Headlines discuss dividend yield comparisons, cash flow metrics, and sector inclusion. None mention FY2026 adjusted EPS guidance or suggest a cut below the $5.50 exit threshold. Discussion of cost pressures is relevant context but not a guidance cut."
+  },
+  "APA": {
+   "status": "watch",
+   "why": "No direct oil price data in headlines, but comparative valuation discussion ('APA vs. FANG') suggests ongoing relevance. WTI remains above $55/bbl based on implied market conditions. No indication of price approaching the $55 exit level, but energy sector dynamics warrant monitoring."
+  },
+  "DAR": {
+   "status": "ok",
+   "why": "The headline about abandoning the collagen business spinout relates to DGD joint-venture strategy but does not report a quarterly DGD net loss. The exit condition requires a quarterly DGD net loss versus prior equity income of $165.6M, which this news does not constitute."
+  },
+  "DLTR": {
+   "status": "ok",
+   "why": "Citi upgrade to Buy and inclusion in value-retail outlook articles are positive for the thesis. No indication of Q3 EPS guidance cut below $0.80. Headlines support analyst revisions and momentum narrative."
+  },
+  "DXCM": {
+   "status": "ok",
+   "why": "Index rebalancing news (S&P 500 and Nasdaq-100) is neutral and administrative in nature. Does not address operating margin guidance or credit facility refinancing concerns. No threat to exit conditions."
+  },
+  "HST": {
+   "status": "ok",
+   "why": "Multiple positive headlines on Charlotte hotel joint ventures, dividend increases, and fair value analysis. No mention of RevPAR guidance cuts. Recent dividend actions and FFO-supporting investments align with positive thesis momentum."
+  },
+  "LPG": {
+   "status": "watch",
+   "why": "Lennar premarket decline headline is about homebuilders, not shipping. However, the LPG exit condition requires Q2 FY2027 revenue below $120M. The premarket news is unrelated to LPG operations but signals broader market volatility to monitor."
+  },
+  "NBIX": {
+   "status": "ok",
+   "why": "GARP framework article is positive, highlighting 29% EPS growth, low PEG ratio, and strong free cash flow. No mention of VYKAT XR commercial update decline or guidance cuts below $10.59 consensus. Supportive of thesis momentum ahead of Dec 15 R&D Day."
+  },
+  "PGNY": {
+   "status": "watch",
+   "why": "Mixed signals: Canaccord downgrade to Hold is a material analyst caution, but raised full-year guidance and record results are positive. Current consensus EPS estimate for FY remains above $2.10 exit threshold. Downgrade warrants attention but does not breach exit condition yet."
+  },
+  "REGN": {
+   "status": "ok",
+   "why": "Headlines confirm upcoming catalysts (Jan 29 earnings, JPM Healthcare Conference presentation) and Dupixent approval in Japan for new indication. No EYLEA revenue decline below $1,700M quarterly or major pipeline failures reported. Catalyst narrative intact."
+  },
+  "RS": {
+   "status": "ok",
+   "why": "Steel and materials sector headlines show strength (Nucor Q4 outlook, STLD projections, rising prices). Venezuelan oil deal adds diversification. No year-over-year revenue decline in Metals Service Centers reported. Positive estimate revision environment supported."
+  },
+  "SNDK": {
+   "status": "possible_break",
+   "why": "Multiple headlines signal severe near-term NAND price weakness ('Cracking Extremely Quickly,' prices falling fast) and demand concerns. While no formal Q2 FY2027 revenue guidance cut to $12.2B has been announced yet, the rapid price deterioration and analyst downgrades create material risk that guidance could be cut. This directly threatens the valuation/estimate revision thesis and warrants exit consideration."
+  }
+ },
+ "reviews": {
+  "SNDK": {
+   "verdict": "at_risk",
+   "action": "review",
+   "why": "No guidance cut has occurred, so the stated exit condition has not been triggered. However, falling NAND prices, Micron's NAND demand warning, and likely downward estimate revisions undermine the upward-revision leg of the thesis, so it needs close review."
+  }
+ }
+}
