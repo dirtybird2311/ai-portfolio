@@ -8989,3 +8989,14 @@ portfolio_manager,claude-opus-5-5,169,4401,0,10817,0,False,False,0.09302,2026-12
 watch_news,claude-haiku-4-5-20251001,4683,1003,0,0,0,False,False,0.0097,2026-12-18,watch
 watch_news,gemma-4-31b-it,4219,2062,0,0,0,False,False,0.0,2026-12-18,watch
 watch_escalation,claude-sonnet-5-5,4751,429,0,0,0,False,False,0.01379,2026-12-18,watch
+macro_extract,gemini-3.8-flash,13227,378,0,0,0,False,False,0.0,2026-12-18,macro
+macro_extract,gemini-3.8-flash,12431,966,0,0,0,False,False,0.0,2026-12-18,macro
+macro_extract,gemini-3.8-flash,13662,369,0,0,0,False,False,0.0,2026-12-18,macro
+macro_extract,gemini-3.8-flash,9569,148,0,0,0,False,False,0.0,2026-12-18,macro
+macro_extract,gemini-3.8-flash,10348,558,0,0,0,False,False,0.0,2026-12-18,macro
+macro_gather,claude-haiku-4-5-20251001,2574,4651,59090,0,5,False,False,0.14969,2026-12-18,macro
+macro_reason_3,gemini-3.8-flash,9740,8729,0,0,0,False,False,0.0,2026-12-18,macro
+macro_reason_4,xai:grok-4.3,8393,2054,0,0,0,False,False,0.01563,2026-12-18,macro
+macro_reason_1,claude-sonnet-5,782,11257,10760,0,0,True,False,0.07052,2026-12-18,macro
+macro_reason_2,claude-opus-5-5,784,9731,10760,0,0,True,False,0.12578,2026-12-18,macro
+macro_critic,claude-sonnet-5-5,11234,2221,9905,0,0,False,False,0.06944,2026-12-18,macro

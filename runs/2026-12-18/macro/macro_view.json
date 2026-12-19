@@ -1,0 +1,205 @@
+{
+ "date": "2026-12-18",
+ "status": "OK",
+ "regime": "Stagflation risk (growth down, inflation up)",
+ "fed": "hiking",
+ "tilts": {
+  "Technology": 0,
+  "Financials": 0,
+  "Health Care": 0,
+  "Energy": 0,
+  "Industrials": 0,
+  "Consumer Discretionary": 0,
+  "Consumer Staples": 0,
+  "Utilities": 0,
+  "Materials": 0,
+  "Real Estate": 0,
+  "Communication Services": 0
+ },
+ "sector_probabilities": {
+  "Technology": 0.4791,
+  "Financials": 0.5325,
+  "Health Care": 0.4891,
+  "Energy": 0.5325,
+  "Industrials": 0.5484,
+  "Consumer Discretionary": 0.5384,
+  "Consumer Staples": 0.5375,
+  "Utilities": 0.5484,
+  "Materials": 0.5159,
+  "Real Estate": 0.4473,
+  "Communication Services": 0.5262
+ },
+ "factor_view": {
+  "rates_10y": 0.0,
+  "oil": 0.0,
+  "dollar": 0.0,
+  "credit": 0.0,
+  "inflation_exp": 0.0
+ },
+ "weight_ranges_%": {
+  "Technology": [
+   0,
+   18
+  ],
+  "Financials": [
+   0,
+   18
+  ],
+  "Health Care": [
+   0,
+   18
+  ],
+  "Energy": [
+   0,
+   18
+  ],
+  "Industrials": [
+   0,
+   18
+  ],
+  "Consumer Discretionary": [
+   0,
+   18
+  ],
+  "Consumer Staples": [
+   0,
+   18
+  ],
+  "Utilities": [
+   0,
+   18
+  ],
+  "Materials": [
+   0,
+   18
+  ],
+  "Real Estate": [
+   0,
+   18
+  ],
+  "Communication Services": [
+   0,
+   18
+  ]
+ },
+ "triggers": [],
+ "why": [
+  "tripwire: Brent crude oil $/bbl moved -1.1 standard deviations since the last full run (101.36 -> 83.33)"
+ ],
+ "key_risks": [
+  "10-year Treasury yields breaking sustainably above 5.0% (FRED:DGS10: 4.99), causing broad valuation multiple contraction across equities.",
+  "Binary FOMC path deviation",
+  "Further oil supply loss vs threat",
+  "HY credit spreads at 94.6th-96th percentile and widening fast (FRED:BAMLH0A0HYM2 3.71) could accelerate into a broader credit event; recession model (CALC:recession_risk p=0.249) may understate this because the yield curve is not inverted (FRED:T10Y2Y 0.17) and its top driver list underweights credit-spread momentum.",
+  "High-yield credit spreads widening further from 3.71% (FRED:BAMLH0A0HYM2: 3.71, 94.6th percentile), signaling accelerating corporate stress.",
+  "Hot core PCE on 12-23 could reprice further Fed hikes and lift the 10y above 5%, hurting Tech, Real Estate and Discretionary.",
+  "Oil futures curve in steep backwardation (+6.9%, CALC:risk_indicators) signals a real current supply squeeze despite the spot price drop (tripwire -1.1SD); a geopolitical escalation could reverse the oil forecast sharply higher, hitting Consumer Discretionary/Industrials disproportionately (OIL SHOCK table).",
+  "Oil reversal: steep backwardation and short positioning could squeeze oil higher, reversing the Energy downgrade.",
+  "Policy/geopolitical uncertainty at extreme levels (USEPUINDXD 99th pct, EPUTRADE 95th pct, GRI 84th pct per CALC:risk_indicators) is a binary escalation risk not fully priced by the pullback model (CALC:pullback_risk p=0.162), whose drivers are mostly volatility/trend based.",
+  "Pullback: HY spreads +108bp in 3m, 96th-pct volatility and 99th-pct policy uncertainty may push risk above the 0.162 model estimate.",
+  "Recession model normal (0.249); a break in record-low claims would invalidate the benign labor read.",
+  "Section 301 tariff actions on 14 economies, including Mexico, could add to import-price inflation and hit Industrials and Discretionary supply chains.",
+  "Stagflation persistence: core PCE/CPI rising (FRED:PCEPILFE 3.26, FRED:CPILFESL 2.93) while payrolls negative (FRED:PAYEMS -6) and permits collapsing (FRED:PERMIT -2.1z) creates a policy bind for the Fed that historical regime data (HIST) only partially captures.",
+  "Trade policy escalation under Section 301 investigations into Mexico and other manufacturing sectors (NOTE:B6, NOTE:B7: 14) disrupting supply chains."
+ ],
+ "upcoming_events": [
+  {
+   "date": "2026-12-22",
+   "event": "Monthly State Retail Sales",
+   "exposed": [
+    "Consumer Discretionary"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "event": "GDP, Personal Income and Outlays (PCE inflation) release",
+   "exposed": [
+    "Technology",
+    "Consumer Discretionary",
+    "broad market via inflation surprise"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "event": "Q3 GDP plus Personal Income and Outlays, including core PCE",
+   "exposed": [
+    "rates",
+    "Technology",
+    "Real Estate",
+    "Consumer Discretionary"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "event": "BEA Gross Domestic Product and Corporate Profits release",
+   "exposed": [
+    "Industrials",
+    "Technology",
+    "Financials"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "event": "Personal Income and Outlays (PCE price index release)",
+   "exposed": [
+    "Consumer Discretionary",
+    "Consumer Staples",
+    "Utilities"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "event": "GDP and Personal Income releases",
+   "exposed": [
+    "Industrials",
+    "Consumer Discretionary"
+   ]
+  },
+  {
+   "date": "2027-01-15",
+   "event": "Section 301 excess-capacity actions follow-through (timing uncertain; packet gives no date)",
+   "exposed": [
+    "Industrials",
+    "Materials",
+    "Consumer Discretionary"
+   ]
+  },
+  {
+   "date": "2027-01-27",
+   "event": "FOMC meeting (first of 2027 cycle)",
+   "exposed": [
+    "Financials",
+    "Utilities",
+    "Real Estate",
+    "rate-sensitive sectors"
+   ]
+  },
+  {
+   "date": "2027-01-27",
+   "event": "FOMC meeting (late-January timing estimated from the prior-year calendar; exact date unconfirmed); hike vs pause",
+   "exposed": [
+    "Financials",
+    "Technology",
+    "Real Estate",
+    "dollar"
+   ]
+  },
+  {
+   "date": "2027-01-27",
+   "event": "FOMC Interest Rate Decision and Policy Statement",
+   "exposed": [
+    "Technology",
+    "Financials",
+    "Real Estate"
+   ]
+  },
+  {
+   "date": "2027-01-27",
+   "event": "FOMC meeting",
+   "exposed": [
+    "Financials",
+    "rates_10y"
+   ]
+  }
+ ]
+}

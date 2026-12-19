@@ -1,5 +1,5 @@
 {
- "date": "2026-12-12",
+ "date": "2026-12-18",
  "facts": {
   "SEP_FEDTARMD_2026": 4.1,
   "SEP_FEDTARMD_2027": 4.6,
@@ -47,80 +47,80 @@
    "z": -0.94
   },
   "IC4WSA": {
-   "latest": 191750.0,
-   "z": -2.1
+   "latest": 187000.0,
+   "z": -2.44
   },
   "DFF": {
    "latest": 4.14,
    "z": 0.15
   },
   "DGS2": {
-   "latest": 4.78,
-   "z": 0.92
+   "latest": 4.81,
+   "z": 0.96
   },
   "DGS10": {
-   "latest": 4.93,
-   "z": 1.24
+   "latest": 4.99,
+   "z": 1.32
   },
   "T10Y2Y": {
-   "latest": 0.14,
-   "z": 0.23
+   "latest": 0.17,
+   "z": 0.29
   },
   "BAMLH0A0HYM2": {
-   "latest": 3.76,
-   "z": 2.08
+   "latest": 3.71,
+   "z": 1.95
   },
   "NFCI": {
-   "latest": -0.42,
-   "z": -0.25
+   "latest": -0.43,
+   "z": -0.33
   },
   "DCOILWTICO": {
-   "latest": 84.21,
-   "z": 0.31
+   "latest": 77.73,
+   "z": -0.16
   },
   "DCOILBRENTEU": {
-   "latest": 101.36,
-   "z": 0.92
+   "latest": 83.33,
+   "z": -0.15
   },
   "DTWEXBGS": {
-   "latest": 124.59,
-   "z": 1.0
+   "latest": 125.16,
+   "z": 1.17
   },
   "MORTGAGE30US": {
-   "latest": 7.23,
-   "z": 0.95
+   "latest": 7.15,
+   "z": 0.87
   },
   "PERMIT": {
-   "latest": 1297.0,
-   "z": -1.53
+   "latest": 1191.0,
+   "z": -2.14
   },
   "TOTLL": {
-   "latest": 7.33,
-   "z": 0.45
+   "latest": 7.58,
+   "z": 0.53
   },
   "DHHNGSP": {
-   "latest": 3.09,
-   "z": -0.27
+   "latest": 3.29,
+   "z": -0.16
   },
   "PCOPPUSDM": {
-   "latest": 14507.97,
-   "z": 2.52
+   "latest": 13108.56,
+   "z": 1.69
   },
   "GASREGW": {
-   "latest": 3.46,
-   "z": -0.14
+   "latest": 3.39,
+   "z": -0.29
   },
   "PFOODINDEXM": {
-   "latest": 138.71,
-   "z": 0.32
+   "latest": 130.04,
+   "z": -0.65
   },
   "IR": {
-   "latest": 9.23,
-   "z": 1.31
+   "latest": 9.7,
+   "z": 1.42
   },
   "RSAFS": {
-   "latest": 6.82,
-   "z": 0.52
+   "latest": 6.25,
+   "z": 0.44
   },
   "PSAVERT": {
    "latest": 4.1,
@@ -131,40 +131,40 @@
    "z": 1.87
   },
   "T10YIE": {
-   "latest": 2.09,
-   "z": -1.7
+   "latest": 2.14,
+   "z": -1.38
   },
   "A191RL1Q225SBEA": {
    "latest": 4.3,
    "z": 0.96
   },
   "GDPNOW": {
-   "latest": 1.51,
-   "z": -0.43
+   "latest": 1.47,
+   "z": -0.46
   },
   "INDPRO": {
-   "latest": 1.66,
-   "z": 0.67
+   "latest": 1.84,
+   "z": 0.86
   },
   "UMCSENT": {
-   "latest": 48.0,
-   "z": -1.63
+   "latest": 51.5,
+   "z": -1.18
   },
   "VIXCLS": {
-   "latest": 26.23,
-   "z": 1.49
+   "latest": 20.38,
+   "z": 0.34
   },
   "OVXCLS": {
-   "latest": 36.71,
-   "z": -0.46
+   "latest": 40.3,
+   "z": -0.17
   },
   "EPUTRADE": {
    "latest": 1273.75,
    "z": 0.09
   },
   "USEPUINDXD": {
-   "latest": 641.91,
-   "z": 3.11
+   "latest": 792.07,
+   "z": 3.93
   },
   "SAHMREALTIME": {
    "latest": -0.03,
@@ -183,16 +183,16 @@
    "z": -0.53
   },
   "DTB3": {
-   "latest": 4.25,
-   "z": 0.23
+   "latest": 4.29,
+   "z": 0.26
   },
   "DRTSCILM": {
    "latest": 1.7,
    "z": -0.68
   },
   "PALLFNFINDEXM": {
-   "latest": 224.91,
-   "z": 1.69
+   "latest": 208.51,
+   "z": 1.01
   },
   "BOPGSTB": {
    "latest": -120267.0,

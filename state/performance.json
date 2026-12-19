@@ -1,127 +1,127 @@
 {
- "date": "2026-12-12",
+ "date": "2026-12-18",
  "inception": "2026-09-28",
  "metrics": {
   "AI actual": {
-   "since_inception_%": -1.89,
-   "1m_%": -6.61,
+   "since_inception_%": -94.22,
+   "1m_%": -94.3,
    "3m_%": null,
    "6m_%": null,
-   "volatility_%": 20.2,
-   "max_drawdown_%": -8.07,
-   "sharpe": -0.35,
-   "value": 9799.66,
-   "days": 54
+   "volatility_%": 197.4,
+   "max_drawdown_%": -94.58,
+   "sharpe": -2.08,
+   "value": 577.71,
+   "days": 59
   },
   "AI as recommended": {
-   "since_inception_%": -4.44,
-   "1m_%": -7.05,
+   "since_inception_%": -100.0,
+   "1m_%": -100.0,
    "3m_%": null,
    "6m_%": null,
-   "volatility_%": 20.2,
-   "max_drawdown_%": -9.69,
-   "sharpe": -0.97,
-   "value": 9556.43,
-   "days": 54
+   "volatility_%": 209.4,
+   "max_drawdown_%": -100.0,
+   "sharpe": -2.13,
+   "value": 0.0,
+   "days": 59
   },
   "Screen-only control": {
-   "since_inception_%": -13.74,
-   "1m_%": -10.53,
+   "since_inception_%": -100.01,
+   "1m_%": -100.01,
    "3m_%": null,
    "6m_%": null,
-   "volatility_%": 18.9,
-   "max_drawdown_%": -15.52,
-   "sharpe": -3.63,
-   "value": 8625.54,
-   "days": 54
+   "volatility_%": 208.8,
+   "max_drawdown_%": -100.01,
+   "sharpe": -2.39,
+   "value": -0.86,
+   "days": 59
   },
   "Equal-weight (same picks)": {
-   "since_inception_%": -4.16,
-   "1m_%": -7.29,
+   "since_inception_%": -100.0,
+   "1m_%": -100.0,
    "3m_%": null,
    "6m_%": null,
-   "volatility_%": 23.1,
-   "max_drawdown_%": -9.42,
-   "sharpe": -0.76,
-   "value": 9583.99,
-   "days": 54
+   "volatility_%": 209.7,
+   "max_drawdown_%": -100.0,
+   "sharpe": -2.13,
+   "value": 0.0,
+   "days": 59
   },
   "No-macro (top-rated, no PM)": {
-   "since_inception_%": -13.97,
-   "1m_%": -10.09,
+   "since_inception_%": -100.0,
+   "1m_%": -100.0,
    "3m_%": null,
    "6m_%": null,
-   "volatility_%": 29.0,
-   "max_drawdown_%": -17.61,
-   "sharpe": -2.32,
-   "value": 8602.96,
-   "days": 54
+   "volatility_%": 210.0,
+   "max_drawdown_%": -100.0,
+   "sharpe": -2.34,
+   "value": 0.35,
+   "days": 59
   },
   "SPY": {
-   "since_inception_%": -7.88,
-   "1m_%": -7.18,
+   "since_inception_%": -100.0,
+   "1m_%": -100.0,
    "3m_%": null,
    "6m_%": null,
-   "volatility_%": 22.0,
-   "max_drawdown_%": -11.46,
-   "sharpe": -1.66,
-   "value": 9212.13,
-   "days": 54
+   "volatility_%": 209.5,
+   "max_drawdown_%": -100.0,
+   "sharpe": -2.19,
+   "value": 0.0,
+   "days": 59
   },
   "SPTM (S&P 1500)": {
-   "since_inception_%": -7.44,
-   "1m_%": -7.04,
+   "since_inception_%": -100.0,
+   "1m_%": -100.0,
    "3m_%": null,
    "6m_%": null,
-   "volatility_%": 21.5,
-   "max_drawdown_%": -10.95,
-   "sharpe": -1.6,
-   "value": 9256.14,
-   "days": 54
+   "volatility_%": 209.4,
+   "max_drawdown_%": -100.0,
+   "sharpe": -2.19,
+   "value": 0.0,
+   "days": 59
   },
   "Macro tilts (sector ETFs)": {
-   "since_inception_%": 0.67,
-   "1m_%": -4.31,
+   "since_inception_%": -100.02,
+   "1m_%": -100.02,
    "3m_%": null,
    "6m_%": null,
-   "volatility_%": 13.9,
-   "max_drawdown_%": -6.0,
-   "sharpe": 0.3,
-   "value": 10066.94,
-   "days": 54
+   "volatility_%": 209.0,
+   "max_drawdown_%": -100.02,
+   "sharpe": -2.06,
+   "value": -2.0,
+   "days": 59
   },
   "Momentum rule (sector ETFs)": {
-   "since_inception_%": -3.21,
-   "1m_%": -5.98,
+   "since_inception_%": -100.01,
+   "1m_%": -100.01,
    "3m_%": null,
    "6m_%": null,
-   "volatility_%": 15.0,
-   "max_drawdown_%": -7.96,
-   "sharpe": -0.96,
-   "value": 9679.2,
-   "days": 54
+   "volatility_%": 208.9,
+   "max_drawdown_%": -100.01,
+   "sharpe": -2.14,
+   "value": -0.96,
+   "days": 59
   },
   "AI actual (after AI costs)": {
-   "since_inception_%": -2.38,
-   "1m_%": -6.86,
+   "since_inception_%": -95.02,
+   "1m_%": -95.08,
    "3m_%": null,
    "6m_%": null,
-   "volatility_%": 20.4,
-   "max_drawdown_%": -8.4,
-   "sharpe": -0.46,
-   "value": 9730.57,
-   "days": 54
+   "volatility_%": 199.0,
+   "max_drawdown_%": -95.33,
+   "sharpe": -2.09,
+   "value": 496.07,
+   "days": 59
   },
   "AI actual (after costs and est. tax)": {
-   "since_inception_%": -3.84,
-   "1m_%": -6.86,
+   "since_inception_%": -96.33,
+   "1m_%": -95.08,
    "3m_%": null,
    "6m_%": null,
-   "volatility_%": 20.4,
-   "max_drawdown_%": -8.4,
-   "sharpe": -0.46,
-   "value": 9730.57,
-   "days": 54
+   "volatility_%": 199.0,
+   "max_drawdown_%": -95.33,
+   "sharpe": -2.09,
+   "value": 496.07,
+   "days": 59
   }
  },
  "attribution": [
@@ -143,8 +143,7 @@
    "selection_%": 2.17,
    "selection_S&P 400_%": 0.74,
    "selection_S&P 600_%": 1.36,
-   "selection_S&P 500_%": 0.09,
-   "selection_other_%": -0.01
+   "selection_S&P 500_%": 0.08
   },
   {
    "period_start": "2026-10-05",
@@ -152,10 +151,10 @@
    "spy_%": -1.08,
    "allocation_%": 3.88,
    "selection_%": -1.15,
-   "selection_other_%": 0.43,
+   "selection_S&P 500_%": -0.39,
    "selection_S&P 600_%": -1.33,
-   "selection_S&P 500_%": -1.47,
-   "selection_S&P 400_%": 1.22
+   "selection_S&P 400_%": 1.22,
+   "selection_other_%": -0.65
   },
   {
    "period_start": "2026-10-19",
@@ -163,8 +162,7 @@
    "spy_%": -1.88,
    "allocation_%": 3.68,
    "selection_%": -0.09,
-   "selection_S&P 500_%": -1.48,
-   "selection_other_%": 0.34,
+   "selection_S&P 500_%": -1.14,
    "selection_S&P 600_%": 0.62,
    "selection_S&P 400_%": 0.43
   },
@@ -174,9 +172,8 @@
    "spy_%": -1.62,
    "allocation_%": -0.05,
    "selection_%": -2.24,
-   "selection_S&P 500_%": -1.87,
+   "selection_S&P 500_%": -1.66,
    "selection_S&P 400_%": -0.33,
-   "selection_other_%": 0.2,
    "selection_S&P 600_%": -0.25
   },
   {
@@ -185,40 +182,45 @@
    "spy_%": -0.95,
    "allocation_%": -0.88,
    "selection_%": 0.27,
-   "selection_S&P 500_%": 0.82,
-   "selection_S&P 600_%": 0.28,
-   "selection_S&P 400_%": -0.81,
-   "selection_other_%": -0.01
+   "selection_S&P 500_%": 0.9,
+   "selection_S&P 600_%": 0.18,
+   "selection_S&P 400_%": -0.81
   },
   {
    "period_start": "2026-11-30",
-   "portfolio_%": -4.26,
-   "spy_%": -3.77,
-   "allocation_%": 0.28,
-   "selection_%": -0.77,
-   "selection_S&P 500_%": -1.05,
-   "selection_S&P 600_%": 0.1,
-   "selection_S&P 400_%": 0.24,
-   "selection_other_%": -0.06
+   "portfolio_%": -2.95,
+   "spy_%": -1.88,
+   "allocation_%": -1.36,
+   "selection_%": 0.29,
+   "selection_S&P 500_%": -0.33,
+   "selection_S&P 600_%": -0.39,
+   "selection_S&P 400_%": 1.02
+  },
+  {
+   "period_start": "2026-12-17",
+   "portfolio_%": 0.0,
+   "spy_%": NaN,
+   "allocation_%": NaN,
+   "selection_%": 0.0
   }
  ],
  "scorecards": {
   "by_conviction": {
    "1": {
-    "avg_excess_%": -2.73,
-    "n": 21
+    "avg_excess_%": -2.04,
+    "n": 28
    },
    "2": {
-    "avg_excess_%": -0.76,
-    "n": 95
+    "avg_excess_%": -0.06,
+    "n": 113
    },
    "3": {
-    "avg_excess_%": 0.26,
-    "n": 261
+    "avg_excess_%": 0.36,
+    "n": 306
    },
    "4": {
-    "avg_excess_%": -0.77,
-    "n": 97
+    "avg_excess_%": -0.98,
+    "n": 109
    },
    "5": {
     "avg_excess_%": 0.48,
@@ -227,124 +229,124 @@
   },
   "by_debate_winner": {
    "bear": {
-    "avg_excess_%": -0.94,
-    "n": 216
+    "avg_excess_%": -0.71,
+    "n": 252
    },
    "bull": {
-    "avg_excess_%": -0.6,
-    "n": 123
+    "avg_excess_%": -0.77,
+    "n": 142
    },
    "draw": {
-    "avg_excess_%": 1.02,
-    "n": 136
+    "avg_excess_%": 1.4,
+    "n": 163
    }
   },
-  "conviction_weighting": "not yet (6 graded rebuilds, 475 picks; need 6 and 40 with a 1-pt edge)",
+  "conviction_weighting": "not yet (7 graded rebuilds, 557 picks; need 6 and 40 with a 1-pt edge)",
   "signal_spread_1wk_%": {
    "momentum": {
-    "avg_%": -0.26,
+    "avg_%": -0.19,
     "weeks": 11,
     "positive_weeks_%": 45
    },
    "earnings": {
-    "avg_%": -0.11,
+    "avg_%": -0.12,
     "weeks": 11,
     "positive_weeks_%": 55
    },
    "reaction": {
-    "avg_%": 0.2,
+    "avg_%": 0.21,
     "weeks": 11,
-    "positive_weeks_%": 64
+    "positive_weeks_%": 82
    },
    "industry": {
-    "avg_%": -0.5,
+    "avg_%": -0.52,
     "weeks": 11,
     "positive_weeks_%": 55
    },
    "quality": {
-    "avg_%": 0.53,
+    "avg_%": 0.58,
     "weeks": 11,
     "positive_weeks_%": 82
    },
    "value": {
-    "avg_%": 0.24,
+    "avg_%": 0.28,
     "weeks": 11,
-    "positive_weeks_%": 36
+    "positive_weeks_%": 45
    },
    "insider": {
-    "avg_%": 0.14,
+    "avg_%": 0.13,
     "weeks": 11,
     "positive_weeks_%": 64
    },
    "reversal": {
-    "avg_%": 0.53,
+    "avg_%": 0.48,
     "weeks": 11,
     "positive_weeks_%": 55
    },
    "composite": {
-    "avg_%": 0.07,
+    "avg_%": 0.14,
     "weeks": 11,
-    "positive_weeks_%": 45
+    "positive_weeks_%": 64
    },
    "resid_momentum": {
-    "avg_%": -0.44,
+    "avg_%": -0.37,
     "weeks": 10,
     "positive_weeks_%": 40
    },
    "riskadj_momentum": {
-    "avg_%": -0.54,
+    "avg_%": -0.49,
     "weeks": 10,
     "positive_weeks_%": 40
    },
    "high_52w": {
-    "avg_%": -0.1,
+    "avg_%": -0.08,
     "weeks": 10,
     "positive_weeks_%": 40
    },
    "frog_momentum": {
-    "avg_%": -0.54,
+    "avg_%": -0.48,
     "weeks": 10,
-    "positive_weeks_%": 40
+    "positive_weeks_%": 30
    },
    "low_vol": {
-    "avg_%": 0.42,
+    "avg_%": 0.39,
     "weeks": 10,
     "positive_weeks_%": 40
    },
    "roic": {
-    "avg_%": 0.22,
+    "avg_%": 0.28,
     "weeks": 10,
     "positive_weeks_%": 60
    },
    "stability": {
-    "avg_%": 0.37,
+    "avg_%": 0.36,
     "weeks": 10,
-    "positive_weeks_%": 70
+    "positive_weeks_%": 60
    },
    "fscore": {
-    "avg_%": 0.24,
+    "avg_%": 0.29,
     "weeks": 10,
     "positive_weeks_%": 80
    },
    "net_issuance": {
-    "avg_%": 0.38,
+    "avg_%": 0.33,
     "weeks": 10,
     "positive_weeks_%": 60
    },
    "asset_growth": {
-    "avg_%": 0.4,
+    "avg_%": 0.35,
     "weeks": 10,
-    "positive_weeks_%": 60
+    "positive_weeks_%": 50
    },
    "low_short": {
-    "avg_%": 0.0,
+    "avg_%": 0.06,
     "weeks": 10,
     "positive_weeks_%": 60
    },
    "filing_similarity": {
-    "avg_%": 0.29,
+    "avg_%": 0.23,
     "weeks": 10,
-    "positive_weeks_%": 70
+    "positive_weeks_%": 60
    },
    "cap_bumped_vs_replacements": {
     "avg_%": -2.04,
@@ -463,42 +465,42 @@
    }
   },
   "macro_predictions": {
-   "graded": 112,
-   "hit_rate_%": 39.3
+   "graded": 123,
+   "hit_rate_%": 41.5
   }
  },
  "drawdown": {
   "level": 0,
-  "relative_drawdown_%": -3.79,
-  "as_of": "2026-12-12"
+  "relative_drawdown_%": NaN,
+  "as_of": "2026-12-18"
  },
- "ai_cost_total": 69.57,
- "est_tax": 114.27,
+ "ai_cost_total": 81.64,
+ "est_tax": 129.16,
  "robinhood_differences": [
   "Alpaca paper OXY: book 0 shares, Alpaca 1.17594",
-  "Alpaca paper PBF: book 4.32996 shares, Alpaca 4.49058",
+  "Alpaca paper PBF: book 0 shares, Alpaca 0.160622",
   "Alpaca paper RS: book 2.06478 shares, Alpaca 2.14961"
  ],
  "evaluation_rule": {
   "look": 0,
-  "months": 2.5,
+  "months": 2.7,
   "stat": {
-   "dates": 5,
-   "mean_ic": 0.116,
-   "t": 1.98,
-   "hit_%": 100,
-   "effective_n": 2.5
+   "dates": 6,
+   "mean_ic": 0.069,
+   "t": 0.84,
+   "hit_%": 83,
+   "effective_n": 3.0
   },
   "panel_vs_base": {
-   "n": 397,
-   "dates": 5,
-   "improvement": 0.00127,
-   "t": 0.77,
-   "upper95": 0.00449,
-   "lower95": -0.00195
+   "n": 479,
+   "dates": 6,
+   "improvement": 0.00024,
+   "t": 0.12,
+   "upper95": 0.00412,
+   "lower95": -0.00364
   },
   "promotion_candidates": [],
   "verdict": "collecting",
-  "why": "2.5 months of decisions; first scheduled look at 3 months"
+  "why": "2.7 months of decisions; first scheduled look at 3 months"
  }
 }

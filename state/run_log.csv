@@ -378,3 +378,7 @@ time,stage,status,cost,calls,fallbacks,seconds,paper,code_version,config_hash,er
 2026-12-18 14:51,orders,quiet,0.0,0,0,0,True,b75ba8e10a6c,6816d7eb9fc6,
 2026-12-18 16:06,orders,quiet,0.0,0,0,0,True,08df7cc4b44f,20fdd237ac8a,
 2026-12-18 19:48,watch,FLAG,0.0235,3,0,132,True,c7cb22d1e0da,6816d7eb9fc6,
+2026-12-18 20:39,macro,OK,0.4311,11,0,603,True,0c792605c83d,20fdd237ac8a,
+2026-12-18 21:09,screen,ok,0.0,0,0,1810,True,0c792605c83d,20fdd237ac8a,
+2026-12-18 21:13,history,features,0.0,0,0,226,True,0c792605c83d,20fdd237ac8a,
+2026-12-18 21:14,track,ok,0.0,0,0,47,True,0c792605c83d,6816d7eb9fc6,

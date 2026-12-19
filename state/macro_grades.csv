@@ -131,3 +131,25 @@ date,sector,horizon,excess,beat
 2026-10-09,Materials,8w,0.10325,1
 2026-10-09,Real Estate,8w,0.12035,1
 2026-10-09,Communication Services,8w,0.07194,1
+2026-10-16,Technology,8w,-0.08097,0
+2026-10-16,Financials,8w,0.06078,1
+2026-10-16,Health Care,8w,0.10301,1
+2026-10-16,Energy,8w,-0.05824,0
+2026-10-16,Industrials,8w,0.05671,1
+2026-10-16,Consumer Discretionary,8w,0.09466,1
+2026-10-16,Consumer Staples,8w,0.10956,1
+2026-10-16,Utilities,8w,0.11446,1
+2026-10-16,Materials,8w,0.04375,1
+2026-10-16,Real Estate,8w,0.1458,1
+2026-10-16,Communication Services,8w,0.08275,1
+2026-11-13,Technology,4w,-0.00801,0
+2026-11-13,Financials,4w,-0.02286,0
+2026-11-13,Health Care,4w,0.00562,1
+2026-11-13,Energy,4w,-0.03623,0
+2026-11-13,Industrials,4w,0.03038,1
+2026-11-13,Consumer Discretionary,4w,0.03143,1
+2026-11-13,Consumer Staples,4w,0.01868,1
+2026-11-13,Utilities,4w,0.01889,1
+2026-11-13,Materials,4w,0.00202,1
+2026-11-13,Real Estate,4w,0.05271,1
+2026-11-13,Communication Services,4w,0.08058,1
