@@ -1,0 +1,52 @@
+{
+ "date": "2026-12-21",
+ "price_flags": {},
+ "triggers": [],
+ "news_screen": {
+  "ADM": {
+   "status": "watch",
+   "why": "ADM raised FY2026 adjusted EPS guidance for the third time this year, well above the $5.50 exit threshold. The Farm Bill passage with E15 expansion is a positive for ADM's ethanol/biofuel exposure, though analysts note widespread adoption could take years. No exit condition triggered, but thesis support is incremental rather than transformative."
+  },
+  "DAR": {
+   "status": "ok",
+   "why": "Harbor SMID Cap Value ETF performance report is generic sector commentary with no DAR-specific news. No information on DGD joint-venture earnings (the critical exit condition) or Feed margin developments."
+  },
+  "DLTR": {
+   "status": "ok",
+   "why": "DLTR raised FY2026 guidance on strong traffic, multi-price initiatives, and store execution\u2014directly supporting the thesis. Q3 comps rose 4.6% on traffic and consumables. No indication of Q3 EPS guidance being cut below $0.80. Store conversion saturation and margin mix concerns are known headwinds already factored into the thesis."
+  },
+  "DXCM": {
+   "status": "watch",
+   "why": "Remote patient monitoring market forecast shows strong growth tailwinds for diabetes management (DXCM's core market), supporting the sector tailwind thesis. However, Sana Biotechnology's FDA clearance for a potential type 1 diabetes cell therapy represents a longer-term competitive risk to DXCM's franchise. No imminent exit condition triggered (no operating margin guidance cut or refinancing disclosure), but the competitive landscape is worth monitoring."
+  },
+  "EVRG": {
+   "status": "watch",
+   "why": "No headline directly addresses the MPSC rate case decision, which is the critical near-term catalyst. The valuation concern article raises questions about dividend durability but doesn't signal a rate case denial. Exit condition (substantial shortfall in rate request authorization) remains unresolved pending the MPSC ruling."
+  },
+  "HALO": {
+   "status": "ok",
+   "why": "Generic biotech value article with no HALO-specific news. No disclosure of revenue guidance cuts or changes to FY2026 lower bound guidance."
+  },
+  "HST": {
+   "status": "ok",
+   "why": "Housing market weakness and single-family starts at six-year lows are macro headwinds, but the article focuses on housing construction, not hotel RevPAR demand. HST's RevPAR guidance remains intact based on recent demand acceleration narrative. No indication that comparable hotel RevPAR growth guidance has been cut below 6.0%."
+  },
+  "NBIX": {
+   "status": "watch",
+   "why": "NBIX clears growth and technical screens with strong revenue momentum, supporting the thesis. However, the R&D Day catalyst (Dec 15) has not yet occurred, and that is the key event to assess VYKAT XR commercial performance against the $10.59 FY consensus EPS target. Waiting on this critical update."
+  },
+  "REGN": {
+   "status": "ok",
+   "why": "Dupixent pediatric CSU approval in Japan is incremental positive news supporting the strong pipeline narrative, but does not address EYLEA franchise decline risks or the main near-term catalysts (CHMP approval, Sanofi deal). No indication of EYLEA revenue falling below $1,700M quarterly or major pipeline failures."
+  },
+  "RS": {
+   "status": "ok",
+   "why": "Ingevity portfolio transformation is unrelated to RS. The exit condition depends on the October 21 Q3 earnings report (a past event in this scenario timeline), and no RS-specific headline addresses Metals Service Centers revenue trends."
+  },
+  "SNDK": {
+   "status": "watch",
+   "why": "Multiple headlines signal memory market softness: Micron reports consumer demand slump with smartphone units falling high-teens in 2026, data center demand is tight, and NAND prices are sliding (Wells Fargo $100 target). These negatives pressure SNDK's near-term demand outlook. However, no indication that Q2 FY2027 revenue guidance has been cut below $12.2 billion. Monitor for formal guidance revision."
+  }
+ },
+ "reviews": {}
+}
