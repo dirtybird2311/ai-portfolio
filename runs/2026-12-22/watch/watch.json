@@ -1,0 +1,56 @@
+{
+ "date": "2026-12-22",
+ "price_flags": {},
+ "triggers": [],
+ "news_screen": {
+  "ADM": {
+   "status": "watch",
+   "why": "Farm bill passage with year-round E15 expansion is policy tailwind relevant to ADM's sweetener/ethanol exposure, but doesn't directly address the $5.50 EPS guidance floor exit condition. Positive for thesis but not decisive."
+  },
+  "APA": {
+   "status": "ok",
+   "why": "Generic premarket movers note mentioning energy stocks advancing doesn't provide specific oil price data or WTI directional signal needed to assess the $55/bbl exit condition."
+  },
+  "DLTR": {
+   "status": "ok",
+   "why": "Multiple headlines confirm raised FY26 guidance, strong traffic growth, and positive analyst revisions\u2014all supporting the thesis. No indication of Q3 EPS guidance cut below $0.80; headlines actually reinforce the bullish narrative with traffic surge and margin considerations being forward-looking, not guidance cuts."
+  },
+  "DXCM": {
+   "status": "watch",
+   "why": "Sana Biotechnology's FDA clearance for type 1 diabetes cell therapy targeting a 'functional cure' is a competitive threat to DXCM's core CGM market. While not an immediate operating margin or refinancing issue, it represents meaningful longer-term competitive pressure on the diabetes management thesis."
+  },
+  "EVRG": {
+   "status": "watch",
+   "why": "Headline questions dividend durability and modest growth relative to valuation, but doesn't address the MPSC rate case order outcome. The pending rate decision remains the key catalyst, and this article raises valuation concerns that indirectly pressure the case for dividend growth, but no direct rate case news."
+  },
+  "HALO": {
+   "status": "ok",
+   "why": "Article on historical 10-year returns is backward-looking and doesn't provide current guidance or revenue metric information relevant to the $1.860B FY2026 revenue guidance floor exit condition."
+  },
+  "NBIX": {
+   "status": "watch",
+   "why": "Articles reference competitor Eton's strong sales momentum and premium valuation dynamics in rare disease space, plus Neurocrine's bullish technical setup. However, no specific VYKAT XR commercial update or Q3 sales/EPS guidance information tied to the Dec 15 R&D Day catalyst."
+  },
+  "PGNY": {
+   "status": "watch",
+   "why": "Article directly challenges the buyback thesis, noting buyback spending exceeded free cash flow and raises profitability gap concerns. While not explicitly cutting FY consensus EPS below $2.10, it signals structural earnings sustainability questions that warrant monitoring before next guidance."
+  },
+  "REGN": {
+   "status": "ok",
+   "why": "Multiple headlines confirm positive catalysts: Phase 3 PNH trial success, Japan Dupixent approval, and analyst target increases. No evidence of EYLEA franchise revenue decline below $1,700M quarterly or pipeline failures; pipeline actually strengthening with new data."
+  },
+  "RS": {
+   "status": "ok",
+   "why": "Articles cover upstream mining/chemicals sector developments (Rio Tinto, Braskem, DuPont, Ingevity) but provide no direct information on RS's Metals Service Centers revenue trends or October 21 earnings preview needed to assess the YoY revenue decline exit condition."
+  },
+  "SNDK": {
+   "status": "watch",
+   "why": "Multiple articles raise concerns: chip export bill passage (7% drop), NAND demand weakness per Micron, inventory clearing pressure, and Chinese demand headwinds. While no explicit Q2 FY2027 revenue guidance cut disclosed, the demand environment signals are deteriorating and could force guidance revisions soon."
+  },
+  "STBA": {
+   "status": "ok",
+   "why": "Upgraded to Strong Buy with improved estimates and analyst revisions supporting the thesis. No indication of sequential NIM decline of 10+ basis points in next filing; headlines reinforce bullish sentiment with oversold technicals and Strong Buy ratings."
+  }
+ },
+ "reviews": {}
+}
