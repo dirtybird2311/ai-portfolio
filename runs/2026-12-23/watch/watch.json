@@ -1,0 +1,60 @@
+{
+ "date": "2026-12-23",
+ "price_flags": {},
+ "triggers": [],
+ "news_screen": {
+  "APA": {
+   "status": "ok",
+   "why": "Energy stocks rising in premarket is consistent with the reflationary thesis. No indication of WTI falling below $55/bbl or reversal of oil tailwind. Headline supports thesis rather than signaling exit condition."
+  },
+  "DLTR": {
+   "status": "watch",
+   "why": "Multiple headlines focus on cash flow concerns and valuation questions post-23% run-up. While no Q3 EPS guidance cut below $0.80 is disclosed, investor scrutiny on cash generation and 'what future gains assume' warrants monitoring for potential guidance cuts ahead of next earnings."
+  },
+  "DXCM": {
+   "status": "ok",
+   "why": "Abbott article mentions diabetes business cooling but is about Abbott (ABT), not DXCM. Nasdaq reconstitution article is unrelated. No disclosure of operating margin guidance cut below 20% or refinancing difficulty tied to October 2026 maturity."
+  },
+  "EVRG": {
+   "status": "watch",
+   "why": "Headline notes analysts remain 'cautiously optimistic' despite Evergy outperforming utilities. Suggests limited enthusiasm. No specific mention of MPSC rate case order yet, but lack of decisive positive commentary on the pending rate decision (key catalyst) warrants monitoring for potential disappointment."
+  },
+  "HALO": {
+   "status": "ok",
+   "why": "Historical return article is backward-looking and not decision-relevant. No disclosure of FY2026 revenue guidance cut below $1.860 billion. Patent ruling and partnerships referenced in thesis are past events; no new negative developments."
+  },
+  "HST": {
+   "status": "ok",
+   "why": "Headlines confirm outperformance vs. S&P 500 and analyst optimism. No indication of management cutting full-year comparable hotel RevPAR growth guidance below 6.0%. Thesis supported by recent raise in RevPAR guidance."
+  },
+  "LPG": {
+   "status": "ok",
+   "why": "Shipping sector webinar discussing structural growth outlook is supportive of VLGC freight rate thesis. No disclosure of Q2 FY2027 revenue below $120 million. Headline aligns with positive estimate revision narrative."
+  },
+  "NBIX": {
+   "status": "watch",
+   "why": "Several headlines about competitors (Nxera, Eton) and valuation comparisons, but no specific VYKAT XR commercial update or R&D Day outcome disclosed. R&D Day is imminent (Dec 15 mentioned in exit condition); critical catalyst pending. Monitor for sales/guidance results."
+  },
+  "PGNY": {
+   "status": "watch",
+   "why": "Headline explicitly warns that 'Buybacks Can't Rescue a Limited Margin of Safety' and notes buyback spending exceeded free cash flow. This directly challenges the bullish thesis on cash generation and repurchase sustainability. Analyst caution is growing; monitor for consensus EPS estimate drift toward $2.10 floor."
+  },
+  "REGN": {
+   "status": "ok",
+   "why": "Multiple headlines confirm positive catalysts (analyst target increases to $1,000-$1,200 range, Phase 3 PNH win, CEMDI-POSE data, potential Alnylam acquisition catalyst). No indication of EYLEA franchise revenue falling below $1,700M or major pipeline trial failure. Bullish narrative reinforced."
+  },
+  "RS": {
+   "status": "ok",
+   "why": "Headlines about steel peers (Nucor, Rio Tinto, Braskem, DuPont) show broad industrial/materials activity but no specific Reliance Steel earnings report or revenue decline disclosed. October 21 earnings test still pending; no negative data yet."
+  },
+  "SNDK": {
+   "status": "watch",
+   "why": "Stock has surged 194% YTD and multiple headlines warn of a 30% plunge in one week, cycle-peak concerns, and 'bears insist the party's over.' Valuation edge thesis is at risk. While no Q2 FY2027 revenue guidance cut below $12.2B is disclosed, momentum reversal and investor skepticism signal elevated caution heading into next guidance."
+  },
+  "STBA": {
+   "status": "watch",
+   "why": "Stock down 12% in 4 weeks despite upgrade to Strong Buy and analyst revisions higher. Headline emphasizes 'oversold' technical condition and turnaround potential, but the recent weakness and lack of NIM data in headlines mean the sequential NIM margin test (exit condition) remains unconfirmed. Monitor next quarterly filing carefully."
+  }
+ },
+ "reviews": {}
+}
