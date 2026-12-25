@@ -1,0 +1,74 @@
+{
+ "date": "2026-12-24",
+ "price_flags": {},
+ "triggers": [],
+ "news_screen": {
+  "ADM": {
+   "status": "watch",
+   "why": "Headlines discuss tariff relief and trade truce benefits, which are relevant to ADM's prospects but do not indicate FY2026 adjusted EPS guidance has been cut below $5.50. No exit condition triggered, but trade policy developments warrant monitoring."
+  },
+  "APA": {
+   "status": "watch",
+   "why": "Headlines mention APA's energy sector performance and valuation comparisons but contain no specific oil price data. No evidence that WTI has fallen below $55/bbl over the past 4 weeks. Relevant to thesis but exit condition not triggered."
+  },
+  "DAR": {
+   "status": "possible_break",
+   "why": "The headline explicitly states that Darling Ingredients and Tessenderlo Group cancelled their joint venture between Rousselot and PB Leiner. This joint venture (DGD) is central to the thesis. While the headline does not explicitly report a net loss, the cancellation of this material partnership plausibly signals that prior equity income of $165.6M may not continue, and could result in a reported quarterly loss, triggering the exit condition."
+  },
+  "DLTR": {
+   "status": "ok",
+   "why": "Headlines confirm strong stock performance, multi-price expansion progress, and improving sales momentum. No indication of Q3 EPS guidance being cut below $0.80. Recent headlines remain supportive of the thesis around analyst revisions and buyback authorization tailwind."
+  },
+  "DXCM": {
+   "status": "ok",
+   "why": "Headlines reference DXCM indirectly through ETF performance discussion but contain no news of operating margin guidance cuts below 20% or material refinancing difficulties tied to the October 2026 credit facility. No exit condition triggered."
+  },
+  "EVRG": {
+   "status": "watch",
+   "why": "Headlines confirm Evergy is outperforming the utility sector and analysts remain cautiously optimistic. However, no specific detail on the pending MPSC rate case order outcome. The exit condition requires the MPSC to authorize a revenue increase substantially below the company's request, which has not yet been disclosed."
+  },
+  "HALO": {
+   "status": "ok",
+   "why": "Headlines discuss royalty growth and valuation, with mention of an unresolved Merck patent fight, but do not indicate that FY2026 revenue guidance lower bound has been cut below $1.860 billion. No exit condition triggered."
+  },
+  "HST": {
+   "status": "ok",
+   "why": "Headlines confirm strong hotel demand and positive analyst sentiment, consistent with the thesis. No indication that management has cut full-year comparable hotel RevPAR growth guidance below 6.0%. Exit condition not triggered."
+  },
+  "LPG": {
+   "status": "ok",
+   "why": "Headlines discuss LPG valuation and dividend sustainability but contain no information about fiscal Q2 2027 earnings or revenue figures. Exit condition cannot be assessed from these headlines; watch for the upcoming earnings release."
+  },
+  "NBIX": {
+   "status": "watch",
+   "why": "Headlines note strong Q3 revenue growth and upcoming R&D Day catalyst on December 15, which aligns with the thesis. However, the exit condition depends on the specific VYKAT XR commercial update at that event and guidance confirmation, which has not yet occurred. Relevant but outcome not yet determined."
+  },
+  "PGNY": {
+   "status": "ok",
+   "why": "Headlines highlight new client contracts and positive 2027 revenue growth expectations. No indication that analyst consensus EPS estimate for the current fiscal year has fallen below $2.10. Exit condition not triggered."
+  },
+  "REGN": {
+   "status": "watch",
+   "why": "Headlines mention positive analyst sentiment, price target raises, and partnership potential (Alnylam acquisition catalyst), which support the near-term catalyst narrative. However, no specific update on EYLEA franchise revenue or pipeline trial failures is disclosed. Exit condition not triggered, but continued monitoring recommended."
+  },
+  "RS": {
+   "status": "watch",
+   "why": "Headlines discuss various industrial and materials sector developments (Nucor, CF Industries, FUL, FMC) relevant to the broader sector environment but contain no specific RS earnings or Metals Service Centers revenue data. The October 21 earnings release outcome remains uncertain and not yet reported."
+  },
+  "SNDK": {
+   "status": "watch",
+   "why": "Headlines discuss SanDisk's sharp 70% fall from June highs, NAND supply concerns, and China chip export controls. While these are relevant to SNDK's near-term environment and valuation, no specific guidance revision below $12.2 billion Q2 FY2027 revenue has been disclosed. Exit condition not yet triggered, but significant headwinds evident."
+  },
+  "STBA": {
+   "status": "ok",
+   "why": "Headlines confirm analyst earnings estimate upgrades and positive income characteristics. No indication from the next quarterly filing that net interest margin has declined at least 10 basis points sequentially. Exit condition not triggered."
+  }
+ },
+ "reviews": {
+  "DAR": {
+   "verdict": "intact",
+   "action": "hold",
+   "why": "The cancelled Rousselot/PB Leiner joint venture with Tessenderlo is unrelated to Diamond Green Diesel, so it does not bear on the DGD equity income the exit condition tracks. No DGD quarterly net loss has been reported and there are no price flags, so the thesis stands with its existing DGD and tariff risks."
+  }
+ }
+}
