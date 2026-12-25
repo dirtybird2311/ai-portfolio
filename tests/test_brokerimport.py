@@ -84,6 +84,16 @@ def test_overselling_and_unfunded_buys_stop_the_import():
     assert b["cash"]["amount"] == 10.0 and abs(s["cost"] - 710.0) < 0.01   # new money counts at cost, not as a gain
 
 
+def test_new_money_is_compared_with_spy_from_the_day_it_arrives():
+    b = book()                                                             # $210 of cost, SPY entry 700 = 0.3 SPY shares
+    bi.apply(b, [{"date": "2026-11-16", "ticker": "CCC", "action": "BUY", "shares": 1, "price": 500, "amount": 500}],
+             deposit=500, spy_price=500)                                   # +$500 at SPY 500 = 1 more share
+    assert b["phases"][0]["cash"]["amount"] == 10.0                        # the days before did not have the money
+    lots = [x for p in b["positions"] for x in p["lots"]] + [b["cash"]]
+    assert abs(sum(x["cost"] for x in lots) - 710) < 0.02
+    assert abs(sum(x["cost"] / x["spy_price"] for x in lots) - 1.3) < 1e-3
+
+
 if __name__ == "__main__":
     for name, fn in list(globals().items()):
         if name.startswith("test_"):

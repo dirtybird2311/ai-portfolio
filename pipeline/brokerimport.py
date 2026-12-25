@@ -91,7 +91,7 @@ def _spy_entry(book):
     return (book.get("cash") or {}).get("spy_price")
 
 
-def apply(book, txs, deposit=0.0):
+def apply(book, txs, deposit=0.0, spy_price=None):
     """Apply the transactions dated after book['imported_through'] to the book in place. Returns a summary dict."""
     done = str(book.get("imported_through") or "")
     txs = sorted([t for t in txs if t["date"] > done], key=lambda t: (t["date"], {"SELL": 0, "DIV": 1, "BUY": 2}[t["action"]]))
@@ -99,13 +99,32 @@ def apply(book, txs, deposit=0.0):
     cash = dict(book.get("cash") or {"amount": 0.0, "cost": 0.0, "spy_price": spy})
     pos = {p["ticker"]: p for p in book.get("positions", [])}
     summary = {"days": [], "sold": 0.0, "bought": 0.0, "dividends": 0.0, "skipped_before": done or None}
-    if deposit:
+
+    def add_money():
+        """New money counts at cost, and against SPY from the day it arrived: the book's SPY entry price becomes the
+        blend that buys the same SPY shares (old dollars at the old price + new dollars at spy_price)."""
+        nonlocal spy
+        old_cost = cash["cost"] + sum(p["cost_basis"] for p in pos.values())
         cash["amount"] = round(cash["amount"] + deposit, 2)
         cash["cost"] = round(cash["cost"] + deposit, 2)
+        if spy_price and spy:
+            lots = [x for p in pos.values() for x in p["lots"]]
+            held = cash["cost"] - deposit
+            shares = held / (cash.get("spy_price") or spy) + sum(x["cost"] / (x.get("spy_price") or spy) for x in lots)
+            spy = round((old_cost + deposit) / (shares + deposit / spy_price), 4)
+            for x in lots + [cash]:
+                x["spy_price"] = spy
+
+    pending = bool(deposit)
+    if pending and not txs:
+        add_money()
     for day in sorted({t["date"] for t in txs}):
         before = (dt.date.fromisoformat(day) - dt.timedelta(days=1)).isoformat()
         book.setdefault("phases", []).append({"until": before, "positions": copy.deepcopy(list(pos.values())),
                                               "cash": dict(cash)})
+        if pending:                        # after the snapshot: earlier days did not have this money
+            add_money()
+            pending = False
         for t in [x for x in txs if x["date"] == day]:
             tk = t["ticker"]
             if t["action"] == "SELL":
@@ -154,11 +173,11 @@ def apply(book, txs, deposit=0.0):
     return summary
 
 
-def run(key, path, fmt="robinhood", deposit=0.0):
+def run(key, path, fmt="robinhood", deposit=0.0, spy_price=None):
     d = read_json(state_path(FILE))
     if key not in d["books"]:
         raise SystemExit(f"no book '{key}': have {sorted(d['books'])}")
-    s = apply(d["books"][key], PARSERS[fmt](path), deposit)
+    s = apply(d["books"][key], PARSERS[fmt](path), deposit, spy_price)
     write_json(state_path(FILE), d)
     return s
 
@@ -169,7 +188,10 @@ def main(argv):
         return 1
     fmt = argv[argv.index("--format") + 1] if "--format" in argv else "robinhood"
     dep = float(argv[argv.index("--deposit") + 1]) if "--deposit" in argv else 0.0
-    s = run(argv[0], argv[1], fmt, dep)
+    spy = float(argv[argv.index("--spy") + 1]) if "--spy" in argv else None
+    if dep and not spy:
+        raise SystemExit("--deposit needs --spy <SPY's price when the money arrived>, so the new money is compared with SPY from that day")
+    s = run(argv[0], argv[1], fmt, dep, spy)
     print(f"{argv[0]}: {len(s['days'])} trading day(s) applied ({', '.join(s['days']) or 'nothing new'}); sold ${s['sold']:,.2f}, "
           f"bought ${s['bought']:,.2f}, dividends ${s['dividends']:,.2f}; cash now ${s['cash']:,.2f}; cost base ${s['cost']:,.2f}")
     print("holdings: " + ", ".join(f"{t} {n:g}" for t, n in sorted(s["holdings"].items())))
