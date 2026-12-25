@@ -261,9 +261,11 @@
  "pm.MIN_BUY_CONVICTION": 3,
  "pm.MIN_STOCKS": 15,
  "pm.MIN_TRADE": 50.0,
+ "pm.NEG_EDGE_MAX": 5.0,
  "pm.PARKING": "SPY",
  "pm.POS_MAX": 10.0,
  "pm.POS_MIN": 3.0,
+ "pm.TURNOVER_CAP": 25.0,
  "rebuild.MAX_TURNOVER": 0.5,
  "screen.CANDIDATE_T_MIN": 1.5,
  "screen.CANDIDATE_T_MIN_NEW": {

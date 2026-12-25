@@ -65,3 +65,8 @@ bands, turnover cap, probability tables). The SPY sleeve is not a setting: it is
 ### 2026-11-14  Owner override Nov 14: SPY 15% parking moved to XOM, CHRD, OXY at 5% each
 - Evidence at the time: the owner expects the Iran/Hormuz conflict to escalate. All three were judged bull (edge +5.3 to +5.7) but left out by the 3-per-driver and correlation limits. Energy stocks go to ~29%, above the 25% macro ceiling. AI's original target kept as ai_target in pending_plan.json and rebuild_history.json so the override can be measured separately.
 - No setting changed.
+
+### 2026-12-25  Turnover limit 25% a rebuild; stocks with negative judge edge capped at 5%
+- Evidence at the time: Brandon approved both Dec 25. Last three regular rebuilds changed 46-56% of the target; the 15-year backtest found no after-cost difference between 1-, 3- and 6-month holds. RS and STBA held 10% each on edges of -0.7 and -1.0. Forced sells (must exit, broken thesis, not researched, over a sector ceiling or the 10% limit) come on top; a drawdown cut skips the limit.
+- `pm.NEG_EDGE_MAX`: null -> 5.0
+- `pm.TURNOVER_CAP`: null -> 25.0

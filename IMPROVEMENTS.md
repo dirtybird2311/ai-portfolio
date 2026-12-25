@@ -119,6 +119,8 @@ Adopt one at a time, each tested against the random-portfolio baseline and logge
 
 ## Done
 
+- 2026-12-25: Turnover limit (25% a rebuild by choice, weakest sold first) and a 5% cap on stocks the judges rate below their base rate; new money in real accounts benchmarked against SPY from the day it arrives.
+
 - 2026-11-09: Improvement plan ("Beating SPY", planning doc) steps 1 and 2. Step 1 (live sizing, in the freeze log): inverse-volatility sizing with the judges' edge no longer scaling weights (`SIZE_BY_EDGE`), 15-20 names at 3-10%, narrower sector ranges recomputed from the stored tilts, buy edge +2. Step 2: paper orders queue at Alpaca for the open from pre-open runs, a wrong-account guard, and `pipeline/brokerimport.py` (Robinhood and Schwab activity files, carried cost). Next in the plan: screen backtest with shrinkage (8.1, 8.2, 3.2), then judge calibration and per-stage grading (8.8, 3.3).
 - 2026-11-05: Theme cap (25%) and upcoming-events calendar for the PM and macro view; NAV fixes (full exits in the as-planned record, record-vs-executed gap check).
 - 2026-11-02/03: Investor council test (hidden council dossier, shadow judge, sandbox portfolios as shadow books); Discord notifications; order sheet modes for new cash accounts and fractional buys; Kimi K3 removed.

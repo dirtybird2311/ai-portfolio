@@ -27,6 +27,8 @@ from .util import JSON_RULE
 
 MIN_STOCKS, MAX_STOCKS = 15, 20     # was 8-12 until Nov 9: more, smaller, more independent bets
 POS_MIN, POS_MAX = 3.0, 10.0        # was 5-15%; with fewer names than 10 the remainder parks in SPY
+NEG_EDGE_MAX = 5.0            # a stock the judges rate below its base rate gets at most this % (Dec 25: RS and STBA had 10%)
+TURNOVER_CAP = 25.0           # most a rebuild sells by choice, in % of the portfolio; forced sells come on top (Dec 25)
 BAND = 2.0                    # percentage points before a holding is trimmed/topped up
 MIN_TRADE = 50.0
 CORR_LIMIT, MAX_PER_DRIVER = 0.80, 3
@@ -56,6 +58,9 @@ enforces sector ranges and a momentum cap, so you choose names, not weights. Rul
 - UPCOMING EVENTS lists scheduled events (elections, Fed meetings, policy votes, earnings) in the next
   {config.EVENT_LOOKAHEAD_DAYS} days. Where one could hit a theme hard either way, don't stack new buys in that theme
   ahead of it; say in "why" when a pick is exposed to one.
+- Trade sparingly. Code lets a rebuild sell at most about {TURNOVER_CAP:.0f}% of the portfolio by choice (forced exits come on
+  top), doing the swaps with the biggest edge difference first and keeping the rest of the holdings. A stock with
+  negative edge gets at most {NEG_EDGE_MAX:.0f}%.
 - If fewer than {MIN_STOCKS} stocks deserve a place, own fewer; the remainder is parked in SPY.
 The packet also shows how macro data moved since the macro view was formed: weigh that when the view is
 older, but the sector weight ranges stay binding. Explain each choice in one sentence. """ + JSON_RULE
@@ -462,9 +467,10 @@ def size(tickers, vol, sector_of, ranges, drawdown_level=0, strength=None, mom_t
         g = [t for t in g if t in tickers]
         if th != "other" and len(g) >= 2:
             caps.append((f"theme {th}", g, config.THEME_CAP))
+    top = pd.Series({t: NEG_EDGE_MAX if float((strength or {}).get(t) or 0) < 0 else POS_MAX for t in tickers})
     w = (inv / inv.sum() * 100)
     for _ in range(200):
-        w = w.clip(upper=POS_MAX)
+        w = w.clip(upper=top)
         w[(w > 0) & (w < POS_MIN)] = POS_MIN
         changed = False
         for name, g, cap in caps:
@@ -482,12 +488,13 @@ def size(tickers, vol, sector_of, ranges, drawdown_level=0, strength=None, mom_t
             w = w * 100 / total
             continue
         full = lambda t: any(t in g and float(w[g].sum()) >= cap - 1e-9 for _, g, cap in caps)
-        room = [t for t in w.index if 0 < w[t] < POS_MAX - 1e-9 and not full(t)]
+        room = [t for t in w.index if 0 < w[t] < top[t] - 1e-9 and not full(t)]
         if not room or abs(total - 100) < 0.01:
             break
         w[room] += (100 - total) * inv[room] / inv[room].sum()
     if mom_level is not None:
         w = cap_momentum_level(w, mom_level, caps, order, notes)
+    w = w.clip(upper=top.reindex(w.index))
     for s, (lo, hi) in ranges.items():
         have = w[[t for t in w.index if sector_of[t] == s]].sum()
         if lo > 0 and have < lo - 0.5:
@@ -518,6 +525,75 @@ def size(tickers, vol, sector_of, ranges, drawdown_level=0, strength=None, mom_t
         weights[PARKING] = park
         notes.append(f"{park:.1f}% parked in SPY")
     return weights, notes
+
+
+def limit_turnover(target, current, forced, sector_of, ranges, strength, caps=(), cap=None):
+    """Move from the current weights toward the target while selling at most `cap` % of the portfolio by choice.
+    Always sold first, outside the budget: `forced` names, anything above POS_MAX, and sectors above their ceiling.
+    Then the weakest-edge sells and trims until the budget is used; then the strongest-edge buys with the money
+    raised. What isn't reached stays as it is until the next rebuild. Returns (weights, notes)."""
+    cap = TURNOVER_CAP if cap is None else cap
+    edge = lambda t: float((strength or {}).get(t) or 0)
+    ceil = lambda sec: float((ranges or {}).get(sec, [0, 15])[1])
+    w = {t: float(x) for t, x in current.items() if x > 0.01}
+    if sum(max(0.0, x - target.get(t, 0)) for t, x in w.items()) <= cap:
+        return dict(target), []
+    for t in [t for t in w if t in forced and t not in target]:
+        del w[t]
+    for t in w:
+        if t != PARKING:
+            w[t] = min(w[t], POS_MAX)
+    in_sector = lambda sec: [t for t in w if t != PARKING and sector_of.get(t) == sec]
+    for sec in {sector_of.get(t) for t in w if t != PARKING}:
+        over = sum(w[t] for t in in_sector(sec)) - ceil(sec)
+        for t in sorted(in_sector(sec), key=lambda t: (target.get(t, 0) >= w[t], edge(t))):     # unwanted, then weakest
+            if over <= 0.01:
+                break
+            cut = min(over, w[t])
+            if 0.01 < w[t] - cut < POS_MIN and target.get(t, 0) < POS_MIN:
+                cut = w[t]                     # don't leave a sliver of a stock on its way out
+            w[t] -= cut
+            over -= cut
+    w = {t: x for t, x in w.items() if x > 0.01}
+    left, deferred = cap, []
+    for t in sorted([t for t in w if w[t] > target.get(t, 0) + 0.01], key=lambda t: (t == PARKING, edge(t))):
+        want = w[t] - target.get(t, 0)
+        if t != PARKING and target.get(t, 0) > 0 and want <= BAND:
+            continue                           # too small to trade
+        cut = min(want, left)
+        if t != PARKING and cut < want and w[t] - cut < POS_MIN:
+            cut = max(0.0, w[t] - POS_MIN)
+        if cut < want and (cut <= BAND or t == PARKING and cut <= 0.01):
+            cut = 0.0
+        if cut < want - 0.01:
+            deferred.append(t)
+        w[t] -= cut
+        left -= cut
+    w = {t: x for t, x in w.items() if x > 0.01}
+    free = 100 - sum(w.values())
+    skipped = []
+    for t in sorted([t for t in target if t != PARKING and target[t] > w.get(t, 0) + 0.01], key=lambda t: -edge(t)):
+        have = w.get(t, 0.0)
+        room = [ceil(sector_of.get(t)) - sum(w[x] for x in in_sector(sector_of.get(t)))]
+        room += [c - sum(w.get(x, 0) for x in g) for g, c in caps if t in g]
+        add = min([target[t] - have, free] + room)
+        stocks = len([x for x in w if x != PARKING])
+        if have == 0 and (have + add < POS_MIN - 0.01 or stocks >= MAX_STOCKS) or have > 0 and add <= BAND:
+            if have == 0:
+                skipped.append(t)
+            continue
+        w[t] = have + add
+        free -= add
+    if free > 0.05:
+        w[PARKING] = w.get(PARKING, 0) + free
+    out = {t: round(x, 2) for t, x in w.items()}
+    sold = sum(max(0.0, x - out.get(t, 0)) for t, x in current.items())
+    notes = [f"turnover limit: sells {sold:.0f}% of the portfolio (limit {cap:.0f}% by choice, forced sells on top)"]
+    if deferred:
+        notes.append(f"kept for now, sell or trim put off by the turnover limit: {', '.join(deferred)}")
+    if skipped:
+        notes.append(f"not bought yet, no money or room under the turnover limit: {', '.join(skipped)}")
+    return out, notes
 
 
 def factor_tilts(weights, bench):

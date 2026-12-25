@@ -25,7 +25,8 @@ from .checkpoint import Checkpoint
 from .book import ACCOUNTS, account_values, load_book, positions_df, post_checklist, reconcile_all, wash_check
 from .notify import send, subject_line
 from .approvals import check_macro
-from .pm import PARKING, PM_SYSTEM, _c, build_trades, clusters, factor_tilts, holding_info, render_macro, select, size
+from .pm import (CLUSTER_CAP, PARKING, PM_SYSTEM, _c, build_trades, clusters, factor_tilts, holding_info, limit_turnover, render_macro,
+                 select, size)
 from .runner import run_stage
 from .util import JSON_RULE, now_et, read_json, require_columns, state_path, version_stamp, write_json, write_text
 
@@ -363,8 +364,25 @@ def plan_stage(session, team_res, book, macro, bench, holdings_view, dd, univers
     from .pm import themes_of
     weights, notes = size(names, vol, sector_of, macro.get("weight_ranges_%", {}), dd, strength, mom_top, gains, groups,
                           themes_of(pick))
-    trades, total = build_trades(weights, book, prices, meta, pick["exits"])
     pos = positions_df(book, prices)
+    if len(pos) and not dd:                    # a drawdown cut must go through in full, so it skips the turnover limit
+        value = sum(book["accounts"][a]["cash"] for a in ACCOUNTS) + float(pos.value.sum())
+        current = (pos.groupby("ticker").value.sum() / value * 100).to_dict()
+        every = list(dict.fromkeys(names + [t for t in current if t != "SPY"]))
+        forced = {t for t in every if t not in team_res["stocks"] or (info or {}).get(t, {}).get("must_exit")}
+        forced |= {e["ticker"] for e in pick["exits"] if e.get("thesis_broken")}
+        _, sector_all, meta = make_plan_inputs(every, team_res["stocks"], bench)
+        edge_all = {t: team_res["stocks"].get(t, {}).get("verdict", {}).get("edge_pts", 0) for t in every}
+        caps = [(g, CLUSTER_CAP) for g in clusters(every, getattr(corr, "attrs", {}).get("resid"))]
+        caps += [(g, config.THEME_CAP) for th, g in themes_of(pick).items() if th != "other"]
+        limited, more = limit_turnover(weights, current, forced, sector_all, macro.get("weight_ranges_%", {}), edge_all, caps)
+        if more:                               # the plan on record is what will actually be held
+            kept = [t for t in limited if t != "SPY" and t not in names]
+            pick["portfolio"] = [p for p in pick["portfolio"] if p["ticker"] in limited] + \
+                                [{"ticker": t, "theme": "other", "why": "Kept: selling it was put off by the turnover limit."} for t in kept]
+            pick["exits"] = [e for e in pick["exits"] if e["ticker"] not in limited]
+            weights, notes = limited, notes + more
+    trades, total = build_trades(weights, book, prices, meta, pick["exits"])
     for t in trades:
         if t["amount"] == "all":
             t["est_value"] = float(pos[(pos.ticker == t["ticker"]) & (pos.account == t["account"])].value.sum())
