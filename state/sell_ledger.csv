@@ -86,3 +86,18 @@ REGN,kept,,3.0,0.496,False,2026-12-13
 EVRG,kept,,2.0,0.5016,False,2026-12-13
 HALO,kept,,3.0,0.5275,False,2026-12-13
 SNDK,kept,,-1.3,0.524,False,2026-12-13
+DLTR,sold,"MUST EXIT: sell signal at two rebuilds in a row (edge +0.3, probability 46%).",0.3,0.4639,True,2026-12-26
+RS,sold,"MUST EXIT in both accounts: sell signal at two rebuilds in a row (edge -1.0, probability 45%).",-1.0,0.4475,True,2026-12-26
+ADM,kept,,2.7,0.4792,False,2026-12-26
+DXCM,sold,"Edge -1.7 on G6 phase-out margin headwinds; swapped for newcomers at +2.7 to +3 edge, which clear the 4-point margin.",-1.7,0.4492,False,2026-12-26
+APA,kept,,3.0,0.5316,False,2026-12-26
+LPG,kept,,4.3,0.5449,False,2026-12-26
+DAR,sold,Edge -2 amid biofuel-policy uncertainty; swapped for +2 or better newcomers that clear the 4-point margin.,-2.0,0.4946,False,2026-12-26
+STBA,kept,,1.3,0.4966,False,2026-12-26
+PGNY,kept,,0.3,0.4932,False,2026-12-26
+REGN,kept,,1.3,0.4793,False,2026-12-26
+EVRG,sold,no longer in target,0.3,0.4849,False,2026-12-26
+HALO,kept,,2.0,0.5175,False,2026-12-26
+SNDK,sold,Edge -3 with 112% volatility; replaced by newcomers whose edge exceeds it by more than the 4-point swap margin.,-3.0,0.5073,False,2026-12-26
+NBIX,kept,,2.0,0.4909,False,2026-12-26
+HST,kept,,2.0,0.5095,False,2026-12-26

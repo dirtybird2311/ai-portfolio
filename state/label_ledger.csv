@@ -9339,3 +9339,746 @@ date,ticker,headline,model,live,label,source
 2026-12-25,RS,(daily watch screen),claude-haiku-4-5-20251001,True,UNKNOWN,watch
 2026-12-25,SNDK,(daily watch screen),claude-haiku-4-5-20251001,True,UNKNOWN,watch
 2026-12-25,STBA,(daily watch screen),claude-haiku-4-5-20251001,True,UNKNOWN,watch
+2026-12-18,UPBD,Why Is Upbound Group Stock Rising Today?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-18,UPBD,Raymond James Downgrades Upbound Group to Market Perform,claude-haiku-4-5-20251001,True,NO,team
+2026-12-17,UPBD,CarMax Surged 14% After an Earnings Beat. The Stock Makes Up About 1% of the SPDR S&P Retail ETF,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-15,UPBD,Upbound's Insider Buying Spree Is Sending a Signal Investors Shouldn't Ignore,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-13,UPBD,The Average Savings Account Pays Just 0.39%. These 6 Dividend Stocks Pay More,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-25,DFIN,DFIN or TYL: Which Is the Better Value Stock Right Now?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-12,DFIN,Donnelley Financial Solutions (DFIN) Stock Looks Fairly Priced Despite Its 40% Run,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-26,DLTR,Dollar Tree (NASDAQ:DLTR) Tightens Base as Technical Strength Builds for Breakout,claude-haiku-4-5-20251001,True,YES,team
+2026-12-24,DLTR,Dollar Tree CEO reveals the $4 warning sign he watches,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-24,DLTR,Dollar Tree Stock Rises 30% in 3 Months: What's Next for Investors?,claude-haiku-4-5-20251001,True,YES,team
+2026-12-24,DLTR,Some retailers cut costs to avoid holiday price hikes that might turn off US shoppers,claude-haiku-4-5-20251001,True,YES,team
+2026-12-23,DLTR,Should One Number Scare You About Walmart Stock?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-23,DLTR,"Dollar Tree vs Dollar General: margins, valuation, and cash flow compared",claude-haiku-4-5-20251001,True,YES,team
+2026-12-23,DLTR,"Dollar Tree (DLTR), What Is Drawing Fresh Attention Now?",claude-haiku-4-5-20251001,True,YES,team
+2026-12-23,DLTR,Dollar Tree (DLTR) Stock Looks Reasonable Following Its 23% Run,claude-haiku-4-5-20251001,True,YES,team
+2026-12-21,DLTR,Is Dollar Tree's Raised FY26 Guidance Signaling Stronger Growth?,claude-haiku-4-5-20251001,True,YES,team
+2026-12-21,DLTR,Wall Street Just Upgraded This Recession-Resistant Stock — and a New CEO Is on the Way,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-21,DLTR,Dollar Tree: Traffic Is Picking Up For This Defensive Company,claude-haiku-4-5-20251001,True,YES,team
+2026-12-21,DLTR,"Dollar Tree: Traffic Is Surging, But The Next Stage Of Growth Gets Harder",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-24,PARR,3 Insights Into Par Pacific's Profitability From It's Latest Earnings Call,claude-haiku-4-5-20251001,True,YES,team
+2026-12-24,PARR,'US Diesel Falls Below $5 a Gallon for First Time Since July' - Bloomberg,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-23,PARR,Can Par Pacific's Buyback Keep Compounding Your Money?,claude-haiku-4-5-20251001,True,YES,team
+2026-12-22,PARR,Tight Product Markets & Crude Discounts Support DINO's Prospects,claude-haiku-4-5-20251001,True,YES,team
+2026-12-21,PARR,Par Pacific Announces 2027 Capital Expenditure Guidance,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-18,PARR,"Par Pacific: The Cash Is Real, But The Run Rate Won't Last",claude-haiku-4-5-20251001,True,NO,team
+2026-12-17,PARR,Is Par Pacific Holdings (PARR) Still A Bargain After A 304% Run?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-16,PARR,Par Pacific Holdings (NYSE:PARR) Screens as a Deeply Undervalued Value Stock,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-15,PARR,"JP Morgan Downgrades Par Pacific Hldgs to Neutral, Lowers Price Target to $69",claude-haiku-4-5-20251001,True,NO,team
+2026-12-14,PARR,"Scotiabank Initiates Coverage On Par Pacific Hldgs with Sector Outperform Rating, Announces Price Target of $84",claude-haiku-4-5-20251001,True,YES,team
+2026-12-24,CROX,"The Zacks Analyst Blog Highlights Abercrombie & Fitch, Ralph Lauren, Wolverine, Wide and Crocs",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-23,CROX,Tracking Li Lu's Himalaya Capital Management 13F Portfolio - Q3 2026 Update,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-23,CROX,4 Apparel & Footwear Stocks to Purchase for Growth in 2027,claude-haiku-4-5-20251001,True,YES,team
+2026-12-22,CROX,Crocs (CROX) Registers a Bigger Fall Than the Market: Important Facts to Note,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-22,CROX,Canada Goose hires chief commercial officer,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-22,CROX,Genesco Deepens Board’s Branded Footwear and Digital Expertise with Appointment of Adam B. Michaels,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-21,CROX,RL North America Digital Comps Rise 5%: Can Online Sales Grow?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-18,CROX,"NIKE Q2 Earnings Beat Estimates, Sales Decline 11%, China Weighs",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-18,CROX,"Down 45% in a Year, Birkenstock Admits Its U.S. Business Is “Too Heavily Reliant on the Boston Taupe”",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-18,CROX,How New Footwear Plans Will Impact Crocs Stock After Bullish Sales Outlook,claude-haiku-4-5-20251001,True,YES,team
+2026-12-18,CROX,What Is Crocs (CROX) Signaling With Ballet Flats And Recovery Sneakers?,claude-haiku-4-5-20251001,True,YES,team
+2026-12-17,CROX,Ralph Lauren Stock Rises 15% in 3 Months: Is There More Room to Run?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-24,WWW,FIGS Stock Soars 70% in Three Months: Should You Stay Invested?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-24,WWW,Best Growth Stocks to Buy for December 24th,claude-haiku-4-5-20251001,True,YES,team
+2026-12-24,WWW,"The Zacks Analyst Blog Highlights Abercrombie & Fitch, Ralph Lauren, Wolverine, Wide and Crocs",claude-haiku-4-5-20251001,True,YES,team
+2026-12-23,WWW,4 Apparel & Footwear Stocks to Purchase for Growth in 2027,claude-haiku-4-5-20251001,True,YES,team
+2026-12-23,WWW,"Zacks Investment Ideas feature highlights: Crane, Grid Dynamics and Wolverine",claude-haiku-4-5-20251001,True,YES,team
+2026-12-22,WWW,3 Top Ranked Stocks Flashing Momentum Heading Into 2027,claude-haiku-4-5-20251001,True,YES,team
+2026-12-22,WWW,NIKE vs. Wolverine: Which Footwear Stock Is the Smarter Pick?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-22,WWW,Tapestry's DTC Momentum Builds on Strong Customer Acquisition,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-21,WWW,"Wolverine World Wide, Inc. Appoints Felicia Williams to Board of Directors",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-17,WWW,Stifel’s top lifestyle brand stocks to watch in 2027,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-16,WWW,WWW or NKE: Which Is the Better Value Stock Right Now?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-16,WWW,"Stifel Maintains Buy on Wolverine World Wide, Raises Price Target to $30",claude-haiku-4-5-20251001,True,YES,team
+2026-12-24,HCSG,"Icon, Repligen Feature in This Analyst’s Top 2027 Healthcare Stock Picks",claude-haiku-4-5-20251001,True,YES,team
+2026-12-22,HCSG,"Zacks Value Investor Highlights: HCSG, VSTS and ECG",claude-haiku-4-5-20251001,True,YES,team
+2026-12-21,HCSG,Screening for Top Value Stocks to Buy in 2027,claude-haiku-4-5-20251001,True,YES,team
+2026-12-18,HCSG,Bet on Winning DuPont Analysis & Pick 5 Top Stocks,claude-haiku-4-5-20251001,True,YES,team
+2026-12-24,SHO,Best Momentum Stock to Buy for December 24th,claude-haiku-4-5-20251001,True,YES,team
+2026-12-22,SHO,Sunstone Hotel Investors (SHO) Stock May Be Below Fair Value On Cash Flow,claude-haiku-4-5-20251001,True,YES,team
+2026-12-22,SHO,Best Value Stocks to Buy for December 22nd,claude-haiku-4-5-20251001,True,YES,team
+2026-12-15,SHO,SHO or EGP: Which Is the Better Value Stock Right Now?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-24,APA,APA or LNG: Which Is the Better Value Stock Right Now?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-24,APA,Venture Global Inks 20-Year LNG Supply Agreement With Thailand's PTT,claude-haiku-4-5-20251001,True,NO,team
+2026-12-24,APA,APA Corporation Stock: Is APA Outperforming the Energy Sector?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-24,APA,TC Energy Eyes Long-Term Growth With C$5.83B Pipeline Investments,claude-haiku-4-5-20251001,True,NO,team
+2026-12-24,APA,"Shell Completes $1.6B Sprng Energy Exit, Refines Power Strategy",claude-haiku-4-5-20251001,True,NO,team
+2026-12-23,APA,The Winners Inside SCHD - December 2026,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-22,APA,"S&P 500 Premarket Movers: Gilead and Energy Stocks Rise, Chip Equipment Shares Fall",claude-haiku-4-5-20251001,True,YES,team
+2026-12-18,APA,Equinor & Eni Secure 10-Year Gas Supply Deal for the French Market,claude-haiku-4-5-20251001,True,NO,team
+2026-12-17,APA,SLB OneSubsea Wins 6th ExxonMobil Guyana Umbilical Supply Contract,claude-haiku-4-5-20251001,True,NO,team
+2026-12-17,APA,APA vs. FANG: Which Energy Stock Offers More Value Heading Into 2027?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-16,APA,Here's Why APA (APA) is Poised for a Turnaround After Losing 18.8% in 4 Weeks,claude-haiku-4-5-20251001,True,YES,team
+2026-12-16,APA,Are Oils-Energy Stocks Lagging  APA (APA) This Year?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-26,TGT,"Here's How Many Shares of Target You'd Need for $1,000 in Yearly Dividends",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-26,TGT,Best Dividend Aristocrats For 2027,claude-haiku-4-5-20251001,True,YES,team
+2026-12-25,TGT,"Most major retailers are closed on Christmas, but not these",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-25,TGT,Target (TGT) Stock Looks Reasonable After a 69% Run Up,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-24,TGT,Nexus Peptide Sciences Inc. (Formerly Global UAV Technologies Ltd.) Announces Completion of Business Combination with Nexus Peptide Sciences Inc. and Fundamenta,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-24,TGT,Dollar Tree Stock Rises 30% in 3 Months: What's Next for Investors?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-24,TGT,Costco vs. Target: Which Retail Stock Is the Better Bet for 2027?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-24,TGT,"Target Stock Is Up 64% This Year — Store Makeover Pays Off, But $1.3B Tariff Windfall Clouds 2027",claude-haiku-4-5-20251001,True,NO,team
+2026-12-24,TGT,"Christmas Shopping Is Costing Americans More This Year, but They’re Bringing Home Less: Professor Calls It a ‘Warning Sign’",claude-haiku-4-5-20251001,True,NO,team
+2026-12-24,TGT,"Elizabeth Warren Slams Amazon, Other Retailers for Keeping Billions in Tariff Refunds: ‘Big Corporations Are Scamming You’",claude-haiku-4-5-20251001,True,NO,team
+2026-12-23,TGT,Alibaba vs. Target: Which Shopping Stock Is a Better Buy for 2027?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-23,TGT,"Christmas Toy Prices Jump 8.7%, but There's a Bigger Twist",claude-haiku-4-5-20251001,True,NO,team
+2026-12-24,APLE,Hotel Room Demand Is Growing Nearly 8 Times as Fast as Supply and These 3 REITs Pay Dividends,claude-haiku-4-5-20251001,True,YES,team
+2026-12-23,APLE,APLE vs. EXR: Which Stock Is the Better Value Option?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-22,APLE,"2 REIT ETFs That Pay Monthly Like Rent, Yielding About 9% to 10%",claude-haiku-4-5-20251001,True,YES,team
+2026-12-20,APLE,A Frosty Housing Market,claude-haiku-4-5-20251001,True,NO,team
+2026-12-18,APLE,Apple Hospitality REIT Announces Monthly Distribution,claude-haiku-4-5-20251001,True,YES,team
+2026-12-18,APLE,Apple Hospitality REIT (APLE) Stock Sees Modest Fair Value Lift After Analyst Target Changes,claude-haiku-4-5-20251001,True,YES,team
+2026-12-17,APLE,Apple Hospitality REIT Announces Dates for Fourth Quarter and Full Year 2026 Earnings Release and Conference Call,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-15,APLE,"Tuesday’s Top Analyst Dividend Stock Calls From Wall Street: Apple Hospitality REIT, Digital Realty, DTE Energy, Tyson Foods and More",claude-haiku-4-5-20251001,True,YES,team
+2026-12-15,APLE,"Keybanc Upgrades Apple Hospitality REIT to Overweight, Announces $22 Price Target",claude-haiku-4-5-20251001,True,YES,team
+2026-12-14,APLE,The Impact Of A Shrinking Population On Commercial Real Estate,claude-haiku-4-5-20251001,True,NO,team
+2026-12-12,APLE,"Hampton Inns, Gaylord Resorts and Marriott Ballrooms: $90,000 Across These 3 Hotel REITs Pays More Than $3,300 a Year",claude-haiku-4-5-20251001,True,YES,team
+2026-12-23,R,What Matters Now For Avis Stock?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-18,R,Here are the biggest South Florida industrial leases of 2026,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-17,R,XTN: Optimistic EPS Forecasts Make This Transportation ETF Too Risky,claude-haiku-4-5-20251001,True,NO,team
+2026-12-17,R,"Ryder System, Inc. Appoints Carlos Rodriguez to Board of Directors, Effective January 4, 2027",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-17,R,"Ryder System, Inc. Elects Carlos A. Rodriguez to Its Board of Directors",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-16,R,Are Investors Undervaluing Ryder System (R) Right Now?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-12,R,Ryder System (R) Stock Looks Stretched After Its 300% Five Year Run,claude-haiku-4-5-20251001,True,NO,team
+2026-12-20,LTC,4 Monthly Dividend Stocks That Pay Retirees Like a Paycheck,claude-haiku-4-5-20251001,True,YES,team
+2026-12-20,LTC,A Frosty Housing Market,claude-haiku-4-5-20251001,True,NO,team
+2026-12-18,LTC,LTC Reaches $1 Billion in SHOP Acquisitions for 2026 with a $48 Million Investment,claude-haiku-4-5-20251001,True,YES,team
+2026-12-16,LTC,"Some REITs Pay Their Owners Every Month. What $300,000 Across Four of Them Pays, and What Makes Real Estate Income Wobble",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-15,LTC,13 Graham Value Dividend All-Stars (GVAS) Light Up December,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-15,LTC,"Invest $10,000 in Each of These 4 Monthly Dividend Payers. Here’s the Yearly Income",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-25,MBIN,"Dividend Champion, Contender, And Challenger Highlights: Week Of December 27",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-17,MBIN,Merchants Bancorp (MBIN) Stock Looks Cheap Based On Earnings Today,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-20,EXEL,Top Value Biotechs To Accumulate In 2027,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-19,EXEL,Exelixis (NASDAQ:EXEL) Sets Up for Breakout With Top Technical Strength,claude-haiku-4-5-20251001,True,YES,team
+2026-12-17,EXEL,"Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-16,EXEL,"Dow Jones Futures: AI Leads Market Bounce With Micron Earnings, Lutnick Testimony Due; Tesla's Big California Move",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-16,EXEL,"Exelixis Shares Higher on Strong CABOMETYX Sales, Pipeline Progress",claude-haiku-4-5-20251001,True,YES,team
+2026-12-14,EXEL,Own Exelixis? Your $68 Mostly Pays For After 2031,claude-haiku-4-5-20251001,True,NO,team
+2026-12-13,EXEL,"Here’s What $10,000 Invested in Exelixis Could Be Worth in 5 Years If Zanzalintinib Delivers",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-23,GIII,ReGen III Corp. (TSXV: GIII) Provides Year-End Corporate Update and Commentary,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-18,GIII,G-III Apparel Group (GIII) After Fresh FY2027 Guidance Is The Valuation Case Still Intact,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-12,GIII,G-III Apparel: 3 Key Takeaways for Long-Term Investors,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-24,PGNY,"Concentra Group Holdings Parent, Inc. (CON) Hits Fresh High: Is There Still Room to Run?",claude-haiku-4-5-20251001,True,NO,team
+2026-12-24,PGNY,Progyny: New Clients Lay The Foundation For Another Phase Of Growth In 2027,claude-haiku-4-5-20251001,True,YES,team
+2026-12-22,PGNY,Progyny: Strong Buybacks Can't Rescue A Limited Margin Of Safety,claude-haiku-4-5-20251001,True,NO,team
+2026-12-18,PGNY,Progyny Won The Employers; Now The Members Have To Show Up,claude-haiku-4-5-20251001,True,NO,team
+2026-12-18,PGNY,"Canaccord Genuity Downgrades Progyny to Hold, Maintains Price Target to $36",claude-haiku-4-5-20251001,True,NO,team
+2026-12-17,PGNY,Learn Why The Bull Case For Progyny (PGNY) Could Change Following Raised Full Year Guidance,claude-haiku-4-5-20251001,True,YES,team
+2026-12-17,PGNY,Progyny (PGNY) Stock Looks About Right Following Its 37% Run,claude-haiku-4-5-20251001,True,NO,team
+2026-12-17,PGNY,Progyny (PGNY) Could Be 7% Undervalued Following Its Recent Pullback,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-16,PGNY,"3 Medical Services Stocks to Buy Amid Market Volatility: AGL, BTSG, PGNY",claude-haiku-4-5-20251001,True,YES,team
+2026-12-16,PGNY,Progyny (NASDAQ:PGNY) Fits the Affordable Growth Case With Reasonable Forward Valuation,claude-haiku-4-5-20251001,True,YES,team
+2026-12-26,SWK,Best Dividend Aristocrats For 2027,claude-haiku-4-5-20251001,True,YES,team
+2026-12-24,SWK,Should You Buy SWK Stock For Its Cash Yield?,claude-haiku-4-5-20251001,True,YES,team
+2026-12-23,SWK,"Global Gardening Hand Tools Market 2026-2033 | Set to Reach $21.46 Billion | Analysis of Fiskars Corp., Stanley Black & Decker, FELCO, The Husqvarna Group (Gard",claude-haiku-4-5-20251001,True,YES,team
+2026-12-23,SWK,Is Stanley Black & Decker Stock A Real Bargain?,claude-haiku-4-5-20251001,True,YES,team
+2026-12-23,SWK,What Is Drawing Fresh Attention To Stanley Black & Decker (SWK)?,claude-haiku-4-5-20251001,True,YES,team
+2026-12-23,SWK,Stanley Black And Decker (SWK) Stock Looks Near Fair Value On Cash Flow,claude-haiku-4-5-20251001,True,YES,team
+2026-12-22,SWK,"U.S. Power Tool Accessories Market Research Report 2026-2031: Cordless Adoption, Remodeling and Replacement Demand Support Growth, Profiling Stanley Black & Dec",claude-haiku-4-5-20251001,True,YES,team
+2026-12-22,SWK,Best Dividend Kings For 2027,claude-haiku-4-5-20251001,True,YES,team
+2026-12-22,SWK,Is Stanley Black & Decker Stock Outperforming the S&P 500?,claude-haiku-4-5-20251001,True,YES,team
+2026-12-22,SWK,Jefferies identifies key opportunities and risks for hardlines retailers in 2027,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-21,SWK,Stanley Black & Decker Announces Release Date for Fourth Quarter and Full Year 2026 Earnings,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-21,SWK,"Global Power Tool Accessories Market Report 2026-2031: Longer-Life Cutting, Drilling and Abrasive Products Drive Demand, Profiling Stanley Black & Decker, Techt",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-22,EGBN,Best Momentum Stock to Buy for December 22nd,claude-haiku-4-5-20251001,True,YES,team
+2026-12-22,AWR,Best Dividend Kings For 2027,claude-haiku-4-5-20251001,True,YES,team
+2026-12-20,AWR,3 Dividend Stocks With Government Backed Cash Flow Investors May Want Now,claude-haiku-4-5-20251001,True,YES,team
+2026-12-18,AWR,"The 5 Days of Dividends, Day 5: The Ultimate 2027 Dividend Portfolio",claude-haiku-4-5-20251001,True,YES,team
+2026-12-16,AWR,Procter & Gamble: Comparing The Best Dividend Kings In The Market,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-12,AWR,"How Many Shares of American Water Works or American States Water Pay $1,000 a Month in Dividends?",claude-haiku-4-5-20251001,True,YES,team
+2026-12-26,CHRD,Chord Energy (CHRD) Stock Looks Undervalued As Its 57% Five Year Return Builds,claude-haiku-4-5-20251001,True,YES,team
+2026-12-23,CHRD,NOG Stock Declines 13% in 3 Months: What Should Investors Do?,claude-haiku-4-5-20251001,True,NO,team
+2026-12-17,CHRD,Chord Energy Corp. (CHRD) Divests Marcellus Assets to Focus on Core Williston Basin Acreage,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-16,CHRD,Are Investors Undervaluing Chord Energy Corporation (CHRD) Right Now?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-16,CHRD,"Truist Securities Maintains Buy on Chord Energy, Lowers Price Target to $180",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-13,CHRD,Chord Energy (CHRD) Stock Gets Fair Value Trim As Analysts Weigh Cost Pressures,claude-haiku-4-5-20251001,True,NO,team
+2026-12-12,CHRD,Chord Energy (CHRD) Stock Looks Reasonable Following Its 49% 5 Year Return,claude-haiku-4-5-20251001,True,YES,team
+2026-12-12,CHRD,Why Chord Energy Stock Is Under Pressure After Analyst Downgrades,claude-haiku-4-5-20251001,True,NO,team
+2026-12-12,CHRD,Is Chord Energy (CHRD) Undervalued After UBS Turned Neutral?,claude-haiku-4-5-20251001,True,NO,team
+2026-12-24,NBIX,"Neurocrine Biosciences: Strong Growth, But The Risks After 2032 Leave Little Room",claude-haiku-4-5-20251001,True,YES,team
+2026-12-23,NBIX,Nxera Pharma’s Partner Neurocrine Biosciences Doses First Patient in Phase 2 Trial of NBI-1117567 for Cognitive Impairment in Alzheimer’s Disease,claude-haiku-4-5-20251001,True,YES,team
+2026-12-22,NBIX,NBIX or SDZNY: Which Is the Better Value Stock Right Now?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-22,NBIX,Eton Raises 2026 Outlook as Hemangeol Sales Lift Profit Potential,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-22,NBIX,Eton Gains 19.7% in 1 Week: Can Rising Sales Sustain the Stock Rally?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-22,NBIX,Should You Buy ETON as Rare Disease Growth Meets a Premium Price?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-21,NBIX,Neurocrine Biosciences (NASDAQ:NBIX): High Growth Momentum Meets a Breakout Setup,claude-haiku-4-5-20251001,True,YES,team
+2026-12-20,NBIX,Top Value Biotechs To Accumulate In 2027,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-18,NBIX,Neurocrine Biosciences (NASDAQ:NBIX) Fits a GARP Framework With Durable Growth and Reasonable Valuation,claude-haiku-4-5-20251001,True,YES,team
+2026-12-16,NBIX,Neurocrine Biosciences (NBIX) Stock Still Looks Cheap Following Its 94% Run,claude-haiku-4-5-20251001,True,YES,team
+2026-12-16,NBIX,12 Health Care Stocks Moving In Wednesday's After-Market Session,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-16,NBIX,How Pipeline Expansion At Neurocrine Biosciences (NBIX) Has Changed Its Investment Story,claude-haiku-4-5-20251001,True,YES,team
+2026-12-21,PAYC,Block's Square Expands DOUBLES Partnership Ahead of NYC Debut,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-19,PAYC,Our Top 10 High-Growth Dividend Stocks - December 2026,claude-haiku-4-5-20251001,True,YES,team
+2026-12-14,PAYC,"Comparably Announces 2026 Best CEOs, Best Company Culture and Best Compensation Awards",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-14,PAYC,"Oklahoma State Claims National Duals Invitational Title, $250,000 Grand Prize",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-12,PAYC,Texas’ Jelani McDonald Named 2026 Paycom Jim Thorpe Award Winner,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-24,KSS,Why Is Kohl's (KSS) Down 15% Since Last Earnings Report?,claude-haiku-4-5-20251001,True,NO,team
+2026-12-24,KSS,Is Kohl's (KSS) Stock Undervalued Right Now?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-24,KSS,"Elizabeth Warren Slams Amazon, Other Retailers for Keeping Billions in Tariff Refunds: ‘Big Corporations Are Scamming You’",claude-haiku-4-5-20251001,True,NO,team
+2026-12-23,KSS,Is Uber Stock Worth Betting on Following the Darden Partnership?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-22,KSS,"Stark Enterprises sells Jackson Twp. shopping plaza, new stores coming",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-22,KSS,How 5 companies are using CX to fuel their turnarounds,claude-haiku-4-5-20251001,True,YES,team
+2026-12-18,KSS,Kohl's: Great Valuation As Comp Sales Rebound,claude-haiku-4-5-20251001,True,YES,team
+2026-12-18,KSS,"Super Saturday Could Break Records, But One Retail Stock Stands Out",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-17,KSS,Kohl’s CEO Bets On Store Makeovers To Revive The Retailer After 4 Years Of Sales Declines,claude-haiku-4-5-20251001,True,YES,team
+2026-12-17,KSS,Kohl’s makes bid for last-minute holiday shoppers,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-16,KSS,Are Retail-Wholesale Stocks Lagging  Abercrombie & Fitch (ANF) This Year?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-16,KSS,Can Casey's Strong Inside Sales Keep Its Growth Momentum Alive?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-24,SAIC,Is Science Applications International (SAIC) Stock Undervalued Right Now?,claude-haiku-4-5-20251001,True,YES,team
+2026-12-22,SAIC,"Amentum: Improving Growth Prospects, Nuclear Opportunity And An Attractive Valuation",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-22,SAIC,"Grid Dynamics Holdings, Inc. (GDYN) Hits Fresh High: Is There Still Room to Run?",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-19,SAIC,Science Applications International (SAIC) Stock Could Be Worth More On Cash Flow,claude-haiku-4-5-20251001,True,YES,team
+2026-12-19,SAIC,Retirees Who Want Dividends Backed by Federal Contracts Should Look at These Stocks for 2027,claude-haiku-4-5-20251001,True,YES,team
+2026-12-18,SAIC,Is BBAI Worth Buying as Software Growth Meets a Demanding Valuation?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-18,SAIC,BBAI Dips 42.9% in 3 Months as AI Growth Meets Persistent Cash Burn,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-18,SAIC,"Truist Securities Maintains Hold on Science Applications Intl, Lowers Price Target to $155",claude-haiku-4-5-20251001,True,NO,team
+2026-12-14,SAIC,"Booz Allen Makes $356,000 Per Worker. An Agent Bills Nothing",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-25,RITM,Rithm Capital (RITM) Stock Fair Value Edges Lower As Analysts Trim Targets,claude-haiku-4-5-20251001,True,NO,team
+2026-12-24,RITM,Rithm (RITM) Exceeds Market Returns: Some Facts to Consider,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-23,RITM,"Wednesday’s Biggest Dividend Stock Calls From Wall Street: Constellation Brands, KB Home, Paychex, Viper Energy and More",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-23,RITM,"UBS Maintains Buy on Rithm Capital, Lowers Price Target to $11.5",claude-haiku-4-5-20251001,True,NO,team
+2026-12-22,RITM,Rithm Capital: How Pairing The Common And Preferred Shares Reduces Exposure,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-20,RITM,A Frosty Housing Market,claude-haiku-4-5-20251001,True,NO,team
+2026-12-18,RITM,Best Income Stocks to Buy for December 18th,claude-haiku-4-5-20251001,True,YES,team
+2026-12-18,RITM,Best Value Stocks to Buy for December 18th,claude-haiku-4-5-20251001,True,YES,team
+2026-12-17,RITM,Rithm Capital Corp. Declares Fourth Quarter 2026 Common and Preferred Dividends,claude-haiku-4-5-20251001,True,YES,team
+2026-12-17,RITM,"How a Roth IRA Could Protect Over $15,000 a Year in Dividends From These 2 Mortgage REITs",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-16,RITM,Rithm Capital's Updated Sector Comparative Analysis - Part 1 (Includes Recommendation For 16 Peers As Of 12/11/2026),claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-16,RITM,RITM vs. BX: Which Stock Is the Better Value Option?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-24,MSEX,Middlesex Water (MSEX) Stock Could Be 36% Overvalued As Dividend Growth Stays Modest,claude-haiku-4-5-20251001,True,NO,team
+2026-12-22,MSEX,Best Dividend Kings For 2027,claude-haiku-4-5-20251001,True,YES,team
+2026-12-17,MSEX,"The 5 Days of Dividends, Day 4: Hidden Gem Dividend Yields Wall Street Overlooks",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-15,MSEX,"Middlesex Water Company to Deliver $400,000 in PFAS Settlement Proceeds to its Delaware Customers",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-26,POWL,Powell Industries (NASDAQ:POWL) Appeals to Dividend Investors With Strong Payout Quality,claude-haiku-4-5-20251001,True,YES,team
+2026-12-25,POWL,Wall Street Analysts Think Powell Industries (POWL) Is a Good Investment: Is It?,claude-haiku-4-5-20251001,True,YES,team
+2026-12-24,POWL,3 Grid Equipment Stocks to Watch as Power Bottlenecks Persist in 2027,claude-haiku-4-5-20251001,True,YES,team
+2026-12-23,POWL,3 Manufacturing Stocks for 2027 as Tariffs Reshape U.S. Supply Chains,claude-haiku-4-5-20251001,True,YES,team
+2026-12-23,POWL,Here's How Much a $1000 Investment in Powell Industries Made 10 Years Ago Would Be Worth Today,claude-haiku-4-5-20251001,True,YES,team
+2026-12-22,POWL,Powell Industries (POWL) Declines More Than Market: Some Information for Investors,claude-haiku-4-5-20251001,True,NO,team
+2026-12-22,POWL,Powell Industries (POWL) Could Be 14% Undervalued As Record Backlog Fuels The Bull Case,claude-haiku-4-5-20251001,True,YES,team
+2026-12-22,POWL,Is Powell Industries (POWL) Fully Priced After Its Very Large Run Up?,claude-haiku-4-5-20251001,True,YES,team
+2026-12-22,POWL,"Zacks Industry Outlook Highlights Eaton, Emerson Electric, Powell Industries and Franklin Electric",claude-haiku-4-5-20251001,True,YES,team
+2026-12-21,POWL,Can Powell Sustain Margin Momentum Amid Cost Pressures?,claude-haiku-4-5-20251001,True,YES,team
+2026-12-21,POWL,Powell Industries and NVR have been highlighted as Zacks Bull and Bear of the Day,claude-haiku-4-5-20251001,True,YES,team
+2026-12-21,POWL,4 Manufacturing Electronics Stocks to Watch on Promising Industry Trends,claude-haiku-4-5-20251001,True,YES,team
+2026-12-24,ANF,Abercrombie (ANF) Up 6.5% Since Last Earnings Report: Can It Continue?,claude-haiku-4-5-20251001,True,YES,team
+2026-12-24,ANF,FIGS Stock Soars 70% in Three Months: Should You Stay Invested?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-24,ANF,"The Zacks Analyst Blog Highlights Abercrombie & Fitch, Ralph Lauren, Wolverine, Wide and Crocs",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-23,ANF,4 Apparel & Footwear Stocks to Purchase for Growth in 2027,claude-haiku-4-5-20251001,True,YES,team
+2026-12-23,ANF,4 Retail Stocks to Ride the Brand-Driven Growth Wave in 2027,claude-haiku-4-5-20251001,True,YES,team
+2026-12-23,ANF,Abercrombie & Fitch (ANF) Just Flashed Golden Cross Signal: Do You Buy?,claude-haiku-4-5-20251001,True,YES,team
+2026-12-23,ANF,Will the Santa Claus Rally Happen in 2026? 4 Momentum Stocks to Watch,claude-haiku-4-5-20251001,True,YES,team
+2026-12-22,ANF,Ross Stores' Comps Rise 8% in Q3: Can the Momentum Continue?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-22,ANF,Who Gets Paid When You Buy An Anthropologie Dress?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-22,ANF,Abercrombie & Fitch: A Tough 2027 Setup Behind The Tariff-Boosted Earnings (Downgrade),claude-haiku-4-5-20251001,True,NO,team
+2026-12-21,ANF,Stop buying crap: Stacy London's new rules of smart shopping,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-21,ANF,Abercrombie & Fitch: A True Outlier With Surging Comps,claude-haiku-4-5-20251001,True,YES,team
+2026-12-23,SMG,"The Biggest News From Scotts Miracle-Gro's Earnings Call, in 3 Points",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-23,SMG,Eastman Chemical or Scotts Miracle-Gro: Only One Gets My Dividend Dollars for the Next 10 Years,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-22,SMG,Jefferies identifies key opportunities and risks for hardlines retailers in 2027,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-21,SMG,"SpaceX initiation, Apple downgrade among today's top calls on Wall Street",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-21,SMG,This Dollar General Analyst Turns Bullish; Here Are Top 5 Upgrades For Monday,claude-haiku-4-5-20251001,True,YES,team
+2026-12-21,SMG,"JP Morgan Upgrades Scotts Miracle Gro to Overweight, Maintains Price Target to $67",claude-haiku-4-5-20251001,True,YES,team
+2026-12-19,SMG,Scotts Miracle-Gro Yields 5% After Falling 60% in 5 Years. Retirees Should Know What’s Behind These Lawn and Crop Dividends,claude-haiku-4-5-20251001,True,NO,team
+2026-12-19,SMG,Scotts Miracle Gro (SMG) Stock Still Looks Undervalued After A 61% Fall,claude-haiku-4-5-20251001,True,YES,team
+2026-12-17,SMG,5 Agriculture Operations Stocks to Watch Amid Cost Pressures,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-17,SMG,"Scotts Miracle-Gro: Priced For Little Growth, But Margins And Cash Say Otherwise - Buy",claude-haiku-4-5-20251001,True,YES,team
+2026-12-16,SMG,"Wells Fargo Maintains Overweight on Scotts Miracle Gro, Lowers Price Target to $69",claude-haiku-4-5-20251001,True,NO,team
+2026-12-18,MATX,5 Top Momentum Stocks for 2027,claude-haiku-4-5-20251001,True,YES,team
+2026-12-17,MATX,Matson (NYSE:MATX) Fits the GARP Profile With Reasonable Valuation and Durable Growth,claude-haiku-4-5-20251001,True,YES,team
+2026-12-15,MATX,"U.S. Ocean and Waterway Shipping Industry Revenue Forecast to Reach $95.6 Billion by 2033, Profiling Carnival, Royal Caribbean, Matson & 14 Other Key Players",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-25,BBY,Best Buy: Comps Soar To Five-Year High,claude-haiku-4-5-20251001,True,YES,team
+2026-12-24,BBY,Why Is Best Buy (BBY) Down 9.9% Since Last Earnings Report?,claude-haiku-4-5-20251001,True,NO,team
+2026-12-24,BBY,"Elizabeth Warren Slams Amazon, Other Retailers for Keeping Billions in Tariff Refunds: ‘Big Corporations Are Scamming You’",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-24,BBY,"Best Buy sets Jan. 15 return deadline, 15% fee on some gifts",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-23,BBY,Best Buy (BBY) Stock May Be 32% Below Fair Value,claude-haiku-4-5-20251001,True,YES,team
+2026-12-23,BBY,"Best Buy (BBY) Offers A 4% Yield, Is It Still A Bargain?",claude-haiku-4-5-20251001,True,YES,team
+2026-12-23,BBY,Best Buy Pays a 4.15% Dividend and Expects to Earn Nearly Twice What It Pays Out,claude-haiku-4-5-20251001,True,NO,team
+2026-12-23,BBY,The Winners Inside SCHD - December 2026,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-22,BBY,Costco Cuts Prices After Receiving $305 Million in Tariff Refunds,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-22,BBY,How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-22,BBY,Best Buy vs. Walmart: Which Retail Stock Has Greater Upside Potential?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-22,BBY,Jefferies identifies key opportunities and risks for hardlines retailers in 2027,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-23,PR,NOG Stock Declines 13% in 3 Months: What Should Investors Do?,claude-haiku-4-5-20251001,True,NO,team
+2026-12-17,PR,NOG Eyes Long-Term Growth With Strategic Delaware Basin Deals,claude-haiku-4-5-20251001,True,YES,team
+2026-12-16,PR,Value Stock Call Could Reframe Permian Resources Stock (PR),claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-16,PR,Permian Resources (PR) is Amongst NYSE Names Garnering Hedge Funds’ Attention,claude-haiku-4-5-20251001,True,YES,team
+2026-12-16,PR,Are Oils-Energy Stocks Lagging  APA (APA) This Year?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-16,PR,"Truist Securities Maintains Buy on Permian Resources, Lowers Price Target to $26",claude-haiku-4-5-20251001,True,NO,team
+2026-12-15,PR,Should Value Investors Buy APA (APA) Stock?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-24,STBA,How Investors Are Reacting To S&T Bancorp (STBA) Earnings Estimate Upgrades,claude-haiku-4-5-20251001,True,YES,team
+2026-12-23,STBA,The Winners Inside SCHD - December 2026,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-22,STBA,S&T Bancorp (STBA) Upgraded to Strong Buy: Here's Why,claude-haiku-4-5-20251001,True,YES,team
+2026-12-22,STBA,"Down 12% in 4 Weeks, Here's Why S&T Bancorp (STBA) Looks Ripe for a Turnaround",claude-haiku-4-5-20251001,True,YES,team
+2026-12-22,STBA,Best Income Stocks to Buy for December 22nd,claude-haiku-4-5-20251001,True,YES,team
+2026-12-24,MAS,What Masco (MAS)'s Portfolio Reshuffle Means For Shareholders,claude-haiku-4-5-20251001,True,YES,team
+2026-12-24,MAS,Should You Buy SWK Stock For Its Cash Yield?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-23,MAS,Can Masco's $725M Liquid Nails Deal Drive Margin Growth in 2027?,claude-haiku-4-5-20251001,True,YES,team
+2026-12-22,MAS,"The Pittsburgh Paints Co. Sharpens Focus on Core Paints, Stains and Coatings with Sale of Adhesives, Sealants and Restoration Business to Masco Corporation",claude-haiku-4-5-20251001,True,YES,team
+2026-12-22,MAS,"Masco Buys Liquid Nails, Sells BrassCraft Manufacturing Company to Sharpen Focus on Core Brands",claude-haiku-4-5-20251001,True,YES,team
+2026-12-22,MAS,Masco Corporation Stock: Is MAS Outperforming the Industrial Sector?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-18,MAS,"Oatey Acquires BrassCraft Manufacturing Company, Expanding Its Product Portfolio and Manufacturing Capabilities",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-18,MAS,"Oatey Acquires BrassCraft Manufacturing Company From Masco, Along With Certain Assets Of BrassCraft Business In Canada; Terms Undisclosed",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-17,MAS,3 Housing Dividend Stocks That Don’t Need a Housing Market Boom to Make Money,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-15,MAS,"Masco: Good Execution, But Valuation Re-Rating Limits Further Upside (Rating Downgrade)",claude-haiku-4-5-20251001,True,NO,team
+2026-12-14,MAS,Masco: It's Best To Remain Cautious In This Environment,claude-haiku-4-5-20251001,True,NO,team
+2026-12-24,VLY,5 Undervalued Bank Stocks to Watch for a Potential Comeback in 2027,claude-haiku-4-5-20251001,True,YES,team
+2026-12-21,VLY,Do Options Traders Know Something About Valley National Stock We Don't?,claude-haiku-4-5-20251001,True,YES,team
+2026-12-24,DOW,Dow Inc. (DOW) Laps the Stock Market: Here's Why,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-22,DOW,DOW vs. AIQUY: Which Stock Is the Better Value Option?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-22,DOW,Is Dow (DOW) Stock Undervalued Right Now?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-22,DOW,Is Dow (DOW) Outperforming Other Basic Materials Stocks This Year?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-22,DOW,"UBS Maintains Neutral on Dow, Lowers Price Target to $28",claude-haiku-4-5-20251001,True,NO,team
+2026-12-21,DOW,X-Energy Stock Jumps on Amazon’s Latest Nuclear Deal. The Bigger Catalyst Is Still Ahead,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-21,DOW,"Wells Fargo Maintains Overweight on Dow, Lowers Price Target to $35",claude-haiku-4-5-20251001,True,NO,team
+2026-12-19,DOW,"China extends rubber anti-dumping duties on U.S., EU and South Korea",claude-haiku-4-5-20251001,True,NO,team
+2026-12-18,DOW,Eastman Chemical Has Raised Its Dividend for 17 Straight Years but Its Latest Raise Was Just 1.2%,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-18,DOW,"BASF: Better Capital Allocation, But Limited Upside Keeps Us Neutral",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-17,DOW,Dow Inc. (DOW) Rises But Trails Market: What Investors Should Know,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-17,DOW,What Would Dow's CEO Say To Shareholders Now?,claude-haiku-4-5-20251001,True,NO,team
+2026-12-23,LYB,Should You Buy OXY For Its Free Cash Flow?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-23,LYB,Our 3 Best And 3 Worst Dividend Picks Of 2026,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-22,LYB,"UBS Maintains Neutral on LyondellBasell Industries, Lowers Price Target to $51",claude-haiku-4-5-20251001,True,NO,team
+2026-12-21,LYB,"Wells Fargo Maintains Overweight on LyondellBasell Industries, Lowers Price Target to $65",claude-haiku-4-5-20251001,True,NO,team
+2026-12-18,LYB,Is Resin Price Rebound Altering The Investment Case For LyondellBasell Stock?,claude-haiku-4-5-20251001,True,YES,team
+2026-12-17,LYB,Strait of Hormuz Closures and Polymer Price Volatility Lifted LyondellBasell (LYB) in Q3,claude-haiku-4-5-20251001,True,YES,team
+2026-12-16,LYB,S&P 500 Top Gainers and Losers in Today's US Session,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-15,LYB,13 Graham Value Dividend All-Stars (GVAS) Light Up December,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-15,LYB,"LyondellBasell: Juicy 6% Yield, Crazy Valuation",claude-haiku-4-5-20251001,True,YES,team
+2026-12-15,LYB,Oversold U.S. basic materials stocks with strongest recovery potential in 2027,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-15,LYB,LyondellBasell (LYB) valuation at a cycle trough with a dividend cut looming,claude-haiku-4-5-20251001,True,NO,team
+2026-12-14,LYB,Valero completes purchase of former Houston Ship Channel refinery,claude-haiku-4-5-20251001,True,NO,team
+2026-12-24,SBSI,Can Hilltop Holdings' Lending Momentum Drive Further NII Gains?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-23,SBSI,"Bears are Losing Control Over Southside Bancshares (SBSI), Here's Why It's a 'Buy' Now",claude-haiku-4-5-20251001,True,YES,team
+2026-12-23,SBSI,"Down 15% in 4 Weeks, Here's Why Southside Bancshares (SBSI) Looks Ripe for a Turnaround",claude-haiku-4-5-20251001,True,YES,team
+2026-12-22,SBSI,"Southside Bancshares (SBSI) Loses 14.4% in 4 Weeks, Here's Why a Trend Reversal May be Around the Corner",claude-haiku-4-5-20251001,True,YES,team
+2026-12-19,SBSI,Recent Price Action For Southside Bancshares Does Not Reflect Its Quality,claude-haiku-4-5-20251001,True,YES,team
+2026-12-18,SBSI,"Southside Bancshares, Inc. Reports End of Trading Blackout Period",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-14,SBSI,"Southside Bancshares, Inc. Discloses Employee Benefit Plan Blackout Period and Trading Restrictions",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-14,SBSI,Southside Bancshares Receives Notice Of Savings Plans Blackouts After Principal Financial Group Detected Suspicious Activity In Technology Systems,claude-haiku-4-5-20251001,True,NO,team
+2026-12-22,COLM,Ralph Lauren's Growth Prospects for 2027: Should You Buy or Wait?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-18,COLM,"NIKE Q2 Earnings Beat Estimates, Sales Decline 11%, China Weighs",claude-haiku-4-5-20251001,True,NO,team
+2026-12-14,COLM,"BTIG Maintains Buy on Columbia Sportswear, Raises Price Target to $85",claude-haiku-4-5-20251001,True,YES,team
+2026-12-23,IPAR,How to Play Ulta Beauty Stock After a 33% Rally in the Past 6 Months?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-23,IPAR,The Winners Inside SCHD - December 2026,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-22,IPAR,Is ELF Stock's Fall A Bargain Or A Warning?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-22,IPAR,Interparfums (IPAR) Stock Looks Below Fair Value On Its 52% Run,claude-haiku-4-5-20251001,True,YES,team
+2026-12-18,IPAR,"Interparfums: The True Luxury IP Platform, The Market Is Mispricing",claude-haiku-4-5-20251001,True,YES,team
+2026-12-25,REGN,Airbnb (ABNB) Could Become More Than a Booking Platform. Here’s Why Wall Street Sees Upside,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-25,REGN,Why Regeneron (REGN)’s Drug Pipeline Could Deliver Massive Returns Over the Next 5 Years,claude-haiku-4-5-20251001,True,YES,team
+2026-12-24,REGN,Heico To Rally Over 24%? Here Are 10 Top Analyst Forecasts For Thursday,claude-haiku-4-5-20251001,True,YES,team
+2026-12-23,REGN,"What Eli Lilly's Worst Falls Did to $500,000",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-23,REGN,Gilead (GILD) Stock: Can Zenddmya Challenge Carvykti?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-23,REGN,"Safety debate overshadows Cullinan data; FDA begins review of Merck, Moderna vaccine",claude-haiku-4-5-20251001,True,NO,team
+2026-12-23,REGN,Regeneron And Alnylam: The 'Roche X Chugai' Moment,claude-haiku-4-5-20251001,True,YES,team
+2026-12-23,REGN,Disney To Rally Over 21%? Here Are 10 Top Analyst Forecasts For Wednesday,claude-haiku-4-5-20251001,True,YES,team
+2026-12-23,REGN,"Canaccord Genuity Maintains Buy on Regeneron Pharmaceuticals, Raises Price Target to $1290",claude-haiku-4-5-20251001,True,YES,team
+2026-12-22,REGN,Regeneron Pharmaceuticals (REGN) Stock Gets Fair Value Bump After Analyst Target Increases,claude-haiku-4-5-20251001,True,YES,team
+2026-12-22,REGN,What Regeneron Pharmaceuticals Stock's Phase 3 PNH Win Means For Shareholders,claude-haiku-4-5-20251001,True,YES,team
+2026-12-22,REGN,Regeneron (REGN) Stock May Be 50% Undervalued On Phase 3 PNH Trial News,claude-haiku-4-5-20251001,True,YES,team
+2026-12-24,DRH,DRH vs. SBRA: Which Stock Is the Better Value Option?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-21,DRH,DIAMONDROCK HOSPITALITY ANNOUNCES FOURTH QUARTER AND FULL YEAR 2026 EARNINGS RELEASE AND CONFERENCE CALL,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-16,DRH,Will Fourth Quarter Dividend Payout Change DiamondRock Hospitality Stock Narrative,claude-haiku-4-5-20251001,True,YES,team
+2026-12-15,DRH,"Barclays Upgrades Diamondrock Hospitality to Overweight, Maintains Price Target to $17",claude-haiku-4-5-20251001,True,YES,team
+2026-12-24,CF,These 3 Agriculture Stocks Turn America’s Food Supply Chain Into Passive Income,claude-haiku-4-5-20251001,True,YES,team
+2026-12-24,CF,CF Industries Stock Rallies 42% YTD: What's Driving the Upside?,claude-haiku-4-5-20251001,True,YES,team
+2026-12-23,CF,3 Fertilizer Stocks Helped By Cheap Natural Gas,claude-haiku-4-5-20251001,True,YES,team
+2026-12-22,CF,Is CF Industries Stock Outperforming the S&P 500?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-18,CF,3 Fertilizer Stocks to Watch as Farm Economics Drive Demand in 2027,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-17,CF,CF Industries (CF) Stock Could Still Be Below Fair Value On Earnings,claude-haiku-4-5-20251001,True,YES,team
+2026-12-17,CF,Should You Buy CF Stock While It Looks Cheap?,claude-haiku-4-5-20251001,True,YES,team
+2026-12-15,CF,CF Industries (NYSE:CF) Looks Undervalued as a Quality Value Stock,claude-haiku-4-5-20251001,True,YES,team
+2026-12-13,CF,"The Potash, Nitrogen and Phosphate Behind Every Corn Crop: $90,000 Across These 3 Fertilizer Stocks Pays More Than $2,900 a Year",claude-haiku-4-5-20251001,True,YES,team
+2026-12-12,CF,CF Industries Has Fallen 12% in a Month. These 3 Fertilizer Dividend Stocks Stand Out for 2027,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-12,CF,CF Industries: Downgrading To Hold As Pricing Falters,claude-haiku-4-5-20251001,True,NO,team
+2026-12-25,TMP,Tompkins Financial (TMP) Stock Still Looks Like A Bargain As Its 57% Run Continues,claude-haiku-4-5-20251001,True,YES,team
+2026-12-14,TMP,"Tompkins Financial: Strong Growth, Profitability Not Enough To Overcome High Valuation",claude-haiku-4-5-20251001,True,NO,team
+2026-12-24,HST,Hotel Room Demand Is Growing Nearly 8 Times as Fast as Supply and These 3 REITs Pay Dividends,claude-haiku-4-5-20251001,True,YES,team
+2026-12-23,HST,Could Hilton Stock's Winning Streak Just Be Luck?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-23,HST,Is Host Hotels & Resorts Stock Outperforming the S&P 500?,claude-haiku-4-5-20251001,True,YES,team
+2026-12-20,HST,A Frosty Housing Market,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-18,HST,Host Hotels Expands Charlotte Presence Through Two Hotel Joint Ventures,claude-haiku-4-5-20251001,True,YES,team
+2026-12-18,HST,Host Hotels & Resorts (HST) Lifts Dividend As Fair Value Stays In View,claude-haiku-4-5-20251001,True,YES,team
+2026-12-18,HST,How Dividend Payouts At Host Hotels & Resorts (HST) Have Changed Its Investment Story,claude-haiku-4-5-20251001,True,YES,team
+2026-12-18,HST,Host Hotels And Resorts (HST) Stock Still Looks Below Fair Value As Shares Ran 77%,claude-haiku-4-5-20251001,True,YES,team
+2026-12-17,HST,Host Hotels & Resorts and White Lodging Announce Joint Venture Investments in Two Charlotte Hotels,claude-haiku-4-5-20251001,True,YES,team
+2026-12-17,HST,Host Hotels Announces Special Dividend: What Investors Need to Know,claude-haiku-4-5-20251001,True,YES,team
+2026-12-16,HST,Host Hotels & Resorts Announces Fourth Quarter Dividend and Special Dividend on Common Stock,claude-haiku-4-5-20251001,True,YES,team
+2026-12-16,HST,HST or CUBE: Which Is the Better Value Stock Right Now?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-23,UNFI,United Natural Foods & 3 Food Stocks to Bet on for 2027,claude-haiku-4-5-20251001,True,YES,team
+2026-12-22,UNFI,Can Hormel Foods Sustain Its International Growth Momentum?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-22,UNFI,Fresh Growth Catalysts Could Drive These 3 Names Higher in the New Year,claude-haiku-4-5-20251001,True,YES,team
+2026-12-22,UNFI,Estee Lauder's Innovation Push: Can New Launches Sustain Growth?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-21,UNFI,Can Campbell's Stronger Consumption Trends Support FY27 Sales?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-21,UNFI,UNFI brings full-case automation online at Illinois site,claude-haiku-4-5-20251001,True,YES,team
+2026-12-19,UNFI,MarketBeat Week In Review - 12/14 - 12/18,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-19,UNFI,"United Natural Foods (UNFI) Files Shelf Registration For 1,800,000 ESOP Shares",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-18,UNFI,"AVO Q4 Earnings Meet Estimates, Sales Beat on Calavo Expansion",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-17,UNFI,Can United Natural Foods Keep Its Rally Going as Grocery Prices Climb?,claude-haiku-4-5-20251001,True,YES,team
+2026-12-17,UNFI,"GIS Q2 Earnings Beat Estimates, Sales Miss Amid Cost Pressure",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-17,UNFI,Estee Lauder Stock Up 13% in the Past 3 Months: Is It Still a Buy?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-25,CME,An XRP ETF Is Combining Every 10 Shares Into One. What Happens to XRP ETF Investors Who Own Fewer Than 10 Shares?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-25,CME,The Best Investing Advice I Ever Got - 4 Stocks I'd Buy,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-25,CME,"Dividend Champion, Contender, And Challenger Highlights: Week Of December 27",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-24,CME,"CME Group (CME), What Is Behind The Fresh Attention?",claude-haiku-4-5-20251001,True,YES,team
+2026-12-24,CME,What Could Still Derail Coinbase Stock?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-24,CME,BC-Lumber Futures,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-24,CME,The Highest Quality Dividend Growth Stocks In December 2026,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-24,CME,CME vs. PayPal: Which Stock Is a Better Buy for 2027?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-24,CME,"CME Group: Market Uncertainty, But Certainly Fairly Priced",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-24,CME,Trump Says Fed Is America’s ‘Biggest Problem’ As Traders Bet On A January Rate Hike,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-23,CME,Markets Shake Off Higher-Than-Expected Inflation Gauge. Stocks Climb.,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-23,CME,"November Core Inflation Hits 3-Year High, Bolstering Fed Hike Expectations",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-24,ACHC,Is Iovance Biotherapeutics (IOVA) Stock Outpacing Its Medical Peers This Year?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-18,ACHC,Should You Buy Acadia Healthcare Stock as Earnings Estimates Rise?,claude-haiku-4-5-20251001,True,YES,team
+2026-12-17,ACHC,Tracking David Einhorn's Greenlight Capital Portfolio - Q3 2026 Update,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-14,ACHC,"Zacks Industry Outlook Highlights Tenet Healthcare, Encompass Health and Acadia Healthcare",claude-haiku-4-5-20251001,True,YES,team
+2026-12-13,ACHC,Acadia Healthcare (ACHC) Stock May Trade At A Discount On Sales,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-26,INSW,International Seaways (NYSE:INSW) Shows Explosive Growth and Improving Fundamentals,claude-haiku-4-5-20251001,True,YES,team
+2026-12-25,INSW,International Seaways (INSW) Stock Looks In Line With Fair Value Despite Massive Dividend,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-23,INSW,Do Okeanis Eco Tankers' Fleet Upgrade Efforts Signal More Upside?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-23,INSW,Wall Street's Most Accurate Analysts Give Their Take On 3 Energy Stocks Delivering High-Dividend Yields,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-22,INSW,Is International Seaways (INSW) Outperforming Other Transportation Stocks This Year?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-21,INSW,International Seaways (NYSE:INSW) Stands Out as an Undervalued Value Stock,claude-haiku-4-5-20251001,True,YES,team
+2026-12-19,INSW,7 Tanker Stocks to Watch in 2027,claude-haiku-4-5-20251001,True,YES,team
+2026-12-17,INSW,International Seaways Is Paying Out A Boom. What Is The Fleet Worth Afterward?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-17,INSW,Frontline Stock And Tanker Peers With Direct Exposure To Oil Shipping Disruption,claude-haiku-4-5-20251001,True,YES,team
+2026-12-16,INSW,INSW Rides on Fleet-Expansion Efforts: Time to Buy the Stock?,claude-haiku-4-5-20251001,True,YES,team
+2026-12-16,INSW,International Seaways' Attractive Dividend Policy Cannot Offset The Projected Decline In Its Share Price,claude-haiku-4-5-20251001,True,NO,team
+2026-12-16,INSW,"International Seaways, Inc. Approves Dividend Equivalent Rights on December 10, 2026",claude-haiku-4-5-20251001,True,YES,team
+2026-12-26,LPG,Dorian LPG (NYSE:LPG): High Growth Momentum Meets a Breakout Setup,claude-haiku-4-5-20251001,True,YES,team
+2026-12-24,LPG,Dorian LPG (NYSE:LPG): A GARP-Style Value and Quality Play,claude-haiku-4-5-20251001,True,YES,team
+2026-12-24,LPG,"A $400,000 Portfolio in Dorian LPG, Broadstone Net Lease and International Paper Pays $28,132 a Year in Dividends. Here’s What Happens if One Cuts",claude-haiku-4-5-20251001,True,YES,team
+2026-12-22,LPG,LPG Shipping Leaders See Structural Growth Beyond This Year's Record Freight Market,claude-haiku-4-5-20251001,True,YES,team
+2026-12-19,LPG,7 Tanker Stocks to Watch in 2027,claude-haiku-4-5-20251001,True,YES,team
+2026-12-17,LPG,"Lennar Posts Downbeat Q4 Results, Joins MillerKnoll, T1 Energy And Other Big Stocks Moving Lower In Thursday’s Pre-Market Session",claude-haiku-4-5-20251001,True,NO,team
+2026-12-15,LPG,Chevron or Dorian LPG: I Can Only Pick One Dividend Stock for the Next 10 Years. Here’s Mine,claude-haiku-4-5-20251001,True,YES,team
+2026-12-14,LPG,REMINDER: Capital Link Shipping Sectors Webinar Series - December 2026,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-12,LPG,"An $850,000 Portfolio in Kraft Heinz, EPR Properties and Dorian LPG Pays $53,512 a Year in Dividends. Here’s What Happens if One Cuts",claude-haiku-4-5-20251001,True,YES,team
+2026-12-23,VCEL,AbbVie Resubmits TrenibotE BLA to FDA for Glabellar Lines,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-23,VCEL,Vericel (NASDAQ:VCEL) Combines High Growth Momentum With a Constructive Breakout Setup,claude-haiku-4-5-20251001,True,YES,team
+2026-12-22,VCEL,VRTX Reports Mixed Data From Myotonic Dystrophy Type 1 Study of VX-670,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-19,VCEL,Vericel (VCEL) Stock Looks Expensive As Its 81% Three Year Run Continues,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-18,VCEL,MRNA & MRK's Intismeran Combo Shows Promise in Bladder Cancer Study,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-18,VCEL,"Truist Securities Maintains Buy on Vericel, Raises Price Target to $71",claude-haiku-4-5-20251001,True,YES,team
+2026-12-17,VCEL,"Regenerative Medicine Market Forecast to Grow from $23.9 Billion (2026) to $62.69 Billion by 2031, Profiling Novartis, Gilead Sciences, Vericel & 22 Other Key P",claude-haiku-4-5-20251001,True,YES,team
+2026-12-14,VCEL,"Autologous Cell Therapies Market Forecast to Grow from $5.3 Billion (2025) to $22.3 Billion by 2032, Profiling Bristol Myers Squibb, Vericel, JW Therapeutics & ",claude-haiku-4-5-20251001,True,YES,team
+2026-12-14,VCEL,CORT Up Despite FDA Extending Review Timeline for Relacorilant NDA,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-18,AMN,3 French Defense Stocks With Export Backlogs Worth Watching,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-17,AMN,AMN Healthcare Services (AMN) Stock Looks Overpriced On Future Cash Flow,claude-haiku-4-5-20251001,True,NO,team
+2026-12-26,AVNT,Franklin Templeton or Avient: The One Dividend Stock I’d Hold for the Next 20 Years,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-22,AVNT,Avient or Dominion: The One Dividend Stock I’d Hold for the Next 10 Years,claude-haiku-4-5-20251001,True,YES,team
+2026-12-21,AVNT,Chevron or Avient: I Can Only Pick One Dividend Stock for the Next 20 Years. Here’s Mine,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-20,AVNT,PepsiCo vs. Avient: Which Dividend Stock Pays You More in 10 Years?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-19,AVNT,"How Many Shares of Avient, RPM International or Air Products and Chemicals Pay $1,000 a Month in Dividends?",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-18,AVNT,Is Avient (AVNT) Priced For Its Cash Flow Potential?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-16,MD,Pediatrix Medical Group: Share Buybacks And Sector Tailwinds Support A Cautious Buy Rating,claude-haiku-4-5-20251001,True,YES,team
+2026-12-25,DOC,"A $300,000 Portfolio in Clearway Energy, Healthpeak and National Health Investors Pays $17,317 a Year in Dividends. Here’s What Happens if One Cuts",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-24,DOC,"A $1,200,000 Portfolio in National Health Investors, Enterprise Products and Healthpeak Pays $69,657 a Year in Dividends. Here’s What Happens if One Cuts",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-23,DOC,"A 70-Year-Old With $500,000 in Healthpeak, Americold Realty Trust and Enterprise Products Collects $2,519 a Month in Dividends. How Safe Is Each Check?",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-23,DOC,High Yield Or Dividend Growth? These Picks Are Both,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-22,DOC,Is Healthpeak Properties Stock Outperforming the Nasdaq?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-20,DOC,"A $300,000 Portfolio in International Paper, Clearway Energy and Healthpeak Pays $18,308 a Year in Dividends. Here’s What Happens if One Cuts",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-19,DOC,"A $1,200,000 Portfolio in Healthpeak, Pfizer and Clearway Energy Pays $73,463 a Year in Dividends. Here’s What Happens if One Cuts",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-17,DOC,From Headwinds To Tailwinds: Why 2028 Could Be The Year Of Life Science REITs,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-16,DOC,"A 72-Year-Old With $750,000 in UPS, Healthpeak and International Paper Collects $3,790 a Month in Dividends. How Safe Is Each Check?",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-14,DOC,"Evercore ISI Group Maintains In-Line on Healthpeak Properties, Lowers Price Target to $22",claude-haiku-4-5-20251001,True,NO,team
+2026-12-14,DOC,The Impact Of A Shrinking Population On Commercial Real Estate,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-12,DOC,"A $1,200,000 Portfolio in Healthpeak, Enterprise Products and Clearway Energy Pays $74,297 a Year in Dividends. Here’s What Happens if One Cuts",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-24,EOG,3 Top Stocks For Low Volatility Outside The AI Trade,claude-haiku-4-5-20251001,True,YES,team
+2026-12-24,EOG,Why ExxonMobil's Low Debt Matters in a Volatile Energy Market,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-24,EOG,3 Oil Stocks Retail Investors Are Watching As Brent Prices Swing,claude-haiku-4-5-20251001,True,YES,team
+2026-12-24,EOG,11 Of 11 Sectors Rise In Thursday Trading As Communication Services Leads,claude-haiku-4-5-20251001,True,YES,team
+2026-12-24,EOG,The Highest Quality Dividend Growth Stocks In December 2026,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-24,EOG,Energy Stocks Still Look Cheap Heading Into 2027,claude-haiku-4-5-20251001,True,YES,team
+2026-12-23,EOG,EOG Resources vs. Diamondback: Which Oil Stock Has the Edge?,claude-haiku-4-5-20251001,True,YES,team
+2026-12-23,EOG,Should You Buy OXY For Its Free Cash Flow?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-23,EOG,The Winners Inside SCHD - December 2026,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-22,EOG,S&P 500 Top Movers Today: Energy Gains Amid Tech and Semiconductor Losses,claude-haiku-4-5-20251001,True,YES,team
+2026-12-22,EOG,9 Of 11 Sectors Rise In Tuesday Trading As Energy Leads,claude-haiku-4-5-20251001,True,YES,team
+2026-12-21,EOG,Consumer Staples Only Sector Lower In Monday Trading As Consumer Staples Falls 1.02%,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-23,CWT,Watermark Utilities (CWT) Stock May Be Fully Priced After Customer Base Expansion,claude-haiku-4-5-20251001,True,NO,team
+2026-12-22,CWT,Best Dividend Kings For 2027,claude-haiku-4-5-20251001,True,YES,team
+2026-12-16,CWT,Watermark Utilities Named One of “America’s Most Responsible Companies” for Sixth Consecutive Year,claude-haiku-4-5-20251001,True,YES,team
+2026-12-15,CWT,Dominion or Watermark Utilities: Only One Gets My Dividend Dollars for the Next 20 Years,claude-haiku-4-5-20251001,True,YES,team
+2026-12-25,OGE,"Dividend Champion, Contender, And Challenger Highlights: Week Of December 27",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-24,OGE,What Is George Soros Buying? 5 New Stocks From His Latest Filing,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-16,OGE,Top Wind Energy Stocks to Add to Your Portfolio For Long-Term Gain,claude-haiku-4-5-20251001,True,YES,team
+2026-12-15,OGE,"Morgan Stanley Maintains Equal-Weight on OGE Energy, Lowers Price Target to $50",claude-haiku-4-5-20251001,True,NO,team
+2026-12-26,PPG,Best Dividend Aristocrats For 2027,claude-haiku-4-5-20251001,True,YES,team
+2026-12-25,PPG,PPG Industries (PPG) Stock May Be 45% Undervalued On Future Cash Flows,claude-haiku-4-5-20251001,True,YES,team
+2026-12-22,PPG,Best Dividend Kings For 2027,claude-haiku-4-5-20251001,True,YES,team
+2026-12-22,PPG,This Kemper Analyst Turns Bullish; Here Are Top 5 Upgrades For Tuesday,claude-haiku-4-5-20251001,True,YES,team
+2026-12-21,PPG,This Dollar General Analyst Turns Bullish; Here Are Top 5 Upgrades For Monday,claude-haiku-4-5-20251001,True,YES,team
+2026-12-18,PPG,Eastman Chemical Has Raised Its Dividend for 17 Straight Years but Its Latest Raise Was Just 1.2%,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-18,PPG,PPG to announce fourth quarter and full-year 2026 results Jan. 26,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-18,PPG,"Friday’s Biggest Dividend Stock Calls From Wall Street: Citigroup, DT Midstream, Southern Copper, Wells Fargo and More",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-18,PPG,PPG Industries To Rally Over 22%? Here Are 10 Top Analyst Forecasts For Friday,claude-haiku-4-5-20251001,True,YES,team
+2026-12-18,PPG,This Wayfair Analyst Turns Bullish; Here Are Top 5 Upgrades For Friday,claude-haiku-4-5-20251001,True,YES,team
+2026-12-18,PPG,"Citigroup Upgrades PPG Indus to Buy, Raises Price Target to $140",claude-haiku-4-5-20251001,True,YES,team
+2026-12-14,PPG,"PPG Appoints Jose Luis Josan as Vice President, Global Manufacturing",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-24,DINO,'US Diesel Falls Below $5 a Gallon for First Time Since July' - Bloomberg,claude-haiku-4-5-20251001,True,NO,team
+2026-12-23,DINO,CVI Falls 18.9% in a Month as Debt Clouds Its Refinery Expansion,claude-haiku-4-5-20251001,True,NO,team
+2026-12-23,DINO,Is CVI's Low Valuation Enough to Offset Debt and Earnings Risks?,claude-haiku-4-5-20251001,True,NO,team
+2026-12-23,DINO,Can CVI's Refinery Deal Deliver Lasting Cash Flow Growth?,claude-haiku-4-5-20251001,True,NO,team
+2026-12-23,DINO,The Winners Inside SCHD - December 2026,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-22,DINO,Tight Product Markets & Crude Discounts Support DINO's Prospects,claude-haiku-4-5-20251001,True,YES,team
+2026-12-18,DINO,Phillips 66 vs. HF Sinclair: Which Refining Stock Has the Edge?,claude-haiku-4-5-20251001,True,YES,team
+2026-12-18,DINO,HF Sinclair's Buyback: A Return You Can Count On?,claude-haiku-4-5-20251001,True,YES,team
+2026-12-18,DINO,Can Phillips 66's Diversified Business Ease Refining Pressures?,claude-haiku-4-5-20251001,True,NO,team
+2026-12-18,DINO,HF Sinclair vs. Valero: Which Refining Stock is the Better Buy Now?,claude-haiku-4-5-20251001,True,YES,team
+2026-12-18,DINO,3 Oil Refiner Stocks To Watch As Crack Spreads Stay Elevated,claude-haiku-4-5-20251001,True,YES,team
+2026-12-17,DINO,"Zacks.com featured highlights include SK Telecom, HF Sinclair, Versant Media, Green Plains and PCB Bancorp",claude-haiku-4-5-20251001,True,YES,team
+2026-12-22,VNT,VNT vs. DUOL: Which Stock Is the Better Value Option?,claude-haiku-4-5-20251001,True,YES,team
+2026-12-17,VNT,Vontier (VNT) Could Be 13% Undervalued As Margin Recovery Comes Into Focus,claude-haiku-4-5-20251001,True,YES,team
+2026-12-17,VNT,Vontier (VNT) Stock Still Looks Like A Bargain On Its 41% Run,claude-haiku-4-5-20251001,True,YES,team
+2026-12-17,VNT,Vontier (VNT) Adds Cybersecurity To Its EV Charging Platforms,claude-haiku-4-5-20251001,True,YES,team
+2026-12-16,VNT,Is Vontier (VNT) Stock Undervalued Right Now?,claude-haiku-4-5-20251001,True,YES,team
+2026-12-14,VNT,Driivz and SaiFlow Partner to Bring Built-In Cybersecurity to EV Charging Networks,claude-haiku-4-5-20251001,True,YES,team
+2026-12-14,VNT,Vontier’s Driivz Announce Strategic Partnership With SaiFlow To Help EV Charging Providers And Battery Energy Storage System Operators Maximize Uptime And Reven,claude-haiku-4-5-20251001,True,YES,team
+2026-12-23,IIPR,Bah Humbug! 3 High-Yield REITs On My Naughty List,claude-haiku-4-5-20251001,True,NO,team
+2026-12-22,IIPR,"2 REIT ETFs That Pay Monthly Like Rent, Yielding About 9% to 10%",claude-haiku-4-5-20251001,True,NO,team
+2026-12-22,IIPR,"Nike downgraded, Affirm upgraded: Wall Street's top analyst calls",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-22,IIPR,"Tuesday’s Biggest Dividend Stock Calls from Wall Street: Accenture, Johnson & Johnson, Verizon and More",claude-haiku-4-5-20251001,True,YES,team
+2026-12-22,IIPR,This Kemper Analyst Turns Bullish; Here Are Top 5 Upgrades For Tuesday,claude-haiku-4-5-20251001,True,YES,team
+2026-12-22,IIPR,"Piper Sandler Upgrades Innovative Ind Props to Neutral, Maintains Price Target to $46",claude-haiku-4-5-20251001,True,YES,team
+2026-12-20,IIPR,A Frosty Housing Market,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-20,IIPR,"Cannabis Stocks Crater. Innovative Industrial Properties, Their Landlord, Already Lost 18% of Its Contracted Rent",claude-haiku-4-5-20251001,True,NO,team
+2026-12-18,IIPR,Watching GrowGeneration; Hearing Zacks Marijuana Newsletter Mentions Stock As A Buy,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-18,IIPR,Innovative Industrial Properties (IIPR) Stock Looks Reasonable With Earnings Under Pressure,claude-haiku-4-5-20251001,True,NO,team
+2026-12-16,IIPR,Innovative Industrial Properties: Great Risks With Rich Rewards - Contrarian Buy For The Brave,claude-haiku-4-5-20251001,True,YES,team
+2026-12-16,IIPR,Wall Street's Most Accurate Analysts Give Their Take On 3 Real Estate Stocks Delivering High-Dividend Yields,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-23,ATR,Zacks Industry Outlook Highlights Packaging Corporation of America and AptarGroup,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-22,ATR,2 Packaging Stocks Worth Watching Despite Industry Challenges,claude-haiku-4-5-20251001,True,YES,team
+2026-12-25,ARW,5 Best Long-Term Stocks To Buy According to English Capital Management,claude-haiku-4-5-20251001,True,YES,team
+2026-12-24,ARW,Will Google Cloud AI Partnership Change Arrow Electronics' (ARW) Narrative,claude-haiku-4-5-20251001,True,YES,team
+2026-12-22,ARW,"Zacks.com featured highlights include Super Micro Computer, Versant Media, Gray Media, Arrow Electronics and Shinhan Financial",claude-haiku-4-5-20251001,True,YES,team
+2026-12-21,ARW,Ingram Micro Expands Google Cloud Alliance: A New Growth Catalyst?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-21,ARW,5 Low Price-to-Book Value Stocks to Buy as 2026 Nears Close,claude-haiku-4-5-20251001,True,YES,team
+2026-12-17,ARW,"Wells Fargo Maintains Underweight on Arrow Electronics, Lowers Price Target to $180",claude-haiku-4-5-20251001,True,NO,team
+2026-12-16,ARW,Are Computer and Technology Stocks Lagging  Analog Devices (ADI) This Year?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-16,ARW,What Is Alphabet (GOOGL) Signaling With Its New AI Infrastructure Partnerships?,claude-haiku-4-5-20251001,True,YES,team
+2026-12-15,ARW,Arrow Electronics announces global agreement with Google Cloud to support broader AI adoption,claude-haiku-4-5-20251001,True,YES,team
+2026-12-15,ARW,"Oracle Q2 Earnings Beat Estimates, Cloud Infrastructure Revenues Soar",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-15,ARW,Should Value Investors Buy Arrow Electronics (ARW) Stock?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-15,ARW,Arrow Electronics Announces Global Collaboration With Google Cloud To Accelerate AI Adoption For Small-To-Medium-Sized Businesses,claude-haiku-4-5-20251001,True,YES,team
+2026-12-24,TDC,Buy 2 Undervalued AI-Driven Computer Storage Device Stocks for 2027,claude-haiku-4-5-20251001,True,YES,team
+2026-12-23,TDC,Teradata Corporation: Warming Up For A Pivotal 2026 Q4,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-22,TDC,TDC vs. NTAP: Which Stock Should Value Investors Buy Now?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-18,TDC,"President Trump, In CBS 60 Minutes Interview Sunday, Said AI Risks Can Be Managed, But Doesn't Mind Guardrails",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-18,TDC,Tyler Technologies shares are trading lower after the company reported worse-than-expected Q4 financial results and issued FY26 GAAP EPS guidance with its midpo,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-17,TDC,Teradata (TDC) Stock Still Looks Undervalued Despite A 26% Slide,claude-haiku-4-5-20251001,True,YES,team
+2026-12-15,TDC,"Immuta expands Authorization Connect, the data authorization layer for AI agents, with the Authorization Connect Network",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-22,BRX,Slate Grocery REIT (TSX:SGR.U) Transaction Secures Key Regulatory Approval,claude-haiku-4-5-20251001,True,YES,team
+2026-12-22,BRX,Slate Grocery REIT Obtains Regulatory Approval for Acquisition by Brixmor and Everview,claude-haiku-4-5-20251001,True,YES,team
+2026-12-17,BRX,Brixmor Property: Stock Up On Income While Tech Stocks Wobble,claude-haiku-4-5-20251001,True,YES,team
+2026-12-17,BRX,"Mizuho Maintains Outperform on Brixmor Property Group, Raises Price Target to $32",claude-haiku-4-5-20251001,True,YES,team
+2026-12-17,BRX,Brixmor Property: A Solid Hold For Income,claude-haiku-4-5-20251001,True,YES,team
+2026-12-14,BRX,The Impact Of A Shrinking Population On Commercial Real Estate,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-22,YOU,"Nextdoor Holdings, Inc. (NXDR) Hit a 52 Week High, Can the Run Continue?",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-19,YOU,Clear Secure: Strong Member Growth And Enterprise Wins,claude-haiku-4-5-20251001,True,YES,team
+2026-12-15,YOU,"CLEAR Secure, Inc. (YOU) is Attracting Investor Attention: Here is What You Should Know",claude-haiku-4-5-20251001,True,YES,team
+2026-12-26,NTAP,Cloud Infrastructure’s AI-Linked Rally Broadens Beyond Mega-Caps as Equal-Weighted Returns Outpace Weighted Average,claude-haiku-4-5-20251001,True,YES,team
+2026-12-24,NTAP,Seagate's Record Margin Could Be A Warning Sign,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-22,NTAP,Why Retail Investors Are Watching Bloom Energy Stock For AI Data Center Power,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-22,NTAP,Earnings Estimates Rising for NetApp (NTAP): Will It Gain?,claude-haiku-4-5-20251001,True,YES,team
+2026-12-22,NTAP,Did NetApp's Business Earn Its Stock's Big Rise?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-22,NTAP,TDC vs. NTAP: Which Stock Should Value Investors Buy Now?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-22,NTAP,Here's How Much You'd Have If You Invested $1000 in NetApp a Decade Ago,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-22,NTAP,Could Dell Stock Fall 40% Again?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-19,NTAP,NetApp (NTAP) Could Be 4% Undervalued As Zacks Rank Upgrade Lifts Sentiment,claude-haiku-4-5-20251001,True,YES,team
+2026-12-17,NTAP,"Sharp, Panasonic to Sell LCD TV Plants in Mexico -DigiTimes",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-17,NTAP,"NetApp, Inc. (NTAP) is Attracting Investor Attention: Here is What You Should Know",claude-haiku-4-5-20251001,True,YES,team
+2026-12-17,NTAP,Starburst Appoints Keith Moran to Lead Next Phase of Growth,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-24,BJ,Clorox's Growth Prospects for 2027: Should You Buy or Hold?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-24,BJ,Procter & Gamble Gains 20% in 3 Months: Is It Still Worth Buying?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-23,BJ,COST Sees 90% Global Renewal Rate as Member Loyalty Holds Firm,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-21,BJ,Costco’s Most Valuable Product Isn’t Something It Sells on Its Shelves,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-21,BJ,"Evercore ISI Group Maintains In-Line on BJ's Wholesale Club Hldgs, Lowers Price Target to $105",claude-haiku-4-5-20251001,True,NO,team
+2026-12-18,BJ,"Rezolve AI Is Buying Time, But Can Its Stock Shake Off the Short Sellers?",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-18,BJ,Top 3 Defensive Stocks Which Could Blast Off This Quarter,claude-haiku-4-5-20251001,True,YES,team
+2026-12-17,BJ,BJ's Stock: Should You Buy The Dip?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-15,BJ,BJ's Wholesale Stocks Fall 4.05% After Wells Fargo Downgrades on 2027 Earnings Outlook,claude-haiku-4-5-20251001,True,NO,team
+2026-12-15,BJ,Costco Is Up 16% in a Year. TD Cowen Sees Another 19%,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-15,BJ,"Goldman downgraded, Block upgraded: Wall Street's top analyst calls",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-15,BJ,This Verizon Analyst Turns Bearish; Here Are Top 5 Downgrades For Tuesday,claude-haiku-4-5-20251001,True,NO,team
+2026-12-25,NJR,"Dividend Champion, Contender, And Challenger Highlights: Week Of December 27",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-22,NJR,New Jersey Resources (NJR) Stock May Be Fully Priced On Cash Flow,claude-haiku-4-5-20251001,True,NO,team
+2026-12-21,NJR,What Does NJR's Fiscal 2027 Outlook Mean for Its Segment Earnings?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-21,NJR,Is NJR Stock Worth Buying at a Discount as Its Borrowing Needs Rise?,claude-haiku-4-5-20251001,True,NO,team
+2026-12-18,NJR,Atmos Energy: Hold On To This Gas Utility With Dividend Aristocrat Status,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-15,NJR,3 Things Investors Should Know About New Jersey Resources' Earnings,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-14,NJR,"Want $9,600 in Annual Passive Income? Invest $100,000 in Each of These 3 Natural Gas Utility Stocks",claude-haiku-4-5-20251001,True,YES,team
+2026-12-18,CTS,AMSC Plummets 39% in Past Six Months: Should You Avoid the Stock?,claude-haiku-4-5-20251001,True,NO,team
+2026-12-25,HTO,H2O America (HTO) Stock Could Be 26% Above Fair Value On Dividends,claude-haiku-4-5-20251001,True,NO,team
+2026-12-22,HTO,Best Dividend Kings For 2027,claude-haiku-4-5-20251001,True,YES,team
+2026-12-15,HTO,Better Dividend Stock: Portland General Electric vs. H2O America,claude-haiku-4-5-20251001,True,NO,team
+2026-12-26,WMG,"Warner Music Group (WMG), Why Is It Getting Fresh Attention Now?",claude-haiku-4-5-20251001,True,YES,team
+2026-12-16,WMG,"Morgan Stanley Maintains Overweight on Warner Music Group, Raises Price Target to $41",claude-haiku-4-5-20251001,True,YES,team
+2026-12-16,WMG,Spotify Is Up 18% in 3 Months. Wolfe Research Says That’s Enough,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-16,WMG,Warner Music Group: Turning AI From A Threat Into A Royalty,claude-haiku-4-5-20251001,True,YES,team
+2026-12-14,WMG,"Jefferies Maintains Buy on Warner Music Group, Raises Price Target to $40",claude-haiku-4-5-20251001,True,YES,team
+2026-12-12,WMG,Morgan Stanley Raises Its Spotify Target to $750. Is It Still Too Low?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-12,WMG,Spotify Cuts 5% of Staff as Its Co-CEOs Face the Industry’s “Biggest Shift Since Piracy.” Margins Should Benefit,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-22,OGS,Natural Gas Is the Bright Spot in This Winter's Home Heating Budget,claude-haiku-4-5-20251001,True,YES,team
+2026-12-21,OGS,What Does NJR's Fiscal 2027 Outlook Mean for Its Segment Earnings?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-21,OGS,Is NJR Stock Worth Buying at a Discount as Its Borrowing Needs Rise?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-17,OGS,5 Low-Leverage Stocks to Bet on as Tech-Led Rally Boosts Wall Street,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-16,OGS,ONE Gas (OGS) Upgraded to Buy: What Does It Mean for the Stock?,claude-haiku-4-5-20251001,True,YES,team
+2026-12-15,OGS,"Morgan Stanley Maintains Equal-Weight on ONE Gas, Lowers Price Target to $84",claude-haiku-4-5-20251001,True,NO,team
+2026-12-14,OGS,"Want $9,600 in Annual Passive Income? Invest $100,000 in Each of These 3 Natural Gas Utility Stocks",claude-haiku-4-5-20251001,True,YES,team
+2026-12-25,DAR,Darling Ingredients (NYSE:DAR) Looks Undervalued: A Deep-Value Stock With Profitability and Recovery Upside,claude-haiku-4-5-20251001,True,YES,team
+2026-12-24,DAR,Should Canceled Joint Venture Require Action From Darling Ingredients Stock Investors?,claude-haiku-4-5-20251001,True,NO,team
+2026-12-20,DAR,Harbor SMID Cap Value ETF Q3 2026 Portfolio Performance,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-17,DAR,Darling abandons collagen business spinout,claude-haiku-4-5-20251001,True,NO,team
+2026-12-16,DAR,"Calumet to See Relatively Flat Demand Through 2050, While Darling Ingredients' Demand is Driven by Policy Targets, BofA Says",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-16,DAR,Darling Ingredients Announces Mutual Decision to Conclude Joint Venture Discussions with Tessenderlo Group,claude-haiku-4-5-20251001,True,NO,team
+2026-12-15,DAR,Darling Ingredients Reveals Mutual Decision To Conclude Joint Venture Discussions With Tessenderlo Group; No Termination Fees,claude-haiku-4-5-20251001,True,NO,team
+2026-12-14,DAR,"Scotiabank Initiates Coverage On Darling Ingredients with Sector Outperform Rating, Announces Price Target of $78",claude-haiku-4-5-20251001,True,YES,team
+2026-12-14,DAR,Can Sustainable Aviation Fuel Open a New Growth Opportunity for Boeing?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-18,CNXN,Bet on Winning DuPont Analysis & Pick 5 Top Stocks,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-24,ELF,"Santa Rally Lands on Wall Street, Bitcoin Jumps 6%: Stock Market Today",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-24,ELF,e.l.f. Beauty (ELF) On Global Expansion Hype Is The Valuation Still Fair,claude-haiku-4-5-20251001,True,YES,team
+2026-12-24,ELF,Should Marketing Reinvestment Require Action From e.l.f. Beauty (ELF) Investors?,claude-haiku-4-5-20251001,True,YES,team
+2026-12-23,ELF,Former ‘Dupe’ Brand e.l.f. Beauty (ELF) Leverages Strategic Reinvestment to Outpace Competitors,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-23,ELF,Investors Heavily Search e.l.f. Beauty (ELF): Here is What You Need to Know,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-23,ELF,"Jefferies flags AI-driven beauty shake-up, names sector winners",claude-haiku-4-5-20251001,True,YES,team
+2026-12-23,ELF,What Next For e.l.f. Beauty Stock After The Drop?,claude-haiku-4-5-20251001,True,NO,team
+2026-12-22,ELF,Estee Lauder's Innovation Push: Can New Launches Sustain Growth?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-22,ELF,Is ELF Stock's Fall A Bargain Or A Warning?,claude-haiku-4-5-20251001,True,NO,team
+2026-12-21,ELF,"Anthropic Erases $147 Billion in Nasdaq 100 Debut, 10-Year Yield Tops 5%: Stock Market Today",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-18,ELF,5 Top Momentum Stocks for 2027,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-17,ELF,e.l.f. Beauty (ELF) Rises Yet Lags Behind Market: Some Facts Worth Knowing,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-21,YELP,Software buyout targets for 2027: 12 US names that fit the take-private profile,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-16,YELP,Top 3 Tech And Telecom Stocks That Could Blast Off This Quarter,claude-haiku-4-5-20251001,True,YES,team
+2026-12-15,YELP,Popular BBQ chain sells 47 restaurants to become a grocery brand,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-20,SPSC,3 Software Stocks With Sticky AI Revenue Beyond The Hype,claude-haiku-4-5-20251001,True,YES,team
+2026-12-15,SPSC,Is SPS Commerce (SPSC) Still A Bargain On Cash Flow?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-25,NXST,Nexstar Media Group (NXST) Stock Looks Below Fair Value As Shares Climbed 68%,claude-haiku-4-5-20251001,True,YES,team
+2026-12-18,NXST,Wall Street's Most Accurate Analysts Weigh In On 3 Tech And Telecom Stocks With Over 3% Dividend Yields,claude-haiku-4-5-20251001,True,YES,team
+2026-12-17,NXST,Sinclair shares are trading higher after the company reported better-than-expected Q4 EPS results.,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-26,SNDK,"Opinion: Micron Is 2026’s Most Beaten-Down Top-Quality High-Growth Name, Investor Says. The $1,600 Math Only Needs Earnings to Hold",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-26,SNDK,"Hyperscaler Profits Are “Flowing Into the Microns and the Sandisks,” per Josh Brown. Their Capex Plans Are the Real Guidance",claude-haiku-4-5-20251001,True,YES,team
+2026-12-26,SNDK,"Big Tech’s Buybacks Have Collapsed This Year. That Cash Is “Flowing Into the Microns,” per Josh Brown",claude-haiku-4-5-20251001,True,YES,team
+2026-12-26,SNDK,A Quiet Close To The Year On Wall Street,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-26,SNDK,"Chips Are “Forecast to Have Somewhere Around 80% Growth” Next Year, Says CIO. Micron Can’t Be the One That Misses",claude-haiku-4-5-20251001,True,YES,team
+2026-12-26,SNDK,Memory Will Lead AI In 2027: 2 Strong Picks To Ride The Wave,claude-haiku-4-5-20251001,True,YES,team
+2026-12-26,SNDK,Nvidia Stock News Is Sending Investors Toward AI Infrastructure Leaders,claude-haiku-4-5-20251001,True,YES,team
+2026-12-25,SNDK,Three of 2025’s Best S&P 500 Stocks Doubled Again in 2026,claude-haiku-4-5-20251001,True,YES,team
+2026-12-25,SNDK,1 No-Brainer AI Memory Stock to Buy Hand Over Fist This Month,claude-haiku-4-5-20251001,True,YES,team
+2026-12-25,SNDK,Investor: Sandisk Is Now His “Top Pick and Largest Position” After Selling Anthropic. Its $88.9 Billion of Contracts Explain Why,claude-haiku-4-5-20251001,True,YES,team
+2026-12-25,SNDK,SanDisk Is Down 9% in a Week Even After a 195% Run This Year as Wall Street Splits on Memory. Can SNDK Stock Hit $100 in 2027?,claude-haiku-4-5-20251001,True,YES,team
+2026-12-25,SNDK,"Opinion: Buy “the Best Memory,” Not the Whole AI Basket, per Stuart Kaiser. So Which Memory Stock Makes the Cut?",claude-haiku-4-5-20251001,True,YES,team
+2026-12-24,LW,Top Wall Street Forecasters Revamp Lamb Weston Expectations Ahead Of Q2 Earnings,claude-haiku-4-5-20251001,True,YES,team
+2026-12-22,LW,"Lamb Weston: Earnings Recovery Is Taking Shape, And Valuation Is Attractive",claude-haiku-4-5-20251001,True,YES,team
+2026-12-22,LW,Wall Street's Most Accurate Analysts Spotlight On 3 Defensive Stocks Delivering High-Dividend Yields,claude-haiku-4-5-20251001,True,YES,team
+2026-12-19,LW,3 Defensive Dividend Stocks Retail Investors Are Adding For Higher Rates,claude-haiku-4-5-20251001,True,YES,team
+2026-12-17,LW,General Mills (GIS) Q2 Earnings Surpass Estimates,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-15,LW,"Bernstein upgrades 3 food stocks, cuts McCormick as sector splits",claude-haiku-4-5-20251001,True,YES,team
+2026-12-15,LW,"Bernstein Upgrades Lamb Weston Holdings to Outperform, Raises Price Target to $66",claude-haiku-4-5-20251001,True,YES,team
+2026-12-14,LW,Goldman Sachs Spots Undervalued Stocks That Could Outperform in 2027,claude-haiku-4-5-20251001,True,YES,team
+2026-12-24,FOX,Citi’s Top US Interactive Media & Entertainment Stock Picks,claude-haiku-4-5-20251001,True,YES,team
+2026-12-23,FOX,Fox Stock: Was It The Industry Or The Company?,claude-haiku-4-5-20251001,True,YES,team
+2026-12-23,FOX,Fox Corporation (FOXA) Detracted on $22B Roku Purchase Despite Strong World Cup Broadcasts,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-23,FOX,The Great Sector Rotation - Has The Switch Been Flipped?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-22,FOX,Why Are Investors Paying A Premium For TKO Stock?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-22,FOX,"‘I Don’t Know What Feathers I Ruffled’: Kelsey Grammer, Asked About Telling Americans to Get a Second Job, Calls Affordability a ‘Big, Fat General Word’",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-22,FOX,Is News Corporation Stock Underperforming the Nasdaq?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-21,FOX,"S&P 500 Top Movers in Today's US Session: VST, GM, CSGP Lead Gainers; HAS, KLAC, AMAT Lead Losers",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-21,FOX,"Fox Corporation to Host an Investor Event on May 18, 2027",claude-haiku-4-5-20251001,True,YES,team
+2026-12-21,FOX,"S&P 500 Top Movers Today: Vistra Leads Gainers, KLA Leads Losers",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-21,FOX,Is Fox Corporation Stock Underperforming the Nasdaq?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-21,FOX,"New Year, New Housing Trends: What Realtor.com® Experts Expect in 2027",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-22,AVA,Rate Approval Might Alter The Investment Case For Avista Stock (AVA),claude-haiku-4-5-20251001,True,YES,team
+2026-12-17,AVA,Avista Corporation Reports Washington Utilities and Transportation Commission Final Order on Multi-Year Electric and Natural Gas General Rate Cases,claude-haiku-4-5-20251001,True,YES,team
+2026-12-16,AVA,Washington commission approves two-year rate plan for Avista,claude-haiku-4-5-20251001,True,YES,team
+2026-12-16,AVA,Avista Secures Approval For 10.3% Electric And 2.1% Natural Gas Rate Increases In First Year,claude-haiku-4-5-20251001,True,YES,team
+2026-12-16,AVA,Avista Receives Final Washington Utilities And Transportation Commission Decision Approving Electric And Natural Gas Rate Increases,claude-haiku-4-5-20251001,True,YES,team
+2026-12-15,AVA,Sector Update: Energy Stocks Fall Tuesday Afternoon,claude-haiku-4-5-20251001,True,NO,team
+2026-12-14,AVA,Avista raises serious concerns about proposed Washington utility legislation,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-25,RS,‘Fair and Non-Discriminatory’: India Defends Satellite Rules as Elon Musk’s SpaceX Awaits Starlink Launch Clearance,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-24,RS,SSR Mining Strengthens US Portfolio With Roxmore Acquisition,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-24,RS,FUL Completes AMS Acquisition to Strengthen Medical Adhesives Business,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-24,RS,"FMC Wraps Up India Business Sale, Suspends Quarterly Dividends",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-24,RS,CF Industries Stock Rallies 42% YTD: What's Driving the Upside?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-24,RS,The Highest Quality Dividend Growth Stocks In December 2026,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-23,RS,Where Did Nucor Stock's Gains Really Come From?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-22,RS,Rio Tinto Nearly Doubles Stake in McEwen Copper With $228M Deal,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-22,RS,Braskem Boosts Specialty Chemicals Portfolio With Enhanced DCPD,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-22,RS,DuPont Strengthens Healthcare Portfolio With Nelipak Acquisition,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-21,RS,Ingevity Completes Portfolio Transformation Through APT Segment Sale,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-18,RS,"Repsol, Reliance, ONGC Target 210,000 Bpd at Venezuela's Carabobo",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-25,QNST,QuinStreet (NASDAQ:QNST) Combines Strong Growth With a High-Quality Technical Setup,claude-haiku-4-5-20251001,True,YES,team
+2026-12-24,QNST,"MAX Stock Rises 45% in Three Months: Should You Buy, Hold or Sell?",claude-haiku-4-5-20251001,True,YES,team
+2026-12-22,QNST,"QuinStreet (NASDAQ:QNST) Shows High Growth With Rising Earnings, Sales, and Free Cash Flow",claude-haiku-4-5-20251001,True,YES,team
+2026-12-16,QNST,QuinStreet (NASDAQ:QNST) Fits Affordable Growth With Strong Momentum and Reasonable Valuation,claude-haiku-4-5-20251001,True,YES,team
+2026-12-15,QNST,Digital Marketing Stock Nears Buy Point As Auto Insurance Demand Fuels Growth,claude-haiku-4-5-20251001,True,YES,team
+2026-12-14,QNST,QuinStreet: A Record Quarter Does Not Make The Cycle Disappear,claude-haiku-4-5-20251001,True,YES,team
+2026-12-26,DIS,Wall Street Loves Disney Again. History Shows What Happens After Blockbuster Rallies.,claude-haiku-4-5-20251001,True,YES,team
+2026-12-26,DIS,Disney (DIS) Stock Sees Modest Fair Value Lift As Analysts Split On Earnings Path,claude-haiku-4-5-20251001,True,YES,team
+2026-12-25,DIS,"Disney Stock: Buy, Sell, or Hold in 2027?",claude-haiku-4-5-20251001,True,YES,team
+2026-12-25,DIS,"Avengers: Doomsday Opened to $977 Million, and Disney Gets Paid Long After the Credits Roll",claude-haiku-4-5-20251001,True,YES,team
+2026-12-24,DIS,Disney Stock Hits Its Highest Since 2022 as 3 Firms Raise Their Targets,claude-haiku-4-5-20251001,True,YES,team
+2026-12-24,DIS,What Can Make Netflix Stock A Buy?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-24,DIS,Disney Just Raised Its Dividend 33% but Comcast Still Offers Retirees a Bigger Yield,claude-haiku-4-5-20251001,True,YES,team
+2026-12-24,DIS,AMC Entertainment Stock Hits 52-Week High — What's Going On?,claude-haiku-4-5-20251001,True,YES,team
+2026-12-24,DIS,Disney Is Up 20% in a Year. Needham Sees Another 19%,claude-haiku-4-5-20251001,True,YES,team
+2026-12-24,DIS,What Is The Biggest Threat To DIS Stock?,claude-haiku-4-5-20251001,True,YES,team
+2026-12-24,DIS,Netflix Has a New Monetization Opportunity That Could Reshape Its Long-Term Valuation,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-24,DIS,11 Of 11 Sectors Rise In Thursday Trading As Communication Services Leads,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-20,SPHR,Does Orlando Sphere Plan Change The Bull Case For Sphere Entertainment (SPHR)?,claude-haiku-4-5-20251001,True,YES,team
+2026-12-18,SPHR,Apple and 4 More Stocks Get Analyst Attention,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-17,SPHR,"Piper Sandler Maintains Overweight on Sphere Entertainment, Raises Price Target to $175",claude-haiku-4-5-20251001,True,YES,team
+2026-12-17,SPHR,"BTIG Maintains Buy on Sphere Entertainment, Raises Price Target to $170",claude-haiku-4-5-20251001,True,YES,team
+2026-12-16,SPHR,Sphere and Universal propose Las Vegas-scale venue for Orlando,claude-haiku-4-5-20251001,True,YES,team
+2026-12-16,SPHR,Sphere Entertainment and Universal Destinations & Experiences Announce Intent to Develop a Sphere Venue at Universal Orlando,claude-haiku-4-5-20251001,True,YES,team
+2026-12-14,SPHR,Sphere Entertainment: A Promising Venue With A Price To Match,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-12,SPHR,Sphere Entertainment (SPHR) Stock Looks Like A Bargain On Cash Flow,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-24,FOXA,Citi’s Top US Interactive Media & Entertainment Stock Picks,claude-haiku-4-5-20251001,True,YES,team
+2026-12-23,FOXA,Fox Stock: Was It The Industry Or The Company?,claude-haiku-4-5-20251001,True,YES,team
+2026-12-23,FOXA,Fox Corporation (FOXA) Detracted on $22B Roku Purchase Despite Strong World Cup Broadcasts,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-23,FOXA,What's Going On With Netflix Stock Wednesday?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-22,FOXA,Why Are Investors Paying A Premium For TKO Stock?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-22,FOXA,"‘I Don’t Know What Feathers I Ruffled’: Kelsey Grammer, Asked About Telling Americans to Get a Second Job, Calls Affordability a ‘Big, Fat General Word’",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-21,FOXA,"S&P 500 Top Movers in Today's US Session: VST, GM, CSGP Lead Gainers; HAS, KLAC, AMAT Lead Losers",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-21,FOXA,"Fox Corporation to Host an Investor Event on May 18, 2027",claude-haiku-4-5-20251001,True,YES,team
+2026-12-21,FOXA,"S&P 500 Top Movers Today: Vistra Leads Gainers, KLA Leads Losers",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-21,FOXA,Is Fox Corporation Stock Underperforming the Nasdaq?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-21,FOXA,"College Sports Bill Heads to Trump's Desk — Could Nike Win While Disney, Fox and Comcast Face Higher TV Costs?",claude-haiku-4-5-20251001,True,NO,team
+2026-12-18,FOXA,"Netflix Scores Massive FIFA Deal, Locks Up Exclusive US Rights to 2030 and 2034 World Cups",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-24,EVRG,EVRG vs. FE: Which Electric Utility Stock Offers Better Return?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-23,EVRG,Evergy Stock: Is EVRG Outperforming the Utility Sector?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-21,EVRG,Is Evergy (EVRG) Overvalued If Its Dividend Growth Stays Modest?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-24,HALO,"Halozyme Therapeutics (HALO): Royalties Up 44%, but a Merck Patent Fight Is Unresolved",claude-haiku-4-5-20251001,True,YES,team
+2026-12-24,HALO,Halozyme Therapeutics: A Decent But Not Great Entry Point,claude-haiku-4-5-20251001,True,YES,team
+2026-12-22,HALO,"If You Invested $1000 in Halozyme Therapeutics a Decade Ago, This is How Much It'd Be Worth Now",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-20,HALO,Top Value Biotechs To Accumulate In 2027,claude-haiku-4-5-20251001,True,YES,team
+2026-12-18,HALO,"ASG: Good For Diversification, But Tech Could Weigh On Performance In 2027",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-15,HALO,Halozyme (HALO) Signed a New License Deal. Here’s What It Covers.,claude-haiku-4-5-20251001,True,YES,team
+2026-12-14,HALO,Viking Therapeutics Looks Pricey Without An AbbVie Buyout,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-24,DXCM,How Long Has The KOMP ETF Taken To Recover?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-22,DXCM,A Rough 2026 for This Dividend King Could Set Up a Big Comeback in 2027,claude-haiku-4-5-20251001,True,NO,team
+2026-12-22,DXCM,"A Carmaker, a Hotel Group and a Household Brands Giant Join the Nasdaq-100",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-21,DXCM,Can DexCom (DXCM) Justify Its Price As Cash Flow Builds?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-21,DXCM,Sana Biotechnology Soars 29% on FDA Clearance for Type 1 Diabetes Trial: CEO Targets “A Functional Cure”,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-21,DXCM,"mHealth and Home Monitoring Report: Remote Patient Monitoring Revenues Forecast to Grow from EUR 50.4 Billion (2025) to EUR 91.6 Billion by 2030, Profiling ResM",claude-haiku-4-5-20251001,True,YES,team
+2026-12-21,DXCM,"Gilead’s $7.8B Cancer Bet, 3 FDA Deadlines And A New S&P 500 Entrant — Biotech Stocks To Watch This Week",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-20,DXCM,Wall Street Week Ahead,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-18,DXCM,What To Expect From The New Stocks Joining The S&P 500 And Nasdaq-100,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-18,DXCM,Morgan Stanley's David Roman: Medtech is beaten down but there's still buying opportunities,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-18,DXCM,"Truist Securities Maintains Buy on DexCom, Lowers Price Target to $96",claude-haiku-4-5-20251001,True,NO,team
+2026-12-17,DXCM,"For Friday: Triple Witching Volume, Anthropic Joins Nasdaq-100",claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-24,ADM,These 3 Agriculture Stocks Turn America’s Food Supply Chain Into Passive Income,claude-haiku-4-5-20251001,True,YES,team
+2026-12-24,ADM,"Tyson Foods, ADM and Bunge: valuation risks and trade-relief upside compared",claude-haiku-4-5-20251001,True,YES,team
+2026-12-24,ADM,Farm Bill Winners and Losers: 10 Stocks Set to Move After Trump’s Signature,claude-haiku-4-5-20251001,True,YES,team
+2026-12-24,ADM,Bunge Stock And Other US Agriculture Names Back In Focus After China Trade Truce,claude-haiku-4-5-20251001,True,YES,team
+2026-12-21,ADM,"JB Pritzker Cheers Farm Bill Passage as Year-Round E15 Gas Moves Closer, but Analysts Warn Widespread Adoption Could Take Years",claude-haiku-4-5-20251001,True,YES,team
+2026-12-20,ADM,Stock of the Day: Will Archer Daniels Remember?,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-20,ADM,Archer-Daniels-Midland or Bright Horizon Energy: Only One Gets My Dividend Dollars for the Next 20 Years,claude-haiku-4-5-20251001,True,NO,team
+2026-12-18,ADM,Archer-Daniels-Midland or General Mills: The One Dividend Stock I’d Hold for the Next 20 Years,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-17,ADM,Archer-Daniels-Midland or Rollins: I Can Only Pick One Dividend Stock for the Next 20 Years. Here’s Mine,claude-haiku-4-5-20251001,True,NO,team
+2026-12-17,ADM,Archer Daniels Midland (ADM) Ascends But Remains Behind Market: Some Facts to Note,claude-haiku-4-5-20251001,True,UNKNOWN,team
+2026-12-17,ADM,5 Agriculture Operations Stocks to Watch Amid Cost Pressures,claude-haiku-4-5-20251001,True,YES,team
+2026-12-16,ADM,This Overlooked Agriculture Stock Just Declared Its 121st Consecutive Quarterly Dividend,claude-haiku-4-5-20251001,True,NO,team

@@ -107,6 +107,29 @@
       "EXEL": 3.0
      },
      "note": "rebuild 2026-12-13"
+    },
+    {
+     "start": "2026-12-28",
+     "weights": {
+      "LPG": 3.0,
+      "APA": 3.0,
+      "ADM": 3.0,
+      "HALO": 3.0,
+      "NBIX": 3.0,
+      "HST": 3.0,
+      "REGN": 3.0,
+      "STBA": 3.0,
+      "PGNY": 3.0,
+      "SAIC": 3.0,
+      "DOC": 3.0,
+      "POWL": 3.0,
+      "EXEL": 3.0,
+      "YOU": 3.0,
+      "WMG": 3.0,
+      "NTAP": 3.0,
+      "SPY": 52.0
+     },
+     "note": "rebuild 2026-12-26"
     }
    ]
   },
@@ -219,6 +242,28 @@
       "HST": 8.81
      },
      "note": "rebuild 2026-12-13"
+    },
+    {
+     "start": "2026-12-28",
+     "weights": {
+      "ADM": 3.0,
+      "APA": 3.0,
+      "LPG": 7.62,
+      "STBA": 3.0,
+      "PGNY": 3.0,
+      "REGN": 3.0,
+      "EVRG": 3.0,
+      "HALO": 3.0,
+      "NBIX": 3.0,
+      "HST": 3.0,
+      "EXEL": 3.38,
+      "SAIC": 3.0,
+      "DOC": 3.0,
+      "AVNT": 3.0,
+      "MATX": 3.0,
+      "SPY": 50.0
+     },
+     "note": "rebuild 2026-12-26"
     }
    ]
   }

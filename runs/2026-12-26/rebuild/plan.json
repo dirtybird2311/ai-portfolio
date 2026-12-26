@@ -1,0 +1,878 @@
+{
+ "date": "2026-12-26",
+ "trade_date": "2026-12-28",
+ "portfolio_value": 10012.8,
+ "account_values": {
+  "individual": 5431.23,
+  "ira": 4581.57
+ },
+ "target": {
+  "LPG": 3.0,
+  "APA": 3.0,
+  "ADM": 3.0,
+  "HALO": 3.0,
+  "NBIX": 3.0,
+  "HST": 3.0,
+  "STBA": 3.0,
+  "REGN": 3.0,
+  "PGNY": 3.0,
+  "SAIC": 3.0,
+  "DOC": 3.0,
+  "POWL": 3.0,
+  "EXEL": 3.0,
+  "YOU": 3.0,
+  "WMG": 3.0,
+  "NTAP": 3.0,
+  "SPY": 52.0
+ },
+ "trades": [],
+ "all_trades": [
+  {
+   "action": "SELL",
+   "account": "individual",
+   "ticker": "DLTR",
+   "amount": "all",
+   "ref_price": 147.30999755859375,
+   "limit": 146.57,
+   "reason": "MUST EXIT: sell signal at two rebuilds in a row (edge +0.3, probability 46%).",
+   "id": "T01",
+   "est_value": 629.374593176814,
+   "wash": "ok",
+   "wash_note": "",
+   "critic": "PASS",
+   "critic_issue": "",
+   "recommendation": "",
+   "status": "held",
+   "key": "aabd7885c222a9ff"
+  },
+  {
+   "action": "SELL",
+   "account": "individual",
+   "ticker": "RS",
+   "amount": "all",
+   "ref_price": 411.0400085449219,
+   "limit": 408.98,
+   "reason": "MUST EXIT in both accounts: sell signal at two rebuilds in a row (edge -1.0, probability 45%).",
+   "id": "T02",
+   "est_value": 718.662091987508,
+   "wash": "ok",
+   "wash_note": "",
+   "critic": "PASS",
+   "critic_issue": "",
+   "recommendation": "",
+   "status": "held",
+   "key": "e9c0cdcefa624b2b"
+  },
+  {
+   "action": "SELL",
+   "account": "ira",
+   "ticker": "RS",
+   "amount": "all",
+   "ref_price": 411.0400085449219,
+   "limit": 408.98,
+   "reason": "MUST EXIT in both accounts: sell signal at two rebuilds in a row (edge -1.0, probability 45%).",
+   "id": "T03",
+   "est_value": 130.04632340203327,
+   "wash": "ok",
+   "wash_note": "",
+   "critic": "PASS",
+   "critic_issue": "",
+   "recommendation": "",
+   "status": "held",
+   "key": "e5277b543f284a27"
+  },
+  {
+   "action": "SELL",
+   "account": "ira",
+   "ticker": "ADM",
+   "amount": 630.82,
+   "ref_price": 61.88999938964844,
+   "limit": 61.58,
+   "reason": "trim to target weight",
+   "sector": "Consumer Staples",
+   "vol": 0.2719749422085906,
+   "thesis": "Starting from the 45.2% base rate, revisions and the improved policy backdrop lift ADM's four-week odds modestly. Unresolved biofuel rules, demand softness, and credit-spread exposure keep the forecast below 50%.",
+   "exit_condition": "ADM cuts its FY2026 adjusted EPS guidance below $5.50.",
+   "primary_driver": "credit spreads",
+   "conviction": 3,
+   "probability": 0.4792,
+   "edge_pts": 2.7,
+   "id": "T04",
+   "wash": "ok",
+   "wash_note": "",
+   "critic": "FLAG",
+   "critic_issue": "ADM's own debate panel judged 'bear' as winner, yet the position is retained and merely trimmed to target weight.",
+   "recommendation": "Reconcile the bear-judged debate with continued ADM ownership or reduce further rather than just trim.",
+   "status": "held",
+   "key": "7e5c58c0519bb3ea"
+  },
+  {
+   "action": "SELL",
+   "account": "ira",
+   "ticker": "DXCM",
+   "amount": "all",
+   "ref_price": 81.62000274658203,
+   "limit": 81.21,
+   "reason": "Edge -1.7 on G6 phase-out margin headwinds; swapped for newcomers at +2.7 to +3 edge, which clear the 4-point margin.",
+   "id": "T05",
+   "est_value": 305.0844814547704,
+   "wash": "ok",
+   "wash_note": "",
+   "critic": "PASS",
+   "critic_issue": "",
+   "recommendation": "",
+   "status": "held",
+   "key": "1af199d3cdd812d0"
+  },
+  {
+   "action": "SELL",
+   "account": "individual",
+   "ticker": "LPG",
+   "amount": 177.92,
+   "ref_price": 50.09000015258789,
+   "limit": 49.84,
+   "reason": "trim to target weight",
+   "sector": "Energy",
+   "vol": 0.4531986876666636,
+   "thesis": "Starting from the 50.1% base rate, estimate revisions and insider purchases modestly improve LPG\u2019s four-week odds. Newbuilding commitments and dependence on elevated charter rates limit the advantage.",
+   "exit_condition": "The next reported quarterly fleet TCE rate falls below $70,000 per available day.",
+   "primary_driver": "VLGC freight rates",
+   "conviction": 4,
+   "probability": 0.5449,
+   "edge_pts": 4.3,
+   "id": "T06",
+   "wash": "ok",
+   "wash_note": "",
+   "critic": "PASS",
+   "critic_issue": "",
+   "recommendation": "",
+   "status": "held",
+   "key": "9ee836137fae2123"
+  },
+  {
+   "action": "SELL",
+   "account": "ira",
+   "ticker": "LPG",
+   "amount": 74.78,
+   "ref_price": 50.09000015258789,
+   "limit": 49.84,
+   "reason": "trim to target weight",
+   "sector": "Energy",
+   "vol": 0.4531986876666636,
+   "thesis": "Starting from the 50.1% base rate, estimate revisions and insider purchases modestly improve LPG\u2019s four-week odds. Newbuilding commitments and dependence on elevated charter rates limit the advantage.",
+   "exit_condition": "The next reported quarterly fleet TCE rate falls below $70,000 per available day.",
+   "primary_driver": "VLGC freight rates",
+   "conviction": 4,
+   "probability": 0.5449,
+   "edge_pts": 4.3,
+   "id": "T07",
+   "wash": "ok",
+   "wash_note": "",
+   "critic": "PASS",
+   "critic_issue": "",
+   "recommendation": "",
+   "status": "held",
+   "key": "8f3c7dfedb2e2c8c"
+  },
+  {
+   "action": "SELL",
+   "account": "individual",
+   "ticker": "DAR",
+   "amount": "all",
+   "ref_price": 48.33000183105469,
+   "limit": 48.09,
+   "reason": "Edge -2 amid biofuel-policy uncertainty; swapped for +2 or better newcomers that clear the 4-point margin.",
+   "id": "T08",
+   "est_value": 720.1921886516624,
+   "wash": "blocked",
+   "wash_note": "Loss sale with a purchase of the same stock within 30 days (any account).",
+   "critic": "PASS",
+   "critic_issue": "",
+   "recommendation": "",
+   "status": "held",
+   "key": "97e80c66ec81302d"
+  },
+  {
+   "action": "SELL",
+   "account": "individual",
+   "ticker": "STBA",
+   "amount": 529.9,
+   "ref_price": 44.189998626708984,
+   "limit": 43.97,
+   "reason": "trim to target weight",
+   "sector": "Financials",
+   "vol": 0.2008458496532927,
+   "thesis": "STBA has strong estimate momentum and positive news flow that modestly exceed base-rate expectations, but credit provision increases and paused buybacks offset some of that strength. Net effect is a slight tilt above the base rate toward outperformance over the next 4 weeks.",
+   "exit_condition": "Quarterly net charge-offs or credit loss provisions rise above the YTD pace disclosed in the Q3 10-Q, signaling accelerating credit deterioration beyond already-flagged levels.",
+   "primary_driver": "Earnings revisions",
+   "conviction": 3,
+   "probability": 0.4966,
+   "edge_pts": 1.3,
+   "id": "T09",
+   "wash": "blocked",
+   "wash_note": "Loss sale with a purchase of the same stock within 30 days (any account).",
+   "critic": "PASS",
+   "critic_issue": "",
+   "recommendation": "",
+   "status": "held",
+   "key": "722285798506426e"
+  },
+  {
+   "action": "SELL",
+   "account": "ira",
+   "ticker": "STBA",
+   "amount": 33.23,
+   "ref_price": 44.189998626708984,
+   "limit": 43.97,
+   "reason": "trim to target weight",
+   "sector": "Financials",
+   "vol": 0.2008458496532927,
+   "thesis": "STBA has strong estimate momentum and positive news flow that modestly exceed base-rate expectations, but credit provision increases and paused buybacks offset some of that strength. Net effect is a slight tilt above the base rate toward outperformance over the next 4 weeks.",
+   "exit_condition": "Quarterly net charge-offs or credit loss provisions rise above the YTD pace disclosed in the Q3 10-Q, signaling accelerating credit deterioration beyond already-flagged levels.",
+   "primary_driver": "Earnings revisions",
+   "conviction": 3,
+   "probability": 0.4966,
+   "edge_pts": 1.3,
+   "id": "T10",
+   "wash": "ok",
+   "wash_note": "",
+   "critic": "PASS",
+   "critic_issue": "",
+   "recommendation": "",
+   "status": "held",
+   "key": "af726a9cd416802a"
+  },
+  {
+   "action": "SELL",
+   "account": "ira",
+   "ticker": "REGN",
+   "amount": 242.32,
+   "ref_price": 1049.510009765625,
+   "limit": 1044.26,
+   "reason": "trim to target weight",
+   "sector": "Health Care",
+   "vol": 0.3617684822381494,
+   "thesis": "REGN shows strong momentum and earnings revisions driven by Dupixent growth and Sanofi cash infusion, but EYLEA erosion, government pricing caps, and customer concentration offset much of this strength. The base rate of 46.6% is only modestly adjusted upward by positive catalysts, balanced against structural risks.",
+   "exit_condition": "EYLEA combined franchise sales decline exceeds 15% YoY in the next quarterly report (vs current -11%)",
+   "primary_driver": "Dupixent growth",
+   "conviction": 3,
+   "probability": 0.4793,
+   "edge_pts": 1.3,
+   "id": "T11",
+   "wash": "ok",
+   "wash_note": "",
+   "critic": "PASS",
+   "critic_issue": "",
+   "recommendation": "",
+   "status": "held",
+   "key": "ecddabe21b7ffce8"
+  },
+  {
+   "action": "SELL",
+   "account": "individual",
+   "ticker": "EVRG",
+   "amount": "all",
+   "ref_price": 84.62000274658203,
+   "limit": 84.2,
+   "reason": "no longer in target portfolio",
+   "sector": "Utilities",
+   "vol": 0.1629084731929536,
+   "thesis": "EVRG has modest near-term support from estimate revisions and a pending rate-case order. Financing pressure largely offsets that support, leaving the forecast close to the base rate.",
+   "exit_condition": "The MPSC issues a final order denying the requested revenue increase in the existing rate case.",
+   "primary_driver": "credit spreads",
+   "conviction": 3,
+   "probability": 0.4849,
+   "edge_pts": 0.3,
+   "id": "T12",
+   "est_value": 914.2580815066574,
+   "wash": "blocked",
+   "wash_note": "Loss sale with a purchase of the same stock within 30 days (any account).",
+   "critic": "PASS",
+   "critic_issue": "",
+   "recommendation": "",
+   "status": "held",
+   "key": "412d3f48018bb0d4"
+  },
+  {
+   "action": "SELL",
+   "account": "individual",
+   "ticker": "HALO",
+   "amount": 215.17,
+   "ref_price": 103.27999877929688,
+   "limit": 102.76,
+   "reason": "trim to target weight",
+   "sector": "Health Care",
+   "vol": 0.4192397098969975,
+   "thesis": "Starting from the 49.8% base rate, filing developments lift the four-week forecast to 51.8%. Leverage and unresolved litigation keep the edge narrow.",
+   "exit_condition": "The European Keytruda Qlex patent injunction is vacated or stayed.",
+   "primary_driver": "credit spreads",
+   "conviction": 3,
+   "probability": 0.5175,
+   "edge_pts": 2.0,
+   "id": "T13",
+   "wash": "ok",
+   "wash_note": "",
+   "critic": "PASS",
+   "critic_issue": "",
+   "recommendation": "",
+   "status": "held",
+   "key": "d56818aac78c330d"
+  },
+  {
+   "action": "SELL",
+   "account": "ira",
+   "ticker": "SNDK",
+   "amount": "all",
+   "ref_price": 87.45999908447266,
+   "limit": 87.02,
+   "reason": "Edge -3 with 112% volatility; replaced by newcomers whose edge exceeds it by more than the 4-point swap margin.",
+   "id": "T14",
+   "est_value": 249.27086034230376,
+   "wash": "ok",
+   "wash_note": "",
+   "critic": "PASS",
+   "critic_issue": "",
+   "recommendation": "",
+   "status": "held",
+   "key": "2abfd271f98fd02a"
+  },
+  {
+   "action": "SELL",
+   "account": "individual",
+   "ticker": "NBIX",
+   "amount": 111.06,
+   "ref_price": 164.4199981689453,
+   "limit": 163.6,
+   "reason": "trim to target weight",
+   "sector": "Health Care",
+   "vol": 0.3972477660083215,
+   "thesis": "NBIX shows strong revenue growth and quality metrics with positive analyst revisions, but customer concentration and acquisition-related margin drag offset these positives, leaving odds close to the base rate.",
+   "exit_condition": "A disclosed loss of one of the four customers representing >90% of gross product sales, or guidance cut citing Soleno integration costs exceeding current amortization estimates.",
+   "primary_driver": "Earnings/M&A integration",
+   "conviction": 3,
+   "probability": 0.4909,
+   "edge_pts": 2.0,
+   "id": "T15",
+   "wash": "ok",
+   "wash_note": "",
+   "critic": "PASS",
+   "critic_issue": "",
+   "recommendation": "",
+   "status": "held",
+   "key": "78b39e8242857e54"
+  },
+  {
+   "action": "SELL",
+   "account": "ira",
+   "ticker": "NBIX",
+   "amount": 142.45,
+   "ref_price": 164.4199981689453,
+   "limit": 163.6,
+   "reason": "trim to target weight",
+   "sector": "Health Care",
+   "vol": 0.3972477660083215,
+   "thesis": "NBIX shows strong revenue growth and quality metrics with positive analyst revisions, but customer concentration and acquisition-related margin drag offset these positives, leaving odds close to the base rate.",
+   "exit_condition": "A disclosed loss of one of the four customers representing >90% of gross product sales, or guidance cut citing Soleno integration costs exceeding current amortization estimates.",
+   "primary_driver": "Earnings/M&A integration",
+   "conviction": 3,
+   "probability": 0.4909,
+   "edge_pts": 2.0,
+   "id": "T16",
+   "wash": "ok",
+   "wash_note": "",
+   "critic": "PASS",
+   "critic_issue": "",
+   "recommendation": "",
+   "status": "held",
+   "key": "46fd1fad2c2974d2"
+  },
+  {
+   "action": "SELL",
+   "account": "ira",
+   "ticker": "HST",
+   "amount": 688.98,
+   "ref_price": 23.989999771118164,
+   "limit": 23.87,
+   "reason": "trim to target weight",
+   "sector": "Real Estate",
+   "vol": 0.2444256118511911,
+   "thesis": "Starting from the 48.9% base rate, stronger hotel operating results and recent capital deployment provide a modest edge. Estimate drift and operating costs keep the four-week forecast close to even.",
+   "exit_condition": "HST cuts its full-year comparable-hotel RevPAR growth guidance below 6.75%.",
+   "primary_driver": "hotel demand",
+   "conviction": 3,
+   "probability": 0.5095,
+   "edge_pts": 2.0,
+   "id": "T17",
+   "wash": "ok",
+   "wash_note": "",
+   "critic": "PASS",
+   "critic_issue": "",
+   "recommendation": "",
+   "status": "held",
+   "key": "7ab6d900ee6af511"
+  },
+  {
+   "action": "BUY",
+   "account": "individual",
+   "ticker": "DOC",
+   "amount": 300.38,
+   "ref_price": 20.989999771118164,
+   "limit": 21.09,
+   "reason": "new position",
+   "sector": "Real Estate",
+   "vol": 0.2769484347851164,
+   "thesis": "DOC shows constructive fundamentals (raised NOI guidance, strong Senior Housing growth, upward EPS revisions) and cheap relative valuation, but macro stagflation/refinancing risk and a weak lab segment offset these gains. Net adjustments roughly cancel out, keeping the probability close to the base rate.",
+   "exit_condition": "Lab segment same-store NOI growth falls below -2% in the next quarterly release, confirming segment deterioration beyond current -0.7%.",
+   "primary_driver": "Interest rates/refinancing risk",
+   "conviction": 4,
+   "probability": 0.53,
+   "edge_pts": 3.0,
+   "id": "T18",
+   "wash": "ok",
+   "wash_note": "",
+   "critic": "FLAG",
+   "critic_issue": "New REIT buy as 10yr yield (5.02) just crossed the macro view's named 5.0% tripwire explicitly flagged as hurting Real Estate.",
+   "recommendation": "Size DOC conservatively or delay until yield direction clarifies post-FOMC/PCE data.",
+   "status": "held",
+   "key": "9f8e083cf25cdfe9"
+  },
+  {
+   "action": "BUY",
+   "account": "individual",
+   "ticker": "SAIC",
+   "amount": 300.38,
+   "ref_price": 147.86000061035156,
+   "limit": 148.6,
+   "reason": "new position",
+   "sector": "Industrials",
+   "vol": 0.4012980632471171,
+   "thesis": "Starting from the 47.8% base rate, revisions, raised guidance and modest peer-relative value give SAIC a slight edge. Weak trailing bookings and the legal reserve keep the four-week forecast close to even.",
+   "exit_condition": "Exit if the next reported trailing-twelve-month book-to-bill ratio falls below 0.8.",
+   "primary_driver": "federal bookings",
+   "conviction": 4,
+   "probability": 0.5078,
+   "edge_pts": 3.0,
+   "id": "T19",
+   "wash": "ok",
+   "wash_note": "",
+   "critic": "PASS",
+   "critic_issue": "",
+   "recommendation": "",
+   "status": "held",
+   "key": "07f20294a39bdc64"
+  },
+  {
+   "action": "BUY",
+   "account": "individual",
+   "ticker": "SPY",
+   "amount": 3418.29,
+   "ref_price": 740.22998046875,
+   "limit": 743.93,
+   "reason": "new position",
+   "id": "T20",
+   "wash": "ok",
+   "wash_note": "",
+   "critic": "PASS",
+   "critic_issue": "",
+   "recommendation": "",
+   "status": "held",
+   "key": "432ba56763df0114"
+  },
+  {
+   "action": "BUY",
+   "account": "ira",
+   "ticker": "SPY",
+   "amount": 1788.37,
+   "ref_price": 740.22998046875,
+   "limit": 743.93,
+   "reason": "new position",
+   "id": "T21",
+   "wash": "ok",
+   "wash_note": "",
+   "critic": "PASS",
+   "critic_issue": "",
+   "recommendation": "",
+   "status": "held",
+   "key": "9d478bdf6ef56c45"
+  },
+  {
+   "action": "BUY",
+   "account": "ira",
+   "ticker": "WMG",
+   "amount": 300.38,
+   "ref_price": 34.459999084472656,
+   "limit": 34.63,
+   "reason": "new position",
+   "sector": "Communication Services",
+   "vol": 0.3034800453769428,
+   "thesis": "WMG shows strong momentum, cheap valuation on op-earnings yield, and rising EPS estimates with analyst upgrades, but governance concentration and a disclosed material weakness temper conviction. Net effect is a modest tilt above the base rate.",
+   "exit_condition": "Exit if WMG discloses a new material weakness remediation failure or if Spotify/YouTube renegotiates terms resulting in disclosed revenue guidance cut below current EPS estimate of $2.11 for FY.",
+   "primary_driver": "Earnings revisions",
+   "conviction": 3,
+   "probability": 0.5064,
+   "edge_pts": 2.0,
+   "id": "T22",
+   "wash": "ok",
+   "wash_note": "",
+   "critic": "FLAG",
+   "critic_issue": "WMG was sold within the last 60 days and is now rebought as a 'new position' with no new evidence cited for the reversal.",
+   "recommendation": "Document what changed since the recent WMG sale before re-establishing the position.",
+   "status": "held",
+   "key": "a90f9f62719f8a98"
+  },
+  {
+   "action": "BUY",
+   "account": "ira",
+   "ticker": "EXEL",
+   "amount": 300.38,
+   "ref_price": 67.56999969482422,
+   "limit": 67.91,
+   "reason": "new position",
+   "sector": "Health Care",
+   "vol": 0.3058432493386641,
+   "thesis": "EXEL has a slight edge over its 48.8% base rate because of recent estimate revisions and a pending FDA review. The uncertain review timing, franchise concentration, and high P/S versus its own history keep the four-week forecast close to a coin flip.",
+   "exit_condition": "The FDA rejects zanzalintinib's application for the colorectal cancer indication currently under review.",
+   "primary_driver": "FDA review",
+   "conviction": 3,
+   "probability": 0.5148,
+   "edge_pts": 2.7,
+   "id": "T23",
+   "wash": "ok",
+   "wash_note": "",
+   "critic": "FLAG",
+   "critic_issue": "EXEL is a near coin-flip (51.5%) position built ahead of a binary FDA decision, adding further Health Care concentration (5th HC holding).",
+   "recommendation": "Size EXEL small given binary catalyst risk and existing sector concentration.",
+   "status": "held",
+   "key": "06caa37c70055b9a"
+  },
+  {
+   "action": "BUY",
+   "account": "ira",
+   "ticker": "NTAP",
+   "amount": 300.38,
+   "ref_price": 206.17999267578125,
+   "limit": 207.21,
+   "reason": "new position",
+   "sector": "Technology",
+   "vol": 0.5793839606543832,
+   "thesis": "NTAP enjoys exceptionally strong near-term earnings estimate revisions and AI narrative tailwinds, but these are offset by its high historical valuation and underlying balance sheet flags (notably a massive inventory spike). The competing forces make a material beat over the next 4 weeks a coin toss.",
+   "exit_condition": "Next fiscal year EPS estimate revised down below $12.50",
+   "primary_driver": "EPS revisions",
+   "conviction": 3,
+   "probability": 0.5005,
+   "edge_pts": 2.0,
+   "id": "T24",
+   "wash": "ok",
+   "wash_note": "",
+   "critic": "FLAG",
+   "critic_issue": "New Technology buy at a 50% coin-flip probability coincides with the macro view's specific warning that rising yields hurt Tech, and yields just breached 5.0%.",
+   "recommendation": "Reconsider timing of NTAP entry or confirm the rate/PCE trigger has not materialized before adding.",
+   "status": "held",
+   "key": "a8ab38e0a761d5d9"
+  },
+  {
+   "action": "BUY",
+   "account": "ira",
+   "ticker": "YOU",
+   "amount": 300.38,
+   "ref_price": 54.54999923706055,
+   "limit": 54.82,
+   "reason": "new position",
+   "sector": "Technology",
+   "vol": 0.6393499826530066,
+   "thesis": "Clear Secure's operating strength and upward next-year EPS estimates narrowly outweigh its concentrated revenue and recent cash-flow weakness. With no identified upcoming catalyst, the forecast stays close to the 48.2% base rate.",
+   "exit_condition": "Exit the bull case if the company reports year-over-year active CLEAR+ member growth below 10%; the latest reported growth was 15%.",
+   "primary_driver": "CLEAR+ membership",
+   "conviction": 3,
+   "probability": 0.5056,
+   "edge_pts": 2.3,
+   "id": "T25",
+   "wash": "ok",
+   "wash_note": "",
+   "critic": "FLAG",
+   "critic_issue": "Thesis explicitly states 'no identified upcoming catalyst' yet a new Technology position is opened amid rate-breach risk to the sector.",
+   "recommendation": "Wait for a catalyst or clearer macro read before initiating YOU.",
+   "status": "held",
+   "key": "ade6daf2788fd354"
+  },
+  {
+   "action": "BUY",
+   "account": "ira",
+   "ticker": "POWL",
+   "amount": 82.27,
+   "ref_price": 166.4199981689453,
+   "limit": 167.25,
+   "reason": "new position",
+   "sector": "Industrials",
+   "vol": 0.7544393424519977,
+   "thesis": "POWL's accelerating EPS estimates, record backlog, and strong news flow support near-term outperformance, but accounting control weaknesses and elevated short interest in a stagflation regime temper conviction. Net effect is a modest edge above the base rate.",
+   "exit_condition": "Next quarterly earnings release shows guidance lowered or gross margin falls below 28% (vs 31.28% TTM), signaling the sustainability thesis (D43) is breaking down.",
+   "primary_driver": "Backlog/earnings momentum",
+   "conviction": 3,
+   "probability": 0.5086,
+   "edge_pts": 2.7,
+   "id": "T26",
+   "wash": "ok",
+   "wash_note": "",
+   "critic": "PASS",
+   "critic_issue": "",
+   "recommendation": "",
+   "status": "held",
+   "key": "d42db52f3aca51c6"
+  }
+ ],
+ "blocked": [
+  "Turnover 65% exceeds 50% of the portfolio in one rebuild"
+ ],
+ "reconciled": null,
+ "paper": true,
+ "versions": {
+  "code_version": "e8086db2c008",
+  "config_hash": "6816d7eb9fc6",
+  "prompt_hash": "b677ee16ef08"
+ },
+ "factor_tilts": {
+  "momentum": 74,
+  "value": 70,
+  "quality": 65,
+  "volatility": 51
+ },
+ "checklist": {
+  "number": null,
+  "url": "paper mode: approved trades are placed automatically in Alpaca paper next trading morning"
+ },
+ "pick": {
+  "portfolio": [
+   {
+    "ticker": "LPG",
+    "theme": "shipping",
+    "why": "Highest-edge holding (+4.3) on estimate revisions and strong VLGC charter rates; kept."
+   },
+   {
+    "ticker": "APA",
+    "theme": "oil_price",
+    "why": "Kept at +3 edge; WTI has risen to $86.6 since the view, far from the $55 exit trigger, which helps its oil sensitivity."
+   },
+   {
+    "ticker": "ADM",
+    "theme": "agriculture",
+    "why": "Kept at +2.7 edge on revisions and crush margins; the probability is under 50%, but no newcomer clears its swap margin."
+   },
+   {
+    "ticker": "HALO",
+    "theme": "other",
+    "why": "Kept at +2 edge as the European patent injunction holds and guidance stays intact."
+   },
+   {
+    "ticker": "NBIX",
+    "theme": "other",
+    "why": "Kept at +2 edge on revisions and revenue growth; recently bought, and no newcomer clears its 4.3-point margin."
+   },
+   {
+    "ticker": "HST",
+    "theme": "consumer_spending",
+    "why": "Kept at +2 edge on raised RevPAR guidance and accelerating hotel demand."
+   },
+   {
+    "ticker": "STBA",
+    "theme": "interest_rates",
+    "why": "Kept at +1.3 edge on estimate momentum; exposed to its Jan 20 earnings report, where rising credit provisions are the risk."
+   },
+   {
+    "ticker": "REGN",
+    "theme": "healthcare_policy",
+    "why": "Kept at +1.3 edge as Dupixent growth offsets EYLEA erosion; Medicaid pricing caps are the key risk."
+   },
+   {
+    "ticker": "PGNY",
+    "theme": "other",
+    "why": "Small positive edge (+0.3) with its thesis intact, and no newcomer clears the 4-point swap margin."
+   },
+   {
+    "ticker": "EVRG",
+    "theme": "interest_rates",
+    "why": "Kept at +0.3 edge pending the rate-case order; low-volatility ballast, though rate- and credit-sensitive with the 10-year at 5.02%."
+   },
+   {
+    "ticker": "SAIC",
+    "theme": "defense_spending",
+    "why": "New buy at +3 edge on raised guidance and revisions; a federal services name, largely insulated from the Section 301 supply-chain risk."
+   },
+   {
+    "ticker": "DOC",
+    "theme": "interest_rates",
+    "why": "New buy at +3 edge and 53% probability on raised NOI guidance and senior-housing growth; with the 10-year above 5%, refinancing risk is the key watch."
+   },
+   {
+    "ticker": "POWL",
+    "theme": "ai_datacenter_buildout",
+    "why": "New buy at +2.7 edge on record backlog and accelerating estimates; as an Industrials name it is somewhat exposed to the Jan 15 Section 301 follow-through, and the material weakness keeps it a modest bet."
+   },
+   {
+    "ticker": "EXEL",
+    "theme": "healthcare_policy",
+    "why": "New buy at +2.7 edge on revisions ahead of the zanzalintinib FDA review, an exposure that cuts either way."
+   },
+   {
+    "ticker": "YOU",
+    "theme": "consumer_spending",
+    "why": "New buy at +2.3 edge on operating strength and rising next-year EPS estimates, diversifying the Technology exposure."
+   },
+   {
+    "ticker": "WMG",
+    "theme": "other",
+    "why": "New buy at +2 edge on rising estimates, analyst upgrades and cheap operating-earnings yield, with an idiosyncratic driver."
+   },
+   {
+    "ticker": "NTAP",
+    "theme": "ai_datacenter_buildout",
+    "why": "New buy at +2 edge on exceptionally strong revisions; the inventory build is the risk, so it stays a small edge play."
+   }
+  ],
+  "exits": [
+   {
+    "ticker": "DLTR",
+    "reason": "MUST EXIT: sell signal at two rebuilds in a row (edge +0.3, probability 46%).",
+    "thesis_broken": false
+   },
+   {
+    "ticker": "RS",
+    "reason": "MUST EXIT in both accounts: sell signal at two rebuilds in a row (edge -1.0, probability 45%).",
+    "thesis_broken": false
+   },
+   {
+    "ticker": "SNDK",
+    "reason": "Edge -3 with 112% volatility; replaced by newcomers whose edge exceeds it by more than the 4-point swap margin.",
+    "thesis_broken": false
+   },
+   {
+    "ticker": "DAR",
+    "reason": "Edge -2 amid biofuel-policy uncertainty; swapped for +2 or better newcomers that clear the 4-point margin.",
+    "thesis_broken": false
+   },
+   {
+    "ticker": "DXCM",
+    "reason": "Edge -1.7 on G6 phase-out margin headwinds; swapped for newcomers at +2.7 to +3 edge, which clear the 4-point margin.",
+    "thesis_broken": false
+   }
+  ],
+  "summary": "DLTR and RS are forced exits, and the three negative-edge holdings (SNDK, DAR, DXCM) are swapped for higher-edge newcomers, about 13.5% of the portfolio sold by choice. The 17-name book keeps ten positive-edge holdings and adds SAIC, DOC, POWL, EXEL, YOU, WMG and NTAP. CME is skipped to stay within three names on credit spreads, and MATX is skipped to avoid stacking Industrials ahead of the Section 301 follow-through; at drawdown level 1, code moves half of stock weight to SPY.",
+  "rule_log": []
+ },
+ "critic": {
+  "overall": "FLAG",
+  "summary": "No outright broken-thesis buys, but several internal inconsistencies and macro-timing concerns warrant review: ADM is held despite the committee's own debate naming bear as winner, DOC/NTAP/YOU add rate-sensitive exposure just as the 10yr yield breaches the macro view's named 5.0% tripwire, WMG is rebought within 60 days of being sold without new evidence, and several Health Care names report earnings within the same 10-day window.",
+  "trades": {
+   "T01": {
+    "status": "PASS"
+   },
+   "T02": {
+    "status": "PASS"
+   },
+   "T03": {
+    "status": "PASS"
+   },
+   "T04": {
+    "status": "FLAG",
+    "issue": "ADM's own debate panel judged 'bear' as winner, yet the position is retained and merely trimmed to target weight.",
+    "recommendation": "Reconcile the bear-judged debate with continued ADM ownership or reduce further rather than just trim."
+   },
+   "T05": {
+    "status": "PASS"
+   },
+   "T06": {
+    "status": "PASS"
+   },
+   "T07": {
+    "status": "PASS"
+   },
+   "T08": {
+    "status": "PASS"
+   },
+   "T09": {
+    "status": "PASS"
+   },
+   "T10": {
+    "status": "PASS"
+   },
+   "T11": {
+    "status": "PASS"
+   },
+   "T12": {
+    "status": "PASS"
+   },
+   "T13": {
+    "status": "PASS"
+   },
+   "T14": {
+    "status": "PASS"
+   },
+   "T15": {
+    "status": "PASS"
+   },
+   "T16": {
+    "status": "PASS"
+   },
+   "T17": {
+    "status": "PASS"
+   },
+   "T18": {
+    "status": "FLAG",
+    "issue": "New REIT buy as 10yr yield (5.02) just crossed the macro view's named 5.0% tripwire explicitly flagged as hurting Real Estate.",
+    "recommendation": "Size DOC conservatively or delay until yield direction clarifies post-FOMC/PCE data."
+   },
+   "T19": {
+    "status": "PASS"
+   },
+   "T20": {
+    "status": "PASS"
+   },
+   "T21": {
+    "status": "PASS"
+   },
+   "T22": {
+    "status": "FLAG",
+    "issue": "WMG was sold within the last 60 days and is now rebought as a 'new position' with no new evidence cited for the reversal.",
+    "recommendation": "Document what changed since the recent WMG sale before re-establishing the position."
+   },
+   "T23": {
+    "status": "FLAG",
+    "issue": "EXEL is a near coin-flip (51.5%) position built ahead of a binary FDA decision, adding further Health Care concentration (5th HC holding).",
+    "recommendation": "Size EXEL small given binary catalyst risk and existing sector concentration."
+   },
+   "T24": {
+    "status": "FLAG",
+    "issue": "New Technology buy at a 50% coin-flip probability coincides with the macro view's specific warning that rising yields hurt Tech, and yields just breached 5.0%.",
+    "recommendation": "Reconsider timing of NTAP entry or confirm the rate/PCE trigger has not materialized before adding."
+   },
+   "T25": {
+    "status": "FLAG",
+    "issue": "Thesis explicitly states 'no identified upcoming catalyst' yet a new Technology position is opened amid rate-breach risk to the sector.",
+    "recommendation": "Wait for a catalyst or clearer macro read before initiating YOU."
+   },
+   "T26": {
+    "status": "PASS"
+   }
+  },
+  "portfolio_issues": [
+   "10-year yield (5.02) has crossed the macro view's named 5.0% stagflation tripwire alongside rising core PCE (3.41), yet new buys add to the named-vulnerable Real Estate (DOC) and Technology (NTAP, YOU) sectors.",
+   "Earnings cluster: STBA (1/20), HALO (1/26), REGN (1/29) report within about ten days of each other, concentrating event risk across Financials/Health Care simultaneously.",
+   "Flip-flop pattern: WMG and SPY were sold within the last 60 days and rebought as 'new positions'; DLTR/RS exits cite 'two rebuilds in a row,' suggesting a broader churn cycle without fresh evidence.",
+   "ADM is retained/trimmed despite its own debate panel judging 'bear' as the winner, an unresolved internal inconsistency.",
+   "APA and LPG are both directly exposed to oil price/freight-rate moves highlighted as a live binary risk (backwardation squeeze) in the macro view, concentrating a correlated bet across two 'Energy' names.",
+   "Several new adds (DOC, EXEL, NTAP, YOU) sit at near coin-flip probabilities (50-53%) with thin or no catalysts, incrementally raising risk-on equity exposure despite a flat +0 tilt stance across all sectors in a stagflation regime."
+  ]
+ },
+ "notes": [
+  "momentum level 0.75 (cap 0.80; was 0.75 before the cap)",
+  "hidden bet APA+LPG move together: 12.5% combined (cap 20%)",
+  "hidden bet DOC+EVRG+STBA move together: 20.0% combined (cap 20%)",
+  "hidden bet EXEL+REGN move together: 9.0% combined (cap 20%)",
+  "theme consumer_spending move together: 14.4% combined (cap 25%)",
+  "theme interest_rates move together: 20.0% combined (cap 25%)",
+  "theme healthcare_policy move together: 9.0% combined (cap 25%)",
+  "theme ai_datacenter_buildout move together: 8.9% combined (cap 25%)",
+  "drawdown level 1: 50% of stock weight moved to SPY (from the weakest names first)",
+  "52.0% parked in SPY"
+ ]
+}

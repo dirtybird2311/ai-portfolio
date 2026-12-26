@@ -127,6 +127,10 @@
   {
    "date": "2026-09-02",
    "guidance": "lowered"
+  },
+  {
+   "date": "2026-12-01",
+   "guidance": "raised"
   }
  ],
  "SHOO": [
@@ -343,6 +347,10 @@
   {
    "date": "2026-08-06",
    "guidance": "raised"
+  },
+  {
+   "date": "2026-11-02",
+   "guidance": "maintained"
   }
  ],
  "PTGX": [
@@ -498,6 +506,10 @@
  "SAIC": [
   {
    "date": "2026-08-31",
+   "guidance": "raised"
+  },
+  {
+   "date": "2026-12-03",
    "guidance": "raised"
   }
  ],
@@ -722,6 +734,72 @@
  "EPR": [
   {
    "date": "2026-10-28",
+   "guidance": "raised"
+  }
+ ],
+ "VNT": [
+  {
+   "date": "2026-11-05",
+   "guidance": "raised"
+  }
+ ],
+ "VLY": [
+  {
+   "date": "2026-10-22",
+   "guidance": "raised"
+  }
+ ],
+ "BRX": [
+  {
+   "date": "2026-10-26",
+   "guidance": "raised"
+  }
+ ],
+ "KSS": [
+  {
+   "date": "2026-11-24",
+   "guidance": "raised"
+  }
+ ],
+ "MAS": [
+  {
+   "date": "2026-10-28",
+   "guidance": "raised"
+  }
+ ],
+ "R": [
+  {
+   "date": "2026-10-22",
+   "guidance": "maintained"
+  }
+ ],
+ "QNST": [
+  {
+   "date": "2026-11-04",
+   "guidance": "raised"
+  }
+ ],
+ "COLM": [
+  {
+   "date": "2026-10-29",
+   "guidance": "raised"
+  }
+ ],
+ "NXST": [
+  {
+   "date": "2026-11-05",
+   "guidance": "raised"
+  }
+ ],
+ "DOC": [
+  {
+   "date": "2026-11-02",
+   "guidance": "raised"
+  }
+ ],
+ "SPSC": [
+  {
+   "date": "2026-10-29",
    "guidance": "raised"
   }
  ]
