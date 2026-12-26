@@ -1,0 +1,68 @@
+{
+ "date": "2026-12-25",
+ "price_flags": {},
+ "triggers": [],
+ "news_screen": {
+  "ADM": {
+   "status": "watch",
+   "why": "Headlines discuss tariff relief, farm bill provisions, and trade dynamics affecting ADM, but contain no specific guidance revisions or EPS cuts. The exit condition requires FY2026 adjusted EPS guidance floor below $5.50; current headlines do not trigger this. Monitor for guidance updates."
+  },
+  "APA": {
+   "status": "watch",
+   "why": "Headlines mention APA's energy sector performance and valuation but do not report WTI oil prices. The exit condition requires WTI below $55/bbl over 4 weeks. No price data in headlines to confirm breach, but energy sector coverage warrants continued monitoring."
+  },
+  "DAR": {
+   "status": "ok",
+   "why": "Headline about canceled Rousselot-PB Leiner JV between Darling and Tessenderlo is distinct from the DGD joint venture referenced in the exit condition. The exit requires a DGD quarterly net loss vs. prior $165.6M equity income; this headline does not meet that threshold."
+  },
+  "DLTR": {
+   "status": "ok",
+   "why": "Headlines confirm strong Q3 performance with stock up 30% in 3 months, improving sales, and positive holiday demand signals. No indication of Q3 EPS guidance cut below $0.80; thesis of tariff-headwind offset by buybacks and revisions remains intact."
+  },
+  "DXCM": {
+   "status": "ok",
+   "why": "KOMP ETF article is sector-level commentary without material news on DXCM operating margins or October 2026 refinancing risk. No disclosure of margin guidance below 20% or credit facility distress. Thesis remains unbroken."
+  },
+  "EVRG": {
+   "status": "watch",
+   "why": "Headline compares Evergy to FirstEnergy on earnings growth and debt but does not disclose the pending MPSC rate case ruling outcome. Exit condition requires the rate order to authorize revenue increase substantially below request. Continue monitoring for the actual rate decision."
+  },
+  "HALO": {
+   "status": "ok",
+   "why": "Headlines confirm royalties up 44% and note a Merck patent fight is unresolved. No FY2026 revenue guidance cut below $1.860B. The patent ruling is a past event; thesis of filing/partner developments and raised guidance remains supportive."
+  },
+  "HST": {
+   "status": "ok",
+   "why": "Hotel demand headline supports strong RevPAR backdrop that aligns with thesis. No indication that management has cut full-year comparable hotel RevPAR growth guidance below 6.0%. Recent guidance raise is intact."
+  },
+  "LPG": {
+   "status": "ok",
+   "why": "Headlines confirm upward estimate revisions and VLGC freight rate strength, supporting the thesis. The upcoming fiscal Q2 2027 earnings release has not yet occurred, so the exit condition (revenue below $120M) cannot be assessed. Continue to watch for release."
+  },
+  "NBIX": {
+   "status": "watch",
+   "why": "Q3 revenue rose 41% to $1.12B; headline does not provide VYKAT XR commercial update or December 15 R&D Day results yet. Exit condition requires a quarter-over-quarter sales decline or guidance cut below $10.59 EPS at the R&D Day. Wait for Dec 15 event disclosure."
+  },
+  "PGNY": {
+   "status": "ok",
+   "why": "Headlines confirm strong cash generation, new client contracts, and 2027 revenue guidance of $1.53B (11.4% YoY growth). No indication that analyst consensus EPS estimate for the current fiscal year has fallen below $2.10. Thesis of repurchases and growth remains intact."
+  },
+  "REGN": {
+   "status": "ok",
+   "why": "Headlines mention REGN as a top analyst pick with strong pipeline potential, supporting the thesis of near-term catalysts. No disclosure of EYLEA franchise quarterly revenue below $1,700M or major pipeline trial failure. Positive catalyst narrative remains in place."
+  },
+  "RS": {
+   "status": "watch",
+   "why": "Multiple industrial/materials headlines suggest sector momentum but do not report Metals Service Centers revenue results. The October 21 Q3 earnings release is the key test for year-over-year revenue decline in that segment. Awaiting release."
+  },
+  "SNDK": {
+   "status": "watch",
+   "why": "Headlines discuss SanDisk memory cycle concerns, valuation splits, and near-term stock weakness amid competitor commentary. No specific Q2 fiscal 2027 revenue guidance cut below $12.2B disclosed yet. Upcoming earnings report is critical; monitor for guidance revisions."
+  },
+  "STBA": {
+   "status": "ok",
+   "why": "Headline confirms analyst earnings estimate upgrades for S&T Bancorp and positive dividend yield, supporting the thesis of improving estimates and margin expansion. No disclosure of sequential NIM decline of at least 10 basis points. Exit condition not triggered."
+  }
+ },
+ "reviews": {}
+}
