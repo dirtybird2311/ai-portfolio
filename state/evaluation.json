@@ -561,101 +561,101 @@
  "macro": {
   "4w": {
    "macro_ic": {
-    "dates": 7,
-    "mean_ic": 0.046,
-    "t": 0.42,
-    "hit_%": 71,
-    "effective_n": 7.0
+    "dates": 8,
+    "mean_ic": 0.012,
+    "t": 0.12,
+    "hit_%": 62,
+    "effective_n": 8.0
    },
    "momentum_rule_ic": {
-    "dates": 7,
-    "mean_ic": -0.323,
-    "t": -3.22,
+    "dates": 8,
+    "mean_ic": -0.33,
+    "t": -3.77,
     "hit_%": 0,
-    "effective_n": 7.0
+    "effective_n": 8.0
    },
    "base_ic": {
-    "dates": 7,
-    "mean_ic": -0.158,
-    "t": -2.98,
-    "hit_%": 29,
-    "effective_n": 7.0
+    "dates": 8,
+    "mean_ic": -0.139,
+    "t": -2.79,
+    "hit_%": 25,
+    "effective_n": 8.0
    },
    "brier": {
-    "p": 0.26378,
-    "base_p": 0.26891,
-    "momentum_p": 0.27073
+    "p": 0.26712,
+    "base_p": 0.26717,
+    "momentum_p": 0.27086
    },
    "macro_vs_base": {
-    "n": 110,
-    "dates": 7,
-    "improvement": 0.01145,
-    "t": 2.16,
-    "upper95": 0.02183,
-    "lower95": 0.00108
+    "n": 121,
+    "dates": 8,
+    "improvement": 0.00367,
+    "t": 0.41,
+    "upper95": 0.02138,
+    "lower95": -0.01404
    },
    "macro_vs_momentum": {
-    "n": 110,
-    "dates": 7,
-    "improvement": 0.01641,
-    "t": 1.97,
-    "upper95": 0.03271,
-    "lower95": 0.00011
+    "n": 121,
+    "dates": 8,
+    "improvement": 0.01081,
+    "t": 1.19,
+    "upper95": 0.02869,
+    "lower95": -0.00706
    }
   },
   "8w": {
    "macro_ic": {
-    "dates": 5,
-    "mean_ic": -0.062,
-    "t": -0.37,
-    "hit_%": 20,
-    "effective_n": 2.5
+    "dates": 6,
+    "mean_ic": -0.063,
+    "t": -0.45,
+    "hit_%": 17,
+    "effective_n": 3.0
    },
    "momentum_rule_ic": {
-    "dates": 5,
-    "mean_ic": -0.495,
-    "t": -6.24,
+    "dates": 6,
+    "mean_ic": -0.562,
+    "t": -4.87,
     "hit_%": 0,
-    "effective_n": 2.5
+    "effective_n": 3.0
    },
    "base_ic": {
-    "dates": 5,
-    "mean_ic": -0.298,
-    "t": -3.62,
+    "dates": 6,
+    "mean_ic": -0.342,
+    "t": -3.72,
     "hit_%": 0,
-    "effective_n": 2.5
+    "effective_n": 3.0
    },
    "brier": {
-    "p": 0.27141,
-    "base_p": 0.27092,
-    "momentum_p": 0.26627
+    "p": 0.26763,
+    "base_p": 0.27062,
+    "momentum_p": 0.26855
    },
    "macro_vs_base": {
-    "n": 88,
-    "dates": 5,
-    "improvement": 0.00366,
-    "t": 0.33,
-    "upper95": 0.02546,
-    "lower95": -0.01814
+    "n": 99,
+    "dates": 6,
+    "improvement": 0.00819,
+    "t": 0.74,
+    "upper95": 0.02996,
+    "lower95": -0.01359
    },
    "macro_vs_momentum": {
-    "n": 88,
-    "dates": 5,
-    "improvement": 0.00382,
-    "t": 0.23,
-    "upper95": 0.036,
-    "lower95": -0.02836
+    "n": 99,
+    "dates": 6,
+    "improvement": 0.01141,
+    "t": 0.66,
+    "upper95": 0.04507,
+    "lower95": -0.02225
    }
   },
   "first_run": "2026-09-26",
   "rule": {
    "verdict": "collecting",
-   "why": "2.7 of 12 months"
+   "why": "3.0 of 12 months"
   }
  },
  "labelers": {
   "claude-haiku-4-5-20251001": {
-   "calls": 4237,
+   "calls": 4238,
    "hit_rate_%": 53.3,
    "live": true
   },
@@ -672,7 +672,7 @@
  },
  "rule": {
   "look": 0,
-  "months": 2.7,
+  "months": 3.0,
   "stat": {
    "dates": 6,
    "mean_ic": 0.069,
@@ -690,6 +690,6 @@
   },
   "promotion_candidates": [],
   "verdict": "collecting",
-  "why": "2.7 months of decisions; first scheduled look at 3 months"
+  "why": "3.0 months of decisions; first scheduled look at 3 months"
  }
 }
