@@ -1,0 +1,56 @@
+{
+ "date": "2026-12-28",
+ "price_flags": {},
+ "triggers": [],
+ "news_screen": {
+  "ADM": {
+   "status": "ok",
+   "why": "Headlines confirm ADM raised 2026 adjusted EPS guidance in November, directly supporting the bullish thesis. No indication of guidance cuts below $5.50 floor. Farm Bill tailwinds and dividend growth streak are consistent with the thesis."
+  },
+  "APA": {
+   "status": "watch",
+   "why": "Headlines about LNG and data center demand are tangential to oil prices and do not directly address WTI crude levels. No clear signal on the $55/bbl exit condition, but macro uncertainty warrants monitoring for oil price movements."
+  },
+  "DLTR": {
+   "status": "ok",
+   "why": "No earnings guidance cuts reported. Headline about Five Below's challenges does not apply to DLTR. The defensive stock mention in market commentary is neutral. No signal of Q3 EPS guidance falling below $0.80."
+  },
+  "DXCM": {
+   "status": "ok",
+   "why": "Senseonics upgrade is a competitor development, not a direct signal about DXCM's operating margins or refinancing. No indication of margin guidance cuts below 20% or credit facility distress at DXCM."
+  },
+  "EVRG": {
+   "status": "watch",
+   "why": "Article mentions data centers straining grids and utilities benefiting from rising dividends, which aligns with the thesis on data center load commitments. However, no specific update on the MPSC rate case decision is disclosed. The pending regulatory decision remains a key catalyst to monitor."
+  },
+  "HALO": {
+   "status": "ok",
+   "why": "Headline notes Halozyme's strong 51% return and validates the bullish narrative around royalty growth. No indication of FY2026 revenue guidance cuts below $1.860 billion. Past performance confirmation does not undermine the thesis."
+  },
+  "HST": {
+   "status": "ok",
+   "why": "Generic dividend announcement headline provides no new guidance information. No signal of RevPAR growth guidance being cut below 6.0%. Thesis remains supported by prior management guidance raises."
+  },
+  "LPG": {
+   "status": "watch",
+   "why": "Articles mention LPG dividend yield and fixed vessel rates above $116,000/day, which is supportive of near-term strength in freight rates. However, no fiscal Q2 2027 earnings preview or revenue forecast below $120 million threshold is disclosed. Headline mentions fixed rates support the thesis but no concrete forward earnings data."
+  },
+  "NBIX": {
+   "status": "watch",
+   "why": "Articles confirm strong growth profile and debt-free balance sheet, supporting the thesis. However, the Dec 15 R&D Day VYKAT XR commercial update\u2014the key catalyst and potential trigger for the exit condition\u2014has not yet occurred. No new guidance cut is reported, but this remains a critical upcoming test."
+  },
+  "REGN": {
+   "status": "ok",
+   "why": "Articles about competitors (BeOne/Brukinsa, general biotech predictions) do not directly undermine REGN's catalyst narrative. No specific signal of EYLEA franchise revenue falling below $1,700M quarterly or major pipeline trial failure. Thesis catalysts (CHMP approval, Sanofi deal) remain on track."
+  },
+  "RS": {
+   "status": "ok",
+   "why": "Article about PKX's Indonesian gas expansion is tangential to RS's metals service center business. No new earnings guidance or Q3 results disclosed. The October 21 earnings test has not yet occurred; no year-over-year revenue decline reported."
+  },
+  "SNDK": {
+   "status": "watch",
+   "why": "Multiple headlines discuss chip sector volatility, Pentagon China policy reversals, and softening memory demand\u2014all relevant to SNDK's narrative. The Trump chip export bill and Pentagon's CXMT delisting removal create near-term uncertainty around China revenue exposure (22% of sales) and NAND demand, though no Q2 FY2027 revenue guidance cut below $12.2 billion is confirmed yet. This warrants close monitoring through the next earnings report."
+  }
+ },
+ "reviews": {}
+}

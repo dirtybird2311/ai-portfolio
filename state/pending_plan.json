@@ -624,7 +624,7 @@
  "blocked": [
   "Turnover 65% exceeds 50% of the portfolio in one rebuild"
  ],
- "reconciled": null,
+ "reconciled": "2026-12-28",
  "paper": true,
  "versions": {
   "code_version": "e8086db2c008",
