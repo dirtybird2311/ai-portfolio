@@ -1,0 +1,66 @@
+{
+ "date": "2026-12-29",
+ "price_flags": {},
+ "triggers": [],
+ "news_screen": {
+  "ADM": {
+   "status": "ok",
+   "why": "Headlines discuss Boeing/China trade tensions, ADM dividend yield, and positive Farm Bill impacts. None directly address ADM's FY2026 adjusted EPS guidance floor of $5.50 or undermine the thesis that guidance/crushing profits improve prospects. The Farm Bill headline is actually supportive of agricultural demand tailwinds."
+  },
+  "APA": {
+   "status": "ok",
+   "why": "Headlines cover ConocoPhillips valuation, CRC asset sales, Venture Global LNG, and Williams data center demand. No headlines report WTI falling below $55/bbl or signal an imminent reversal of reflationary tailwinds. The oil macro backdrop remains intact despite valuation concerns at other E&P names."
+  },
+  "DLTR": {
+   "status": "watch",
+   "why": "Multiple headlines address near-term cost pressures ('fuel, freight and product costs rise') and valuation risks ('shares have already outrun Wall Street's expectations'). The thesis depends on Q3 EPS guidance staying above $0.80 despite tariff headwinds. These headlines suggest margin compression is in focus, but no Q3 guidance cut below $0.80 has been disclosed yet. Warrants close monitoring."
+  },
+  "DXCM": {
+   "status": "ok",
+   "why": "Only headline is about Senseonics (a competitor), not DXCM itself. No disclosure of operating margin guidance cuts below 20% or refinancing difficulty tied to the October 2026 credit facility maturity. The competitor update is tangential to the thesis."
+  },
+  "EVRG": {
+   "status": "watch",
+   "why": "Headline mentions data center and electrified home demand straining grids and utilities raising dividends, which supports the data center load commitments noted in the thesis. However, it also flags 'wildfire risk that could undo the payoff,' which relates to operational/regulatory uncertainty. No imminent MPSC rate case order is disclosed, but the regulatory outcome remains critical to the thesis validity."
+  },
+  "HALO": {
+   "status": "ok",
+   "why": "Headline discusses HALO's strong 51% return in 2026 and notes that royalty growth was visible beforehand. This is retrospective commentary on past performance and does not indicate a cut to FY2026 revenue guidance below $1.860 billion or undermine the patent/partner/guidance thesis."
+  },
+  "HST": {
+   "status": "ok",
+   "why": "Only headline is about Terreno Realty's industrial acquisition, not HST. No disclosure that management has cut full-year comparable hotel RevPAR growth guidance below 6.0%. The headline is unrelated to HST's hospitality operations."
+  },
+  "LPG": {
+   "status": "ok",
+   "why": "Headlines discuss LPG's dividend yield and comparisons to Kimberly-Clark but do not report Q2 FY2027 earnings or revenue below $120 million. No earnings release has been disclosed that would trigger the exit condition. Dividend focus is consistent with the strong cash generation and valuation backdrop."
+  },
+  "NBIX": {
+   "status": "watch",
+   "why": "Headlines praise NBIX's strong growth, profitability, and technical setup, which is supportive of the thesis. However, the R&D Day catalyst (Dec 15) mentioned in the exit condition is imminent and critical\u2014if VYKAT XR shows QoQ sales decline or guidance falls below $10.59 consensus, the exit would trigger. No results disclosed yet, but this is a key near-term event to monitor closely."
+  },
+  "PGNY": {
+   "status": "ok",
+   "why": "Only headline is about Concentra (CON), not Progyny. No disclosure that analyst consensus EPS estimate for the current fiscal year has fallen below $2.10. The headline is unrelated to PGNY's business or guidance."
+  },
+  "REGN": {
+   "status": "watch",
+   "why": "Headline notes REGN has 'gained more than a third of its value in three months' and cautions that 'buying near its high is not paying up,' suggesting valuation concerns. While it mentions profits rose with shares, the narrative of significant recent run-up and 'price says otherwise' reflects skepticism. No EYLEA franchise revenue decline below $1,700M quarterly or pipeline trial failure disclosed, but the cautionary tone warrants monitoring for negative catalyst developments."
+  },
+  "RS": {
+   "status": "ok",
+   "why": "Only headline is about PKX (POSCO International) expanding gas portfolio in Indonesia. No connection to RS or Metals Service Centers revenue. The unrelated headline does not address the Oct 21 Q3 earnings test or indicate a YoY revenue decline for RS."
+  },
+  "SNDK": {
+   "status": "possible_break",
+   "why": "Multiple headlines signal meaningful headwinds: TrendForce forecasts flash prices falling 3-8% next quarter, with SNDK having 56% exposure to products where it raised prices most. This directly undermines demand/pricing assumptions. Additional headlines note SNDK down 39-70% from highs, trading under 3x forward earnings (signaling peak earnings risk), and warn that the stock 'could soar higher' but also faces exposure to new chip curbs. While no Q2 FY2027 revenue guidance cut below $12.2B has been disclosed, the confluence of near-term price declines, pricing power reversals, and regulatory headwinds creates material risk to the thesis."
+  }
+ },
+ "reviews": {
+  "SNDK": {
+   "verdict": "at_risk",
+   "action": "review",
+   "why": "No Q2 FY2027 guidance cut below $12.2B has been reported, so the exit condition has not triggered, and analyst estimates are reportedly still rising. However, TrendForce's forecast of 3-8% NAND price declines hitting products where SNDK raised prices most, plus the sharp stock reversal and chip-curb uncertainty, put the narrow edge under pressure and warrant monitoring for estimate cuts or guidance changes."
+  }
+ }
+}
