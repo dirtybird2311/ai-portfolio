@@ -1,0 +1,56 @@
+{
+ "date": "2026-12-30",
+ "price_flags": {},
+ "triggers": [],
+ "news_screen": {
+  "ADM": {
+   "status": "ok",
+   "why": "Headlines discuss Boeing/China trade tensions and ADM as a dividend holding, neither of which signals an FY2026 adjusted EPS guidance cut below $5.50. No material threat to thesis."
+  },
+  "APA": {
+   "status": "watch",
+   "why": "Headlines discuss oil/energy sector valuations and shareholder returns but do not specify current WTI prices or a move below $55/bbl. Relevant to reflationary thesis but not decisively indicating exit condition."
+  },
+  "DLTR": {
+   "status": "watch",
+   "why": "Multiple headlines address freight/fuel cost pressures and profit margin sustainability, directly relevant to Q3 EPS guidance risk. Gates Foundation stake purchase and traffic surge are positive, but cost headwinds and Fed tightening create uncertainty around the $0.80 Q3 EPS floor. Not yet a clear breach but material headwind."
+  },
+  "DXCM": {
+   "status": "ok",
+   "why": "Headlines discuss broader MedTech sector outlook and fund allocations. No specific threat to DXCM's operating margin guidance (20% floor) or October 2026 credit facility refinancing disclosure. Sector-level but not company-specific negative signal."
+  },
+  "HALO": {
+   "status": "ok",
+   "why": "Headlines address healthcare sector growth tailwinds and market rally recovery, supportive of healthcare demand but do not indicate a cut to FY2026 revenue guidance below $1.860B. No exit condition triggered."
+  },
+  "HST": {
+   "status": "ok",
+   "why": "Headline on Terreno industrial expansion is not related to HST. No news on HST's comparable hotel RevPAR guidance or any cut below 6.0%. Thesis remains intact."
+  },
+  "LPG": {
+   "status": "watch",
+   "why": "Headlines confirm strong VLGC freight rates (>$116k/day) supporting the upward estimate revision thesis, but do not provide quarterly revenue data for the upcoming fiscal Q2 2027 earnings. The Hormuz disruption and rate strength are positive near-term, but the exit condition ($120M revenue floor) cannot be evaluated yet."
+  },
+  "NBIX": {
+   "status": "watch",
+   "why": "No headline directly addresses the December 15 R&D Day VYKAT XR commercial update or current quarter sales/guidance. The forward-looking R&D Day catalyst is pending, but headlines do not confirm or deny whether guidance or sales will fall below consensus. Catalyst risk remains uncertain."
+  },
+  "PGNY": {
+   "status": "ok",
+   "why": "Headlines show Zacks upgrade to Strong Buy and positive commentary on earnings estimates rising, supportive of the thesis. No indication that analyst consensus EPS estimate for the current fiscal year has fallen below $2.10. Thesis momentum intact."
+  },
+  "REGN": {
+   "status": "watch",
+   "why": "Headlines confirm EYLEA HD strong growth (+62% US) but acknowledge original EYLEA erosion (-41%), showing the core competitive dynamic at risk. No major pipeline trial failure disclosed, but EYLEA franchise revenue pressure is acknowledged as an ongoing concern. Thesis catalysts (CHMP, Sanofi) not explicitly mentioned in headlines, leaving uncertainty about nearterm execution."
+  },
+  "RS": {
+   "status": "ok",
+   "why": "Headlines discuss aluminum and specialty chemicals sectors but do not provide October 21 Q3 Metals Service Centers revenue data for Reliance Steel. No disclosure of year-over-year revenue decline. Exit condition cannot be evaluated from available headlines."
+  },
+  "SNDK": {
+   "status": "watch",
+   "why": "Multiple headlines confirm SanDisk's strong 2026 performance (+44% data center revenue exposure) and AI memory tailwinds, supporting the valuation/revision edge. However, Goldman Sachs' conflicting memory stock views and broader chip/memory volatility create near-term uncertainty around Q2 FY2027 revenue guidance ($12.2B floor). Positive momentum but execution risk remains."
+  }
+ },
+ "reviews": {}
+}
