@@ -1,0 +1,63 @@
+{
+ "date": "2026-12-31",
+ "price_flags": {
+  "HST": {
+   "move": -2.81,
+   "flags": [
+    "down -2.8% today (-2.6x its usual daily move)"
+   ]
+  }
+ },
+ "triggers": [],
+ "news_screen": {
+  "ADM": {
+   "status": "ok",
+   "why": "Stock price movement and Colgate pet food news are not directly relevant to ADM's FY2026 adjusted EPS guidance floor of $5.50. No indication of guidance cuts."
+  },
+  "APA": {
+   "status": "watch",
+   "why": "Multiple articles highlight APA positively (Zacks ranking, premarket movers, GARP stocks) but none provide current WTI oil prices. The thesis depends on oil staying above $55/bbl; positive sentiment is consistent with reflationary tilt, but oil price data is not explicitly disclosed in headlines."
+  },
+  "DAR": {
+   "status": "ok",
+   "why": "Headline about unusual call option buying suggests bullish sentiment on the stock and cooking oil business strength, but does not signal a DGD joint-venture net loss, which is the exit condition."
+  },
+  "DLTR": {
+   "status": "watch",
+   "why": "Article about import freight and diesel costs is directly relevant to DLTR's Q3 margin pressure and guidance risk. However, it does not report a Q3 EPS guidance cut below $0.80\u2014it only discusses cost headwinds. Monitor for actual guidance revisions."
+  },
+  "DXCM": {
+   "status": "ok",
+   "why": "Articles discuss MedTech sector outlook and fund portfolios but provide no information about DXCM's operating margin guidance or October 2026 credit facility refinancing risk. No signal of the exit condition."
+  },
+  "EVRG": {
+   "status": "watch",
+   "why": "Article confirms data center tailwind and over 8% annual EPS growth support, which aligns with the thesis. However, the pending MPSC rate case order for Evergy Metro is the critical catalyst; the headline does not report the actual order outcome, so continued monitoring is warranted."
+  },
+  "HALO": {
+   "status": "ok",
+   "why": "Healthcare sector outlook is relevant but generic; no HALO-specific guidance or revenue announcements. No signal that FY2026 revenue guidance lower bound has been cut below $1.860 billion."
+  },
+  "NBIX": {
+   "status": "watch",
+   "why": "Article confirms NBIX is on Zacks Strong Buy list with upgraded rating, reflecting positive estimate revisions that support the thesis. However, the Dec 15 R&D Day VYKAT XR commercial update is the critical catalyst; headlines do not report that event outcome, so continued monitoring is needed."
+  },
+  "PGNY": {
+   "status": "ok",
+   "why": "Articles confirm PGNY's upgrade to Zacks Rank #1 (Strong Buy) and positive analyst sentiment, consistent with raised guidance narrative. No indication that analyst consensus EPS estimate for the current fiscal year has fallen below $2.10."
+  },
+  "REGN": {
+   "status": "ok",
+   "why": "Articles discuss biotech sector, pipeline dynamics, and EYLEA HD growth offsetting original EYLEA erosion, which aligns with the thesis. EYLEA HD up 62% while original EYLEA down 41% does not breach the exit condition (EYLEA franchise falling below $1,700M quarterly or major trial failure)."
+  },
+  "RS": {
+   "status": "ok",
+   "why": "Articles discuss broader metals and materials sector trends but do not report RS's Q3 earnings or Metals Service Centers revenue performance. No signal of year-over-year revenue decline at the October 21 earnings date."
+  },
+  "SNDK": {
+   "status": "watch",
+   "why": "Multiple articles discuss SNDK's strong 2026 performance, upside potential for 2027, and memory demand tailwinds, supporting the bullish thesis. However, the company will report Q2 FY2027 results on January 28, 2027; headlines do not yet disclose whether guidance will be lowered below $12.2 billion. Monitor for actual guidance release."
+  }
+ },
+ "reviews": {}
+}
