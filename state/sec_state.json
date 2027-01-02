@@ -1,17 +1,18 @@
 {
  "filers_since_history": [],
- "last_index_date": "2026-12-25",
+ "last_index_date": "2027-01-01",
  "acquisition_flags": {
   "936528": "DEFM14A filed 2026-11-04",
   "1014739": "DEFM14A filed 2026-11-09",
-  "1289308": "SC TO-T/A filed 2026-12-04",
+  "1289308": "SC TO-T/A filed 2026-12-31",
   "1396814": "SC TO-T/A filed 2026-11-12",
   "1792044": "SC TO-T/A filed 2026-11-17",
   "857005": "DEFM14A filed 2026-11-13",
   "26780": "DEFM14A filed 2026-11-05",
   "1703056": "PREM14A filed 2026-11-20",
-  "1019849": "PREM14A filed 2026-11-24",
+  "1019849": "DEFM14A filed 2026-12-28",
   "36146": "DEFM14A filed 2026-12-14",
-  "1633978": "DEFM14A filed 2026-12-22"
+  "1633978": "DEFM14A filed 2026-12-22",
+  "1786352": "DEFM14A filed 2026-12-29"
  }
 }

@@ -1,0 +1,530 @@
+{
+ "date": "2027-01-01",
+ "inception": "2026-09-28",
+ "metrics": {
+  "AI actual": {
+   "since_inception_%": -0.37,
+   "1m_%": -3.08,
+   "3m_%": -1.14,
+   "6m_%": null,
+   "volatility_%": 20.1,
+   "max_drawdown_%": -10.93,
+   "sharpe": 0.03,
+   "value": 9942.52,
+   "days": 67
+  },
+  "AI as recommended": {
+   "since_inception_%": -2.08,
+   "1m_%": -2.7,
+   "3m_%": -2.42,
+   "6m_%": null,
+   "volatility_%": 20.0,
+   "max_drawdown_%": -12.36,
+   "sharpe": -0.3,
+   "value": 9791.82,
+   "days": 67
+  },
+  "Screen-only control": {
+   "since_inception_%": -13.82,
+   "1m_%": -4.19,
+   "3m_%": -13.54,
+   "6m_%": null,
+   "volatility_%": 18.6,
+   "max_drawdown_%": -17.98,
+   "sharpe": -2.96,
+   "value": 8618.38,
+   "days": 67
+  },
+  "Equal-weight (same picks)": {
+   "since_inception_%": -2.51,
+   "1m_%": -2.42,
+   "3m_%": -3.25,
+   "6m_%": null,
+   "volatility_%": 22.3,
+   "max_drawdown_%": -12.38,
+   "sharpe": -0.32,
+   "value": 9748.78,
+   "days": 67
+  },
+  "No-macro (top-rated, no PM)": {
+   "since_inception_%": -11.59,
+   "1m_%": -3.81,
+   "3m_%": -12.61,
+   "6m_%": null,
+   "volatility_%": 27.8,
+   "max_drawdown_%": -20.79,
+   "sharpe": -1.55,
+   "value": 8840.7,
+   "days": 67
+  },
+  "SPY": {
+   "since_inception_%": -5.2,
+   "1m_%": -1.8,
+   "3m_%": -5.0,
+   "6m_%": null,
+   "volatility_%": 21.7,
+   "max_drawdown_%": -11.62,
+   "sharpe": -0.83,
+   "value": 9479.61,
+   "days": 67
+  },
+  "SPTM (S&P 1500)": {
+   "since_inception_%": -5.02,
+   "1m_%": -1.97,
+   "3m_%": -4.82,
+   "6m_%": null,
+   "volatility_%": 21.1,
+   "max_drawdown_%": -11.24,
+   "sharpe": -0.83,
+   "value": 9497.83,
+   "days": 67
+  },
+  "Macro tilts (sector ETFs)": {
+   "since_inception_%": 2.36,
+   "1m_%": -1.31,
+   "3m_%": 3.09,
+   "6m_%": null,
+   "volatility_%": 13.9,
+   "max_drawdown_%": -6.4,
+   "sharpe": 0.71,
+   "value": 10235.52,
+   "days": 67
+  },
+  "Momentum rule (sector ETFs)": {
+   "since_inception_%": -1.35,
+   "1m_%": -1.66,
+   "3m_%": -0.7,
+   "6m_%": null,
+   "volatility_%": 14.9,
+   "max_drawdown_%": -9.41,
+   "sharpe": -0.27,
+   "value": 9865.44,
+   "days": 67
+  },
+  "AI actual (after AI costs)": {
+   "since_inception_%": -1.06,
+   "1m_%": -3.31,
+   "3m_%": -1.83,
+   "6m_%": null,
+   "volatility_%": 20.3,
+   "max_drawdown_%": -11.36,
+   "sharpe": -0.1,
+   "value": 9852.27,
+   "days": 67
+  },
+  "AI actual (after costs and est. tax)": {
+   "since_inception_%": -2.77,
+   "1m_%": -3.31,
+   "3m_%": -1.83,
+   "6m_%": null,
+   "volatility_%": 20.3,
+   "max_drawdown_%": -11.36,
+   "sharpe": -0.1,
+   "value": 9852.27,
+   "days": 67
+  }
+ },
+ "attribution": [
+  {
+   "period_start": "2026-09-28",
+   "portfolio_%": -0.86,
+   "spy_%": -0.18,
+   "allocation_%": -0.04,
+   "selection_%": -0.64,
+   "selection_S&P 500_%": -0.64,
+   "selection_S&P 400_%": 0.32,
+   "selection_S&P 600_%": -0.32
+  },
+  {
+   "period_start": "2026-09-29",
+   "portfolio_%": 2.93,
+   "spy_%": 1.39,
+   "allocation_%": -0.63,
+   "selection_%": 2.17,
+   "selection_S&P 400_%": 0.74,
+   "selection_S&P 600_%": 1.36,
+   "selection_S&P 500_%": 0.08
+  },
+  {
+   "period_start": "2026-10-05",
+   "portfolio_%": 1.65,
+   "spy_%": -1.08,
+   "allocation_%": 3.88,
+   "selection_%": -1.15,
+   "selection_S&P 500_%": -0.39,
+   "selection_S&P 600_%": -1.33,
+   "selection_S&P 400_%": 1.22,
+   "selection_other_%": -0.65
+  },
+  {
+   "period_start": "2026-10-19",
+   "portfolio_%": 1.72,
+   "spy_%": -1.88,
+   "allocation_%": 3.68,
+   "selection_%": -0.09,
+   "selection_S&P 500_%": -1.14,
+   "selection_S&P 600_%": 0.62,
+   "selection_S&P 400_%": 0.43
+  },
+  {
+   "period_start": "2026-11-02",
+   "portfolio_%": -3.91,
+   "spy_%": -1.62,
+   "allocation_%": -0.05,
+   "selection_%": -2.24,
+   "selection_S&P 500_%": -1.66,
+   "selection_S&P 400_%": -0.33,
+   "selection_S&P 600_%": -0.25
+  },
+  {
+   "period_start": "2026-11-16",
+   "portfolio_%": -1.56,
+   "spy_%": -0.95,
+   "allocation_%": -0.88,
+   "selection_%": 0.27,
+   "selection_S&P 500_%": 0.9,
+   "selection_S&P 600_%": 0.18,
+   "selection_S&P 400_%": -0.81
+  },
+  {
+   "period_start": "2026-11-30",
+   "portfolio_%": -2.95,
+   "spy_%": -1.88,
+   "allocation_%": -1.36,
+   "selection_%": 0.29,
+   "selection_S&P 500_%": -0.33,
+   "selection_S&P 600_%": -0.39,
+   "selection_S&P 400_%": 1.02
+  },
+  {
+   "period_start": "2026-12-17",
+   "portfolio_%": 1.01,
+   "spy_%": 1.48,
+   "allocation_%": -0.38,
+   "selection_%": -0.09,
+   "selection_S&P 500_%": -0.09,
+   "selection_S&P 400_%": 0.08,
+   "selection_S&P 600_%": -0.08
+  },
+  {
+   "period_start": "2026-12-18",
+   "portfolio_%": 1.77,
+   "spy_%": 1.54,
+   "allocation_%": 0.8,
+   "selection_%": -0.57,
+   "selection_S&P 500_%": -0.14,
+   "selection_S&P 400_%": -0.09,
+   "selection_S&P 600_%": -0.34
+  },
+  {
+   "period_start": "2026-12-28",
+   "portfolio_%": -1.66,
+   "spy_%": -2.05,
+   "allocation_%": 0.2,
+   "selection_%": 0.19,
+   "selection_S&P 600_%": -0.14,
+   "selection_S&P 500_%": 0.17,
+   "selection_S&P 400_%": 0.16
+  }
+ ],
+ "scorecards": {
+  "by_conviction": {
+   "1": {
+    "avg_excess_%": -2.04,
+    "n": 28
+   },
+   "2": {
+    "avg_excess_%": -0.06,
+    "n": 113
+   },
+   "3": {
+    "avg_excess_%": 0.36,
+    "n": 306
+   },
+   "4": {
+    "avg_excess_%": -0.98,
+    "n": 109
+   },
+   "5": {
+    "avg_excess_%": 0.48,
+    "n": 1
+   }
+  },
+  "by_debate_winner": {
+   "bear": {
+    "avg_excess_%": -0.71,
+    "n": 252
+   },
+   "bull": {
+    "avg_excess_%": -0.77,
+    "n": 142
+   },
+   "draw": {
+    "avg_excess_%": 1.4,
+    "n": 163
+   }
+  },
+  "conviction_weighting": "not yet (7 graded rebuilds, 557 picks; need 6 and 40 with a 1-pt edge)",
+  "signal_spread_1wk_%": {
+   "momentum": {
+    "avg_%": -0.35,
+    "weeks": 13,
+    "positive_weeks_%": 38
+   },
+   "earnings": {
+    "avg_%": -0.07,
+    "weeks": 13,
+    "positive_weeks_%": 54
+   },
+   "reaction": {
+    "avg_%": 0.05,
+    "weeks": 13,
+    "positive_weeks_%": 62
+   },
+   "industry": {
+    "avg_%": -0.48,
+    "weeks": 13,
+    "positive_weeks_%": 54
+   },
+   "quality": {
+    "avg_%": 0.32,
+    "weeks": 13,
+    "positive_weeks_%": 62
+   },
+   "value": {
+    "avg_%": 0.08,
+    "weeks": 13,
+    "positive_weeks_%": 46
+   },
+   "insider": {
+    "avg_%": 0.27,
+    "weeks": 13,
+    "positive_weeks_%": 69
+   },
+   "reversal": {
+    "avg_%": 0.58,
+    "weeks": 13,
+    "positive_weeks_%": 62
+   },
+   "composite": {
+    "avg_%": -0.09,
+    "weeks": 13,
+    "positive_weeks_%": 54
+   },
+   "resid_momentum": {
+    "avg_%": -0.46,
+    "weeks": 12,
+    "positive_weeks_%": 25
+   },
+   "riskadj_momentum": {
+    "avg_%": -0.57,
+    "weeks": 12,
+    "positive_weeks_%": 33
+   },
+   "high_52w": {
+    "avg_%": -0.42,
+    "weeks": 12,
+    "positive_weeks_%": 42
+   },
+   "frog_momentum": {
+    "avg_%": -0.56,
+    "weeks": 12,
+    "positive_weeks_%": 33
+   },
+   "low_vol": {
+    "avg_%": -0.03,
+    "weeks": 12,
+    "positive_weeks_%": 42
+   },
+   "roic": {
+    "avg_%": 0.17,
+    "weeks": 12,
+    "positive_weeks_%": 58
+   },
+   "stability": {
+    "avg_%": 0.16,
+    "weeks": 12,
+    "positive_weeks_%": 58
+   },
+   "fscore": {
+    "avg_%": 0.16,
+    "weeks": 12,
+    "positive_weeks_%": 75
+   },
+   "net_issuance": {
+    "avg_%": 0.17,
+    "weeks": 12,
+    "positive_weeks_%": 58
+   },
+   "asset_growth": {
+    "avg_%": 0.19,
+    "weeks": 12,
+    "positive_weeks_%": 58
+   },
+   "low_short": {
+    "avg_%": 0.35,
+    "weeks": 12,
+    "positive_weeks_%": 58
+   },
+   "filing_similarity": {
+    "avg_%": 0.1,
+    "weeks": 12,
+    "positive_weeks_%": 58
+   },
+   "cap_bumped_vs_replacements": {
+    "avg_%": -4.06,
+    "weeks": 9,
+    "positive_weeks_%": 33
+   }
+  },
+  "screen_signals_15yr": {
+   "momentum": {
+    "mean_ic": 0.0068,
+    "t": 0.7,
+    "months": 202,
+    "verdict": "adds nothing: candidate for removal (needs your approval)"
+   },
+   "reaction": {
+    "mean_ic": 0.0072,
+    "t": 1.66,
+    "months": 202,
+    "verdict": "keep"
+   },
+   "quality": {
+    "mean_ic": 0.0098,
+    "t": 1.38,
+    "months": 192,
+    "verdict": "keep"
+   },
+   "industry": {
+    "mean_ic": 0.0111,
+    "t": 1.7,
+    "months": 202,
+    "verdict": "keep"
+   },
+   "reversal": {
+    "mean_ic": 0.01,
+    "t": 1.29,
+    "months": 202,
+    "verdict": "keep"
+   },
+   "value": {
+    "mean_ic": 0.0153,
+    "t": 2.18,
+    "months": 201,
+    "verdict": "keep"
+   },
+   "resid_momentum": {
+    "mean_ic": 0.0104,
+    "t": 1.06,
+    "months": 202,
+    "verdict": "keep"
+   },
+   "riskadj_momentum": {
+    "mean_ic": 0.0078,
+    "t": 0.8,
+    "months": 202,
+    "verdict": "adds nothing: candidate for removal (needs your approval)"
+   },
+   "low_vol": {
+    "mean_ic": -0.0084,
+    "t": -0.64,
+    "months": 202,
+    "verdict": "adds nothing: candidate for removal (needs your approval)"
+   },
+   "roic": {
+    "mean_ic": 0.0049,
+    "t": 0.92,
+    "months": 201,
+    "verdict": "adds nothing: candidate for removal (needs your approval)"
+   },
+   "stability": {
+    "mean_ic": -0.0065,
+    "t": -1.01,
+    "months": 179,
+    "verdict": "keep"
+   },
+   "net_issuance": {
+    "mean_ic": 0.0009,
+    "t": 0.16,
+    "months": 201,
+    "verdict": "adds nothing: candidate for removal (needs your approval)"
+   },
+   "asset_growth": {
+    "mean_ic": 0.0076,
+    "t": 1.15,
+    "months": 180,
+    "verdict": "keep"
+   },
+   "fscore": {
+    "mean_ic": 0.0073,
+    "t": 1.21,
+    "months": 180,
+    "verdict": "keep"
+   },
+   "high_52w": {
+    "mean_ic": -0.0054,
+    "t": -0.48,
+    "months": 202,
+    "verdict": "adds nothing: candidate for removal (needs your approval)"
+   },
+   "frog_momentum": {
+    "mean_ic": 0.0071,
+    "t": 0.73,
+    "months": 202,
+    "verdict": "adds nothing: candidate for removal (needs your approval)"
+   },
+   "low_short": {
+    "mean_ic": 0.017,
+    "t": 1.8,
+    "months": 65,
+    "verdict": "keep"
+   },
+   "filing_similarity": {
+    "mean_ic": 0.0027,
+    "t": 0.7,
+    "months": 141,
+    "verdict": "adds nothing: candidate for removal (needs your approval)"
+   }
+  },
+  "macro_predictions": {
+   "graded": 123,
+   "hit_rate_%": 41.5
+  }
+ },
+ "drawdown": {
+  "level": 1,
+  "relative_drawdown_%": -5.26,
+  "as_of": "2027-01-01"
+ },
+ "ai_cost_total": 90.26,
+ "est_tax": 129.16,
+ "robinhood_differences": [
+  "Alpaca paper OXY: book 0 shares, Alpaca 1.17594",
+  "Alpaca paper PBF: book 0 shares, Alpaca 0.160622",
+  "Alpaca paper RS: book 2.06478 shares, Alpaca 2.14961"
+ ],
+ "evaluation_rule": {
+  "look": 1,
+  "months": 3.2,
+  "stat": {
+   "dates": 7,
+   "mean_ic": 0.058,
+   "t": 0.82,
+   "hit_%": 71,
+   "effective_n": 3.5
+  },
+  "panel_vs_base": {
+   "n": 561,
+   "dates": 7,
+   "improvement": -1e-05,
+   "t": -0.01,
+   "upper95": 0.00334,
+   "lower95": -0.00337
+  },
+  "promotion_candidates": [],
+  "boundary_t": 3.0,
+  "verdict": "continue",
+  "why": "t = 0.82 (needs 3.0 at this look); keep running unchanged."
+ }
+}
