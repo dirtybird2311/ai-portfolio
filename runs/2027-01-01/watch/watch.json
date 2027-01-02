@@ -1,0 +1,52 @@
+{
+ "date": "2027-01-01",
+ "price_flags": {},
+ "triggers": [],
+ "news_screen": {
+  "ADM": {
+   "status": "watch",
+   "why": "Headlines mention shrinking dividend raises and thinner cash cushions, suggesting potential financial pressure. However, no explicit guidance cut below $5.50 adjusted EPS floor has been disclosed. The dividend streak and El Ni\u00f1o commentary are contextually relevant but do not directly trigger the exit condition."
+  },
+  "APA": {
+   "status": "ok",
+   "why": "No headlines indicate WTI crude has fallen below $55/bbl or that the reflationary tailwind has reversed. The premarket movers and analyst mentions are generic positive sentiment, not contradicting the oil-price sensitivity thesis."
+  },
+  "DLTR": {
+   "status": "ok",
+   "why": "No Q3 EPS guidance cut below $0.80 is disclosed in the headlines. The mention of tariff reinvestments compressing EPS is already embedded in the thesis. No material change to the investment case."
+  },
+  "DXCM": {
+   "status": "ok",
+   "why": "No headlines disclose operating margin guidance cuts below 20% or material refinancing difficulty tied to the October 2026 credit facility maturity. The ResMed comparison article is not directly about DXCM."
+  },
+  "EVRG": {
+   "status": "watch",
+   "why": "The headline highlighting data centers and supporting 8%+ EPS growth is bullish and supports the thesis. However, the exit condition requires the MPSC rate order to be substantially below the company's request. The headline does not address the pending rate decision outcome, so the exit condition status remains unclear."
+  },
+  "HST": {
+   "status": "ok",
+   "why": "No headline indicates management has cut full-year comparable hotel RevPAR growth guidance below 6.0%. The headlines are generic comparative analysis and balance sheet commentary, not contradicting the demand acceleration narrative."
+  },
+  "NBIX": {
+   "status": "watch",
+   "why": "The exit condition hinges on the Dec 15 R&D Day VYKAT XR commercial update. The healthcare stocks headline mentions NBIX as a Strong Buy, which is supportive, but does not provide information on the upcoming R&D Day catalyst outcome."
+  },
+  "PGNY": {
+   "status": "ok",
+   "why": "The headline adds PGNY to Zacks Rank #1 (Strong Buy), which is supportive of the thesis. No disclosure of analyst consensus EPS estimates falling below $2.10 for the current fiscal year."
+  },
+  "REGN": {
+   "status": "ok",
+   "why": "The headline supports the positive catalyst narrative (CHMP approval, pipeline strength, earnings surprise history). No disclosure of EYLEA declining below $1,700M quarterly or material pipeline trial failures."
+  },
+  "RS": {
+   "status": "watch",
+   "why": "The exit condition requires observation of the October 21 Q3 earnings report for year-over-year Metals Service Centers revenue decline. The current headlines do not provide that earnings data, but one headline hints at caution ('One Very Large Order Doesn't Make A Growth Story'). The earnings test is pending."
+  },
+  "SNDK": {
+   "status": "watch",
+   "why": "Multiple headlines discuss memory pricing strength and AI demand tailwinds for 2027, which is supportive. However, the comprehensive coverage of memory industry dynamics and competitive positioning (Micron vs. Sandisk comparisons) warrants close monitoring. No explicit Q2 fiscal 2027 revenue guidance cut below $12.2B is disclosed, but the competitive and pricing commentary deserves continued attention."
+  }
+ },
+ "reviews": {}
+}
